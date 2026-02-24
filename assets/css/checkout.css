@@ -79,7 +79,7 @@
 
 .form-control:focus,
 .form-select:focus {
-    border-color: #fe8686;
+    border-color: #3d3d3d;
 }
 
 .form-note {
