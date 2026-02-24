@@ -1,0 +1,124 @@
+.f-cart .offcanvas.hiding,
+.offcanvas.show,
+.offcanvas.showing {
+    width: auto;
+}
+
+.f-cart .offcanvas-header .btn-close {
+    right: 16px !important;
+}
+
+.offcanvas-body.cart-body {
+    overflow-y: auto;
+    /* scrollable items */
+    max-height: calc(100vh - 200px);
+    /* leave space for footer */
+}
+
+.f-cart .offcanvas-footer {
+    box-shadow: 0px -2px 5px 0px #0000001A, 0px -10px 10px 0px #00000017, 0px -22px 13px 0px #0000000D, 0px -40px 16px 0px #00000003, 0px -62px 17px 0px #00000000 !important;
+    background-color: #fff;
+    position: sticky !important;
+    bottom: 0;
+    padding: 16px 26px;
+}
+
+.f-cart .offcanvas-footer .form-label {
+    line-height: 140%;
+    font-size: 15px;
+}
+
+.f-cart .offcanvas-footer .cupon-input {
+    max-width: 110px;
+}
+
+.f-cart .offcanvas-footer .form-control {
+    background: #FAE6E7;
+    border-radius: 4px;
+    border: 1px solid #EEB2B6
+}
+
+.f-cart .offcanvas-footer .btn-danger {
+    font-weight: 500;
+    font-size: 18px;
+    border-radius: 4px;
+    background: var(--primary-color) !important;
+}
+
+.f-cart .offcanvas-footer p {
+    font-size: 16px;
+    line-height: 140%;
+}
+
+.f-cart .offcanvas-footer .hr {
+    background: #E8E8E8 !important;
+    height: 1px;
+    width: 100%;
+}
+
+.f-cart .offcanvas-footer .summary p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.f-cart .offcanvas-footer button.add {
+    padding: 7.5px 16.5px !important;
+}
+
+.f-cart .offcanvas-footer button.checkout {
+    padding-top: 21.5px;
+    padding-bottom: 21.5px;
+    border-radius: 4px;
+    margin-bottom: 12px !important;
+    background-color: var(--primary-color) !important;
+}
+
+.f-cart .offcanvas-footer strong {
+    color: #292929;
+}
+
+.f-cart .cart-card {
+    width: 100%;
+    gap: 16px;
+    border: 1px solid #E0E0E0;
+    border-radius: 4px;
+    background-color: #fff;
+    opacity: 1;
+    margin-bottom: 10px;
+}
+
+.f-cart .cart-card:last-child {
+    margin-bottom: 0 !important;
+}
+
+.f-cart .img-container {
+    height: -webkit-fill-available;
+    width: 94px;
+    background-color: #F8F8F8;
+}
+
+.f-cart .p-info {
+    padding: 10px 16px;
+    font-size: 16px;
+    padding-left: 0;
+    padding-bottom: 6px;
+}
+
+.f-cart .p-info strong {
+    font-size: 18px;
+}
+
+.f-cart .cart-card .product-img {
+    padding: 16px 19px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+@media screen and (max-width:768px) {
+    .f-cart .offcanvas-footer{
+        padding: 16px;
+    }
+    .f-cart .offcanvas-footer .cupon-input{
+        max-width: unset;
+    }
+}

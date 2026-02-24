@@ -1,0 +1,120 @@
+/* fsdfdsfsd */
+strong {
+    font-weight: 500 !important;
+}
+
+.cart-table .title6 {
+    min-width: 120px;
+}
+
+.cart .quantity-stepper {
+    width: 150px !important;
+}
+
+.cart .price {
+    color: #333333 !important;
+}
+
+.cart .quantity-stepper .btn {
+    border-radius: 0;
+    /* remove default rounding */
+    width: 40px;
+    /* equal button width */
+}
+
+.cart table thead th {
+    padding-bottom: 20px !important;
+}
+
+.cart table td {
+    padding: 20px !important;
+}
+
+.cart #couponCode.form-control:focus {
+    border-color: #fe8686;
+}
+
+.coupon-input .form-control {
+    background: #FAE6E7;
+    border-radius: 4px;
+    border: 1px solid #EEB2B6;
+}
+button.add-coupon:hover {
+    background: transparent !important;
+}
+
+.cart .checkout-summary-container {
+    width: 45%;
+    margin-left: auto;
+}
+
+.cart .checkout-summary .summary {
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+
+.cart button.checkout {
+    padding: 18px 0;
+    border-radius: 4px;
+    margin-bottom: 12px !important;
+    background-color: var(--primary-color) !important;
+}
+
+
+.cart-table .table td,
+.cart-table .table th {
+    vertical-align: middle;
+}
+
+.cart-table .price {
+    white-space: nowrap;
+    /* keep price on one line */
+}
+
+.cart-table .quantity-stepper {
+    max-width: 140px;
+    /* fixed width for stepper */
+    margin: 0 auto;
+    /* center in cell */
+}
+
+.cart-item {
+    font-size: 16px !important;
+}
+
+.cart-item .price {
+    color: #000;
+}
+
+.cart-item .title6 {
+    font-size: 16px !important;
+}
+
+/* ----------------------------- */
+.coupon-input .form-control {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.coupon-input .btn {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+}
+
+/* ----------------------------- */
+@media (max-width: 576px) {
+
+    .cart-table .title6 {
+        font-size: 14px;
+        /* smaller product title */
+    }
+
+    .cart-table .price {
+        font-size: 14px;
+        /* smaller price text */
+    }
+
+    .cart .checkout-summary-container {
+        width: 100%;
+    }
+}

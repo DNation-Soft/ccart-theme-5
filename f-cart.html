@@ -1,0 +1,872 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <!-- Required meta tags -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Your website description here">
+  <meta name="keywords" content="keyword1, keyword2, keyword3">
+  <meta name="author" content="Your Name or Company">
+
+  <!-- Bootstrap CSS -->
+  <title>RoyalWatch</title>
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <!-- fonts start  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload"
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rajdhani:wght@300;400;500;600;700&display=swap"
+    as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rajdhani:wght@300;400;500;600;700&display=swap">
+  </noscript>
+
+  <link rel="stylesheet" href="assets/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/f-cart.css">
+
+
+
+
+</head>
+
+<body>
+
+  <header class="header">
+
+    <!-- header top start -->
+    <!-- Promo Banner -->
+    <div class="promo-banner">
+      <div class="container d-flex flex-wrap gap-3 gap-md-0 justify-content-between align-items-center">
+        <div class="promo-text text-dark">
+          Get Upto 25% Cashback On First Order:
+          GET25OFF - <a href="#" class="text-decoration-underline text-dark">SHOP NOW</a>
+        </div>
+        <div class="d-md-flex d-none align-items-center">
+          <a href="#" class="me-4 text-decoration-none text-545454">Help Center</a>
+          <div class="border-separetor me-4"></div>
+          <div class="dropdown me-4">
+            <a class="dropdown-toggle text-decoration-none text-545454" href="#" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              USD $
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">USD $</a></li>
+              <li><a class="dropdown-item" href="#">EUR €</a></li>
+              <li><a class="dropdown-item" href="#">BDT ৳</a></li>
+            </ul>
+          </div>
+
+          <div class="border-separetor me-4"></div>
+
+          <div class="dropdown">
+            <a class="dropdown-toggle text-decoration-none text-545454" href="#" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              English
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">English</a></li>
+              <li><a class="dropdown-item" href="#">বাংলা</a></li>
+              <li><a class="dropdown-item" href="#">Français</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- header top end -->
+    <!-- Navigation Start  -->
+    <div class="container">
+      <nav class="navbar navbar-expand-lg navbar-light pt-md-4 pb-0">
+        <div class="container-fluid flex-lg-row px-0 justify-content-center">
+          <div class="col-lg-3 col px-0">
+            <div class="d-flex justify-content-between align-items-center w-100">
+              <a class="navbar-brand" href="/">
+                <div class="d-flex align-items-center justify-content-center">
+                  <div class="">
+                    <img src="assets/img/header.logo.png" alt="Logo" fetchpriority="high" decoding="async"
+                      loading="eager" class="header-logo">
+                  </div>
+                </div>
+              </a>
+              <div class="">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#navbarTogglerDemo03" aria-controls="navbarTogglerDemo03" aria-expanded="false"
+                  aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon search-toggle-icon"></span>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 px-0">
+            <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
+              <div class="mx-auto w-100">
+                <form class="search-bar-form">
+                  <div class="input-group search-bar">
+                    <!-- Category select -->
+                    <select class="form-select category-select" aria-label="Choose a category">
+                      <option selected="">Categories</option>
+                      <option value="mobiles">Mobiles</option>
+                      <option value="laptops">Laptops</option>
+                      <option value="accessories">Accessories</option>
+                    </select>
+                    <div class="d-flex align-items-center">
+                      <div class=""
+                        style="width: 1px !important;height: 22px !important;background: #545454 !important;z-index: 999;">
+                      </div>
+                    </div>
+                    <!-- Search input -->
+                    <input type="text" class="form-control search-input border" style="border-left: 0 !important;"
+                      placeholder="Search">
+
+                    <!-- Search button -->
+                    <button class="btn btn-danger search-btn border-0" type="submit">Search</button>
+                  </div>
+                </form>
+
+              </div>
+
+            </div>
+          </div>
+          <div class="col-lg-3 px-0">
+            <ul
+              class="navbar-nav d-flex flex-row gap-4 align-items-center justify-content-lg-end justify-content-center nav-small">
+              <li class="nav-item d-lg-none">
+                <a class="nav-link active" aria-current="page" href="/">
+                  <span class="menu-icon">
+                    <img src="assets/img/header/hopn.png" fetchpriority="high" decoding="async" loading="eager"
+                      alt="compare-outline">
+                  </span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">
+                  <span class="menu-icon">
+                    <img src="assets/img/header/famicons_git-compare-outline.png" fetchpriority="high" decoding="async"
+                      loading="eager" alt="compare-outline">
+                  </span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">
+                  <span class="menu-icon">
+                    <img src="assets/img/header/love.png" fetchpriority="high" decoding="async" loading="eager"
+                      alt="favorite icon">
+                  </span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">
+                  <span class="menu-icon position-relative">
+                    <img src="assets/img/header/file.png" fetchpriority="high" decoding="async" loading="eager"
+                      alt="cart icon">
+                    <span class="cart-count-badge">3</span> <!-- Example count -->
+                  </span>
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="/signin.html">
+                  <span class="menu-icon">
+                    <img src="assets/img/header/iconamoon_profile-light.png" fetchpriority="high" decoding="async"
+                      loading="eager" alt="account icon">
+                  </span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <div class="m-menu-bg secondary-bg">
+      <nav class="navbar navbar-expand-lg navbar-light container">
+        <div class="container-fluid">
+          <div class="row w-100 align-items-center">
+
+            <!-- LEFT COLUMN: All Categories + Mobile Toggler -->
+            <div class="col-lg-3 d-flex align-items-center">
+              <!-- Mobile toggler (visible only on < lg) -->
+              <button class="navbar-toggler me-3 d-lg-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+
+              <!-- All Categories dropdown -->
+              <div class="all-categories-custom-dropdown custom-dropdown dropdown">
+                <a class="dropdown-toggle all-categories d-flex align-items-center justify-content-between" href="#"
+                  id="customDropdown" role="button" aria-expanded="false">
+                  <span class="d-none d-lg-block me-3">
+                    <svg width="19" height="17" viewBox="0 0 19 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M0 0V2.43902H19V0H0ZM0 7.2439V9.68293H19V7.2439H0ZM0 14.561V17H19V14.561H0Z"
+                        fill="white" />
+                    </svg>
+                  </span>
+                  <span class="all-categories-text">
+                    All Categories
+                  </span>
+                  <span class="ms-4">
+                    <svg class="dropdown-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M9 18l6-6-6-6" />
+                    </svg>
+                  </span>
+
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="customDropdown">
+                  <li class="dropdown-submenu">
+                    <a class="dropdown-item dropdown-toggle" href="/category.html" role="button" aria-expanded="false">
+                      Shop By Category 1
+                      <svg class="dropdown-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M9 18l6-6-6-6" />
+                      </svg>
+                    </a>
+                    <ul class="dropdown-menu l1">
+                      <li class="dropdown-submenu">
+                        <a class="dropdown-item dropdown-toggle" href="#" role="button" aria-expanded="false">
+                          Category 1 Sub
+                          <svg class="dropdown-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 18l6-6-6-6" />
+                          </svg>
+                        </a>
+                        <ul class="dropdown-menu l2">
+                          <li class="dropdown-submenu">
+                            <a class="dropdown-item dropdown-toggle" href="#" role="button" aria-expanded="false">
+                              Category 1 Sub 1 Sub
+                              <svg class="dropdown-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M9 18l6-6-6-6" />
+                              </svg>
+                            </a>
+                            <ul class="dropdown-menu l3">
+                              <li>
+                                <a class="dropdown-item" href="#">Level 5</a>
+                              </li>
+                              <li>
+                                <a class="dropdown-item" href="#">Level 5 Item</a>
+                              </li>
+                            </ul>
+                          </li>
+                          <li>
+                            <a class="dropdown-item" href="#">Level 4 Item</a>
+                          </li>
+                        </ul>
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="#">Level 3 Item</a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">Shop By Category 2</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">Shop By Category 2</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">Shop By Category 2</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">Shop By Category 2</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">Shop By Category 2</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">Shop By Category 2</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">Shop By Category 2</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">Shop By Category 2</a>
+                  </li>
+                  <li class="position-absolute toggle-all-cat">
+
+                    <button class="btn toggle-all-cat" aria-label="Toggle categories">
+                      <svg width="29" height="29" viewBox="0 0 29 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="14.5" cy="14.5" r="14" fill="#B0B0B0" stroke="white" />
+                        <g clip-path="url(#clip0_1582_5484)">
+                          <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M14.297 9.12476L16.9582 11.786L16.293 12.4512L13.9644 10.1225L11.6358 12.4512L10.9706 11.786L13.6318 9.12476C13.72 9.03657 13.8397 8.98702 13.9644 8.98702C14.0891 8.98702 14.2088 9.03657 14.297 9.12476Z"
+                            fill="white" />
+                        </g>
+                        <g clip-path="url(#clip1_1582_5484)">
+                          <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M14.297 14.7703L16.9582 17.4315L16.293 18.0967L13.9644 15.7681L11.6358 18.0967L10.9706 17.4315L13.6318 14.7703C13.72 14.6821 13.8397 14.6325 13.9644 14.6325C14.0891 14.6325 14.2088 14.6821 14.297 14.7703Z"
+                            fill="white" />
+                        </g>
+                        <defs>
+                          <clipPath id="clip0_1582_5484">
+                            <rect width="5.64516" height="11.2903" fill="white"
+                              transform="translate(8.31738 13.9033) rotate(-90)" />
+                          </clipPath>
+                          <clipPath id="clip1_1582_5484">
+                            <rect width="5.64516" height="11.2903" fill="white"
+                              transform="translate(8.31738 19.5488) rotate(-90)" />
+                          </clipPath>
+                        </defs>
+                      </svg>
+
+                    </button>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- MIDDLE COLUMN: Main navigation links -->
+            <div class="col-lg-6 col-9 px-0">
+              <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav align-items-lg-center justify-content-lg-center">
+                  <li class="nav-item"><a class="nav-link" href="/index.html">HOME</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#">SPECIAL</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#">SITE MAP</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#">RETURN</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#">BRAND</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#">BLOG</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#">CONTACT</a></li>
+                </ul>
+                <div class="right-links d-flex d-lg-none align-items-center">
+                  <a href="#" aria-label="Special Offer" class="d-flex align-items-center gap-2 special-offer-link">
+                    <img src="assets/img/header/bxs_offer.svg" fetchpriority="high" alt="Special Offer">
+                    <span>Special Offer!</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- RIGHT COLUMN: Special Offer -->
+            <div class="col-lg-3 d-lg-flex d-none justify-content-lg-end justify-content-center mt-3 mt-lg-0">
+              <div class="right-links d-flex align-items-center">
+                <a href="#" aria-label="Special Offer" class="d-flex align-items-center gap-2 special-offer-link">
+                  <img src="assets/img/header/bxs_offer.svg" fetchpriority="high" alt="Special Offer">
+                  <span>Special Offer!</span>
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </nav>
+    </div>
+    <!-- Navigation End  -->
+  </header>
+
+  <main>
+    <!-- Cart Toggle Button -->
+    <button class="btn btn-danger" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas">
+      Cart
+    </button>
+
+    <!-- Offcanvas Cart -->
+    <div class="f-cart offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas">
+      <div class="offcanvas-header secondary-bg position-relative align-items-center justify-content-center">
+        <h5 class="text-center mb-0 title6 fw-500">Shopping Cart</h5>
+        <button type="button" class="btn-close text-reset position-absolute" data-bs-dismiss="offcanvas"></button>
+      </div>
+
+      <!-- Body scrollable -->
+      <div class="offcanvas-body cart-body">
+        <!-- Cart Item -->
+        <div class="cart-card d-flex align-items-center gap-md-3 gap-2">
+          <!-- Product Image -->
+          <div class="img-container d-flex align-items-center justify-content-center">
+            <img src="assets/img/f-cart/watch.png" alt="Casio Edifice Solar Powered" class="product-img">
+          </div>
+
+          <!-- Product Info -->
+          <div class="flex-grow-1 p-info">
+            <div class="d-flex justify-content-between align-items-start mb-3 gap-3">
+
+              <h6 class="mb-0">Casio Edifice Solar Powered</h6>
+              <a href=""><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M10.605 11.67L5.835 6.8925L1.065 11.67L0 10.605L4.7775 5.835L0 1.065L1.065 0L5.835 4.7775L10.605 0.00750017L11.6625 1.065L6.8925 5.835L11.6625 10.605L10.605 11.67Z"
+                    fill="#737373" />
+                </svg>
+              </a>
+            </div>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="d-flex align-items-center gap-2">
+                <div class="input-group quantity-stepper me-4">
+                  <button class="btn btn-outline-secondary btn-minus" type="button">−</button>
+                  <input type="text" name="quantity" min="0" class="form-control text-center" value="1"
+                    aria-label="Quantity">
+                  <button class="btn btn-outline-secondary btn-plus" type="button">+</button>
+                </div>
+              </div>
+              <strong>$1500</strong>
+            </div>
+          </div>
+
+
+          <!-- Repeat cart-item blocks -->
+        </div>
+        <!-- Cart Item -->
+        <div class="cart-card d-flex align-items-center gap-md-3 gap-2">
+          <!-- Product Image -->
+          <div class="img-container d-flex align-items-center justify-content-center">
+            <img src="assets/img/f-cart/watch.png" alt="Casio Edifice Solar Powered" class="product-img">
+          </div>
+
+          <!-- Product Info -->
+          <div class="flex-grow-1 p-info">
+            <div class="d-flex justify-content-between align-items-start mb-3 gap-3">
+
+              <h6 class="mb-0">Casio Edifice Solar Powered</h6>
+              <a href=""><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M10.605 11.67L5.835 6.8925L1.065 11.67L0 10.605L4.7775 5.835L0 1.065L1.065 0L5.835 4.7775L10.605 0.00750017L11.6625 1.065L6.8925 5.835L11.6625 10.605L10.605 11.67Z"
+                    fill="#737373" />
+                </svg>
+              </a>
+            </div>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="d-flex align-items-center gap-2">
+                <div class="input-group quantity-stepper me-4">
+                  <button class="btn btn-outline-secondary btn-minus" type="button">−</button>
+                  <input type="text" name="quantity" min="0" class="form-control text-center" value="1"
+                    aria-label="Quantity">
+                  <button class="btn btn-outline-secondary btn-plus" type="button">+</button>
+                </div>
+              </div>
+              <strong>$1500</strong>
+            </div>
+          </div>
+
+
+          <!-- Repeat cart-item blocks -->
+        </div>
+        <!-- Cart Item -->
+        <div class="cart-card d-flex align-items-center gap-md-3 gap-2">
+          <!-- Product Image -->
+          <div class="img-container d-flex align-items-center justify-content-center">
+            <img src="assets/img/f-cart/watch.png" alt="Casio Edifice Solar Powered" class="product-img">
+          </div>
+
+          <!-- Product Info -->
+          <div class="flex-grow-1 p-info">
+            <div class="d-flex justify-content-between align-items-start mb-3 gap-3">
+
+              <h6 class="mb-0">Casio Edifice Solar Powered</h6>
+              <a href=""><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M10.605 11.67L5.835 6.8925L1.065 11.67L0 10.605L4.7775 5.835L0 1.065L1.065 0L5.835 4.7775L10.605 0.00750017L11.6625 1.065L6.8925 5.835L11.6625 10.605L10.605 11.67Z"
+                    fill="#737373" />
+                </svg>
+              </a>
+            </div>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="d-flex align-items-center gap-2">
+                <div class="input-group quantity-stepper me-4">
+                  <button class="btn btn-outline-secondary btn-minus" type="button">−</button>
+                  <input type="text" name="quantity" min="0" class="form-control text-center" value="1"
+                    aria-label="Quantity">
+                  <button class="btn btn-outline-secondary btn-plus" type="button">+</button>
+                </div>
+              </div>
+              <strong>$1500</strong>
+            </div>
+          </div>
+
+
+          <!-- Repeat cart-item blocks -->
+        </div>
+        <!-- Cart Item -->
+        <div class="cart-card d-flex align-items-center gap-md-3 gap-2">
+          <!-- Product Image -->
+          <div class="img-container d-flex align-items-center justify-content-center">
+            <img src="assets/img/f-cart/watch.png" alt="Casio Edifice Solar Powered" class="product-img">
+          </div>
+
+          <!-- Product Info -->
+          <div class="flex-grow-1 p-info">
+            <div class="d-flex justify-content-between align-items-start mb-3 gap-3">
+
+              <h6 class="mb-0">Casio Edifice Solar Powered</h6>
+              <a href=""><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M10.605 11.67L5.835 6.8925L1.065 11.67L0 10.605L4.7775 5.835L0 1.065L1.065 0L5.835 4.7775L10.605 0.00750017L11.6625 1.065L6.8925 5.835L11.6625 10.605L10.605 11.67Z"
+                    fill="#737373" />
+                </svg>
+              </a>
+            </div>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="d-flex align-items-center gap-2">
+                <div class="input-group quantity-stepper me-4">
+                  <button class="btn btn-outline-secondary btn-minus" type="button">−</button>
+                  <input type="text" name="quantity" min="0" class="form-control text-center" value="1"
+                    aria-label="Quantity">
+                  <button class="btn btn-outline-secondary btn-plus" type="button">+</button>
+                </div>
+              </div>
+              <strong>$1500</strong>
+            </div>
+          </div>
+
+
+          <!-- Repeat cart-item blocks -->
+        </div>
+      </div>
+      <div class="offcanvas-footer">
+        <!-- Subtotal -->
+        <div class="summary mb-3" id="subtotalSection">
+          <p class="mb-1 d-flex justify-content-between">
+            <span><span class="fw-500">Subtotal</span> (3 items):</span>
+            <span class="fw-500" id="subtotal">$2,500</span>
+          </p>
+        </div>
+
+        <!-- Coupon input area -->
+        <div id="couponInputGroup">
+          <div class="coupon d-flex flex-wrap gap-2">
+            <div class="d-flex align-items-center gap-1">
+              <span><!-- your discount SVG icon --></span>
+              <label for="couponCode" class="form-label text-center mb-0">Have a coupon code?</label>
+            </div>
+            <div>
+              <div class="d-flex gap-2">
+                <input type="text" id="couponCode" class="form-control cupon-input" placeholder="Enter code">
+                <button class="btn btn-danger add border-0" id="applyCouponBtn">Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Savings message – hidden by default -->
+        <div id="savingsRow" style="display:none;">
+          <div class="d-flex justify-content-end gap-3 mt-3">
+            <span class="text-success" id="savingsText">You have saved $100</span>
+            <a href="#" id="removeCoupon" title="Remove coupon">
+              <svg width="21" height="21" viewBox="0 0 21 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M10.5 18.5C14.9183 18.5 18.5 14.9183 18.5 10.5C18.5 6.08172 14.9183 2.5 10.5 2.5C6.08172 2.5 2.5 6.08172 2.5 10.5C2.5 14.9183 6.08172 18.5 10.5 18.5Z"
+                  stroke="#D70408" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M7.5 7.5L13.5 13.5M13.5 7.5L7.5 13.5" stroke="#D70408" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hr my-20"></div>
+
+        <!-- Total -->
+        <div class="summary mb-3">
+          <p class="mb-1 d-flex justify-content-between">
+            <span><span class="fw-500">Total</span> (3 items):</span>
+            <span>
+              <span class="text-decoration-line-through me-2 text-muted" id="originalTotal"></span>
+              <span class="fw-500" id="finalTotal">$2,400</span>
+            </span>
+          </p>
+        </div>
+
+        <a href="/checkout.html" class="btn btn-danger checkout-btn w-100 border-0 mb-12">Continue to checkout</a>
+        <p class="text-center mb-0">Get it now before it sell out</p>
+      </div>
+
+    </div>
+
+
+  </main>
+
+  <footer class="">
+    <div class="footer-top">
+      <div class="container">
+        <div class="row gy-5">
+          <div class="col-md-8">
+            <div class="d-flex gap-3 align-items-center">
+              <img class="profile rounded-circle" src="assets/img/footer/profile.png" fetchpriority="high" alt="">
+              <div class="">
+                <p class="header">“Excellent product, worth every penny.”</p>
+                <p class="mb-0">There are many variations of passages of Lorem Ipsum available, but the majority have
+                  suffered
+                  alteration </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="text-center">
+              <p class="sign-up-text">SIGN UP FOR NEWSLETTER</p>
+              <div class="input-group">
+                <input type="text" class="form-control" placeholder="Search" aria-label="Search"
+                  aria-describedby="button-addon2">
+                <button class="btn btn-danger btn-2" type="button" id="button-addon2">Search</button>
+              </div>
+              <div class="d-flex align-items-center gap-4 justify-content-center">
+                <span>Follow Us:</span>
+                <div class="d-flex gap-3 justify-content-center">
+                  <a href="#" aria-label="social icon facebook">
+                    <div class="s-icon-c d-flex justify-content-center align-items-center rounded-circle">
+                      <svg width="6" height="13" viewBox="0 0 6 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                          d="M4.09 2H5.33333V0H4.09C3.35792 0.000882132 2.65608 0.292091 2.13842 0.80975C1.62076 1.32741 1.32955 2.02925 1.32867 2.76133V4H0V6H1.33333V12.6253H3.33333V6H4.68067L5.07533 4H3.33333V2.394C3.33489 2.28987 3.37699 2.19046 3.45069 2.11688C3.52438 2.04331 3.62387 2.00138 3.728 2H4.09Z"
+                          fill="black" />
+                      </svg>
+                    </div>
+                  </a>
+                  <a href="#" aria-label="social icon pinterest">
+                    <div class="s-icon-c d-flex justify-content-center align-items-center rounded-circle">
+                      <svg width="10" height="12" viewBox="0 0 10 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                          d="M4.69 0C1.61 0 0 1.96 0 4.13C0 5.18 0.56 6.23 1.47 6.79C1.75 6.93 1.68 6.79 1.89 5.95C1.89 5.88 1.89 5.81 1.82 5.74C0.56 4.2 1.61 1.19 4.55 1.19C8.82 1.19 7.98 7.07 5.32 7.07C4.76 7.14 4.27 6.72 4.27 6.16V5.88C4.55 5.11 4.76 4.41 4.83 3.64C4.83 2.17 2.66 2.38 2.66 4.34C2.66 4.69 2.73 5.04 2.87 5.32C2.87 5.32 2.17 8.19 2.03 8.68C1.89 9.52 1.96 10.36 2.1 11.13C2.03 11.2 2.1 11.2 2.1 11.2H2.17C2.66 10.5 3.08 9.8 3.36 9.03C3.43 8.68 3.78 7.42 3.78 7.42C4.13 7.91 4.76 8.19 5.39 8.19C7.56 8.19 9.1 6.3 9.1 3.99C9.1 1.68 7.14 0 4.69 0Z"
+                          fill="black" />
+                      </svg>
+                    </div>
+                  </a>
+
+                  <a href="#" aria-label="social icon instagram">
+                    <div class="s-icon-c d-flex justify-content-center align-items-center rounded-circle">
+                      <svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                          d="M0.5 5.83333C0.5 3.31933 0.5 2.062 1.28133 1.28133C2.06267 0.500667 3.31933 0.5 5.83333 0.5H7.16667C9.68067 0.5 10.938 0.5 11.7187 1.28133C12.4993 2.06267 12.5 3.31933 12.5 5.83333V7.16667C12.5 9.68067 12.5 10.938 11.7187 11.7187C10.9373 12.4993 9.68067 12.5 7.16667 12.5H5.83333C3.31933 12.5 2.062 12.5 1.28133 11.7187C0.500667 10.9373 0.5 9.68067 0.5 7.16667V5.83333Z"
+                          stroke="black" />
+                        <path
+                          d="M9.5 4.5C10.0523 4.5 10.5 4.05228 10.5 3.5C10.5 2.94772 10.0523 2.5 9.5 2.5C8.94772 2.5 8.5 2.94772 8.5 3.5C8.5 4.05228 8.94772 4.5 9.5 4.5Z"
+                          fill="black" />
+                        <path
+                          d="M6.5 8.5C7.60457 8.5 8.5 7.60457 8.5 6.5C8.5 5.39543 7.60457 4.5 6.5 4.5C5.39543 4.5 4.5 5.39543 4.5 6.5C4.5 7.60457 5.39543 8.5 6.5 8.5Z"
+                          stroke="black" />
+                      </svg>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-main">
+      <div class="container">
+        <div class="row g-0 g-md-5 text-white contact-section py-80 border-bottom-1">
+
+          <!-- Contact Us -->
+          <div class="col-md-4 mb-4 mb-md-0">
+            <div class="border-right ">
+              <h2 class="title6 text-brand fw-bold mb-20 ">Contact us</h2>
+              <p>E: infor@yourdomain.com</p>
+              <p>P: 01851 670 403</p>
+            </div>
+          </div>
+
+          <!-- Address -->
+          <div class="col-md-4 mb-4 mb-md-0 ">
+            <div class="border-right ">
+              <h2 class="title6 text-brand fw-bold mb-20">Address</h2>
+              <p>121 King St, Melbourne VIC</p>
+              <p>3000, United Kingdom</p>
+            </div>
+          </div>
+
+          <!-- Opening -->
+          <div class="col-md-4">
+            <div class="border-right">
+              <h2 class="title6 text-brand fw-bold mb-20">Opening</h2>
+              <p>Monday-Friday</p>
+              <p>10am - 4pm</p>
+            </div>
+          </div>
+
+        </div>
+        <div class="py-60 footer-section">
+          <div class="container">
+            <div class="row text-white justify-content-center">
+              <!-- Column 1 -->
+              <div class="col-md-3 mb-4 ps-0">
+                <h2 class="title6 text-brand fw-bold mb-20">Customer Service</h2>
+                <nav class="nav flex-column"> <a class="nav-link" href="#">Returns</a> <a class="nav-link"
+                    href="#">Contact Us</a> <a class="nav-link" href="#">Site Map</a> </nav>
+              </div>
+              <!-- Column 2 -->
+              <div class="col-md-3 mb-4 ps-0">
+                <h2 class="title6 text-brand fw-bold mb-20">Customer Service</h2>
+                <nav class="nav flex-column"> <a class="nav-link" href="#">Our Core Values</a> <a class="nav-link"
+                    href="#">About Us</a> <a class="nav-link" href="#">Privacy Policy</a> <a class="nav-link"
+                    href="#">Returns And Refunds</a> <a class="nav-link" href="#">Terms & Conditions</a> </nav>
+              </div>
+              <!-- Column 3 -->
+              <div class="col-md-3 mb-4 ps-0">
+                <h2 class="title6 text-brand fw-bold mb-20">Customer Service</h2>
+                <nav class="nav flex-column"> <a class="nav-link" href="#">Brands</a> <a class="nav-link" href="#">My
+                    Account</a> <a class="nav-link" href="#">Order History</a> <a class="nav-link" href="#">Wish
+                    List</a> <a class="nav-link" href="#">Newsletter</a> </nav>
+              </div>
+
+              <!-- Column 4 -->
+              <div class="col-md-3 mb-4 ps-0">
+                <h2 class="title6 text-brand fw-bold mb-20">Account Payment</h2>
+                <div class="payment-logos d-flex flex-wrap align-items-center justify-content-start gap-2">
+                  <div class="">
+                    <a href="#" class="p-card hover-lift-btn">
+                      <img class="img-fluid" src="assets/img/footer/payments/visa.png" alt="Visa">
+                    </a>
+                  </div>
+                  <div class="">
+                    <a href="#" class="p-card hover-lift-btn">
+                      <img class="img-fluid" src="assets/img/footer/payments/master-card.png" alt="MasterCard">
+                    </a>
+                  </div>
+                  <div class="">
+                    <a href="#" class="p-card hover-lift-btn">
+                      <img class="img-fluid" src="assets/img/footer/payments/american-express.png"
+                        alt="American Express">
+                    </a>
+                  </div>
+                  <div class="">
+                    <a href="#" class="p-card hover-lift-btn">
+                      <img class="img-fluid" src="assets/img/footer/payments/paypal.png" alt="PayPal">
+                    </a>
+                  </div>
+                  <div class="">
+                    <a href="#" class="p-card hover-lift-btn">
+                      <img class="img-fluid" src="assets/img/footer/payments/payoneer.png" alt="Payoneer">
+                    </a>
+                  </div>
+                  <div class="">
+                    <a href="#" class="p-card hover-lift-btn">
+                      <img class="img-fluid" src="assets/img/footer/payments/skrill.png" alt="Skrill">
+                    </a>
+                  </div>
+                </div>
+
+
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- Swiper JS -->
+
+  <!-- <script src="assets/bootstrap/bootstrap.bundle.min.js" defer></script> -->
+  <script src="assets/bootstrap/bootstrap.bundle.min.js" defer></script>
+  <script src="assets/jquery-3.6.1.min.js"></script>
+
+  <script src="assets/js/main.js" defer></script>
+
+  <script src="assets/js/nav.js" defer></script>
+
+  <script>
+    $(document).ready(function () {
+
+      // Hardcoded coupons
+      const coupons = {
+        "SAVE100": { discount: 100, type: "fixed" },
+        "SAVE10P": { discount: 10, type: "percent" },
+        "WELCOME20": { discount: 20, type: "percent" }
+      };
+
+      let originalSubtotal = 2500;
+      let currentDiscount = 0;
+
+      // Cache elements
+      const $couponInputGroup = $('#couponInputGroup');
+      const $savingsRow = $('#savingsRow');
+      const $savingsText = $('#savingsText');
+      const $couponInput = $('#couponCode');
+      const $applyBtn = $('#applyCouponBtn');
+      const $removeCoupon = $('#removeCoupon');
+
+      const $subtotal = $('#subtotal');
+      const $originalTotal = $('#originalTotal');
+      const $finalTotal = $('#finalTotal');
+
+      function formatPrice(num) {
+        return '$' + num.toLocaleString('en-US');
+      }
+
+      function updateTotals() {
+        const subtotal = originalSubtotal;
+        const final = Math.max(0, subtotal - currentDiscount);
+
+        $subtotal.text(formatPrice(subtotal));
+        $finalTotal.text(formatPrice(final));
+
+        if (currentDiscount > 0) {
+          // Coupon applied → show strikethrough + savings
+          $originalTotal.text(formatPrice(subtotal)).show();
+          $savingsText.text(`You have saved ${formatPrice(currentDiscount)}`);
+          $savingsRow.slideDown(300);
+          $couponInputGroup.slideUp(200);
+        } else {
+          // No coupon → hide strikethrough + savings, show input
+          $originalTotal.hide().text('');  // clear text too
+          $savingsRow.slideUp(200);
+          $couponInputGroup.slideDown(300);
+        }
+      }
+
+      function applyCoupon() {
+        const code = $couponInput.val().trim().toUpperCase();
+
+        if (!code) {
+          alert("Please enter a coupon code");
+          $couponInput.focus();
+          return;
+        }
+
+        if (currentDiscount > 0) {
+          alert("A coupon is already applied.");
+          return;
+        }
+
+        const coupon = coupons[code];
+
+        if (!coupon) {
+          alert("Invalid coupon code.");
+          $couponInput.select();
+          return;
+        }
+
+        let discountAmount = 0;
+        if (coupon.type === "fixed") {
+          discountAmount = coupon.discount;
+        } else if (coupon.type === "percent") {
+          discountAmount = Math.round((originalSubtotal * coupon.discount) / 100);
+        }
+
+        if (discountAmount > 0) {
+          currentDiscount = discountAmount;
+          updateTotals();
+          $couponInput.val('').blur();
+          // Optional: alert(`Coupon applied! Saved ${formatPrice(discountAmount)}`);
+        }
+      }
+
+      // Events
+      $applyBtn.on('click', applyCoupon);
+
+      $couponInput.on('keypress', function (e) {
+        if (e.which === 13) {
+          e.preventDefault();
+          applyCoupon();
+        }
+      });
+
+      $removeCoupon.on('click', function (e) {
+        e.preventDefault();
+        currentDiscount = 0;
+        updateTotals();
+        $couponInput.val('');
+      });
+
+      // Initial state – important!
+      updateTotals();   // this will hide #originalTotal on load
+
+    });
+  </script>
+</body>
+
+</html>

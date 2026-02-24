@@ -1,0 +1,2847 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <!-- Required meta tags -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Your website description here">
+  <meta name="keywords" content="keyword1, keyword2, keyword3">
+  <meta name="author" content="Your Name or Company">
+
+  <!-- Bootstrap CSS -->
+  <title>RoyalWatch</title>
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <!-- fonts start  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload"
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rajdhani:wght@300;400;500;600;700&display=swap"
+    as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rajdhani:wght@300;400;500;600;700&display=swap">
+  </noscript>
+  <style>
+    /* Critical CSS for https://c-cart5.netlify.app/details */
+    :root {
+      --swiper-theme-color: #007aff
+    }
+
+    :host {
+      position: relative;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+      z-index: 1
+    }
+
+    :root {
+      --swiper-navigation-size: 44px
+    }
+
+    @charset "UTF-8";
+
+    :root {
+      --animate-duration: 1s;
+      --animate-delay: 1s;
+      --animate-repeat: 1
+    }
+
+    @-webkit-keyframes fadeIn {
+      0% {
+        opacity: 0
+      }
+
+      to {
+        opacity: 1
+      }
+    }
+
+    @keyframes fadeIn {
+      0% {
+        opacity: 0
+      }
+
+      to {
+        opacity: 1
+      }
+    }
+
+    @charset "UTF-8";
+
+    :root {
+      --bs-blue: #0d6efd;
+      --bs-indigo: #6610f2;
+      --bs-purple: #6f42c1;
+      --bs-pink: #d63384;
+      --bs-red: #dc3545;
+      --bs-orange: #fd7e14;
+      --bs-yellow: #ffc107;
+      --bs-green: #198754;
+      --bs-teal: #20c997;
+      --bs-cyan: #0dcaf0;
+      --bs-black: #000;
+      --bs-white: #fff;
+      --bs-gray: #6c757d;
+      --bs-gray-dark: #343a40;
+      --bs-gray-100: #f8f9fa;
+      --bs-gray-200: #e9ecef;
+      --bs-gray-300: #dee2e6;
+      --bs-gray-400: #ced4da;
+      --bs-gray-500: #adb5bd;
+      --bs-gray-600: #6c757d;
+      --bs-gray-700: #495057;
+      --bs-gray-800: #343a40;
+      --bs-gray-900: #212529;
+      --bs-primary: #0d6efd;
+      --bs-secondary: #6c757d;
+      --bs-success: #198754;
+      --bs-info: #0dcaf0;
+      --bs-warning: #ffc107;
+      --bs-danger: #dc3545;
+      --bs-light: #f8f9fa;
+      --bs-dark: #212529;
+      --bs-primary-rgb: 13, 110, 253;
+      --bs-secondary-rgb: 108, 117, 125;
+      --bs-success-rgb: 25, 135, 84;
+      --bs-info-rgb: 13, 202, 240;
+      --bs-warning-rgb: 255, 193, 7;
+      --bs-danger-rgb: 220, 53, 69;
+      --bs-light-rgb: 248, 249, 250;
+      --bs-dark-rgb: 33, 37, 41;
+      --bs-primary-text-emphasis: #052c65;
+      --bs-secondary-text-emphasis: #2b2f32;
+      --bs-success-text-emphasis: #0a3622;
+      --bs-info-text-emphasis: #055160;
+      --bs-warning-text-emphasis: #664d03;
+      --bs-danger-text-emphasis: #58151c;
+      --bs-light-text-emphasis: #495057;
+      --bs-dark-text-emphasis: #495057;
+      --bs-primary-bg-subtle: #cfe2ff;
+      --bs-secondary-bg-subtle: #e2e3e5;
+      --bs-success-bg-subtle: #d1e7dd;
+      --bs-info-bg-subtle: #cff4fc;
+      --bs-warning-bg-subtle: #fff3cd;
+      --bs-danger-bg-subtle: #f8d7da;
+      --bs-light-bg-subtle: #fcfcfd;
+      --bs-dark-bg-subtle: #ced4da;
+      --bs-primary-border-subtle: #9ec5fe;
+      --bs-secondary-border-subtle: #c4c8cb;
+      --bs-success-border-subtle: #a3cfbb;
+      --bs-info-border-subtle: #9eeaf9;
+      --bs-warning-border-subtle: #ffe69c;
+      --bs-danger-border-subtle: #f1aeb5;
+      --bs-light-border-subtle: #e9ecef;
+      --bs-dark-border-subtle: #adb5bd;
+      --bs-white-rgb: 255, 255, 255;
+      --bs-black-rgb: 0, 0, 0;
+      --bs-font-sans-serif: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+      --bs-font-monospace: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      --bs-gradient: linear-gradient(180deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0));
+      --bs-body-font-family: var(--bs-font-sans-serif);
+      --bs-body-font-size: 1rem;
+      --bs-body-font-weight: 400;
+      --bs-body-line-height: 1.5;
+      --bs-body-color: #212529;
+      --bs-body-color-rgb: 33, 37, 41;
+      --bs-body-bg: #fff;
+      --bs-body-bg-rgb: 255, 255, 255;
+      --bs-emphasis-color: #000;
+      --bs-emphasis-color-rgb: 0, 0, 0;
+      --bs-secondary-color: rgba(33, 37, 41, 0.75);
+      --bs-secondary-color-rgb: 33, 37, 41;
+      --bs-secondary-bg: #e9ecef;
+      --bs-secondary-bg-rgb: 233, 236, 239;
+      --bs-tertiary-color: rgba(33, 37, 41, 0.5);
+      --bs-tertiary-color-rgb: 33, 37, 41;
+      --bs-tertiary-bg: #f8f9fa;
+      --bs-tertiary-bg-rgb: 248, 249, 250;
+      --bs-heading-color: inherit;
+      --bs-link-color: #0d6efd;
+      --bs-link-color-rgb: 13, 110, 253;
+      --bs-link-decoration: underline;
+      --bs-link-hover-color: #0a58ca;
+      --bs-link-hover-color-rgb: 10, 88, 202;
+      --bs-code-color: #d63384;
+      --bs-highlight-color: #212529;
+      --bs-highlight-bg: #fff3cd;
+      --bs-border-width: 1px;
+      --bs-border-style: solid;
+      --bs-border-color: #dee2e6;
+      --bs-border-color-translucent: rgba(0, 0, 0, 0.175);
+      --bs-border-radius: 0.375rem;
+      --bs-border-radius-sm: 0.25rem;
+      --bs-border-radius-lg: 0.5rem;
+      --bs-border-radius-xl: 1rem;
+      --bs-border-radius-xxl: 2rem;
+      --bs-border-radius-2xl: var(--bs-border-radius-xxl);
+      --bs-border-radius-pill: 50rem;
+      --bs-box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+      --bs-box-shadow-sm: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+      --bs-box-shadow-lg: 0 1rem 3rem rgba(0, 0, 0, 0.175);
+      --bs-box-shadow-inset: inset 0 1px 2px rgba(0, 0, 0, 0.075);
+      --bs-focus-ring-width: 0.25rem;
+      --bs-focus-ring-opacity: 0.25;
+      --bs-focus-ring-color: rgba(13, 110, 253, 0.25);
+      --bs-form-valid-color: #198754;
+      --bs-form-valid-border-color: #198754;
+      --bs-form-invalid-color: #dc3545;
+      --bs-form-invalid-border-color: #dc3545
+    }
+
+    *,
+    ::after,
+    ::before {
+      box-sizing: border-box
+    }
+
+    @media (prefers-reduced-motion:no-preference) {
+      :root {
+        scroll-behavior: smooth
+      }
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--bs-body-font-family);
+      font-size: var(--bs-body-font-size);
+      font-weight: var(--bs-body-font-weight);
+      line-height: var(--bs-body-line-height);
+      color: var(--bs-body-color);
+      text-align: var(--bs-body-text-align);
+      background-color: var(--bs-body-bg);
+      -webkit-text-size-adjust: 100%
+    }
+
+    ul {
+      padding-left: 2rem
+    }
+
+    ul {
+      margin-top: 0;
+      margin-bottom: 1rem
+    }
+
+    a {
+      color: rgba(var(--bs-link-color-rgb), var(--bs-link-opacity, 1));
+      text-decoration: underline
+    }
+
+    img,
+    svg {
+      vertical-align: middle
+    }
+
+    button {
+      border-radius: 0
+    }
+
+    button,
+    input,
+    select {
+      margin: 0;
+      font-family: inherit;
+      font-size: inherit;
+      line-height: inherit
+    }
+
+    button,
+    select {
+      text-transform: none
+    }
+
+    select {
+      word-wrap: normal
+    }
+
+    [type=button],
+    [type=submit],
+    button {
+      -webkit-appearance: button
+    }
+
+    ::-moz-focus-inner {
+      padding: 0;
+      border-style: none
+    }
+
+    ::-webkit-datetime-edit-day-field,
+    ::-webkit-datetime-edit-fields-wrapper,
+    ::-webkit-datetime-edit-hour-field,
+    ::-webkit-datetime-edit-minute,
+    ::-webkit-datetime-edit-month-field,
+    ::-webkit-datetime-edit-text,
+    ::-webkit-datetime-edit-year-field {
+      padding: 0
+    }
+
+    ::-webkit-inner-spin-button {
+      height: auto
+    }
+
+    ::-webkit-search-decoration {
+      -webkit-appearance: none
+    }
+
+    ::-webkit-color-swatch-wrapper {
+      padding: 0
+    }
+
+    ::-webkit-file-upload-button {
+      font: inherit;
+      -webkit-appearance: button
+    }
+
+    ::file-selector-button {
+      font: inherit;
+      -webkit-appearance: button
+    }
+
+    [hidden] {
+      display: none !important
+    }
+
+    .container,
+    .container-fluid {
+      --bs-gutter-x: 1.5rem;
+      --bs-gutter-y: 0;
+      width: 100%;
+      padding-right: calc(var(--bs-gutter-x) * .5);
+      padding-left: calc(var(--bs-gutter-x) * .5);
+      margin-right: auto;
+      margin-left: auto
+    }
+
+    @media (min-width:576px) {
+      .container {
+        max-width: 540px
+      }
+    }
+
+    @media (min-width:768px) {
+      .container {
+        max-width: 720px
+      }
+    }
+
+    @media (min-width:992px) {
+      .container {
+        max-width: 960px
+      }
+    }
+
+    @media (min-width:1200px) {
+      .container {
+        max-width: 1140px
+      }
+    }
+
+    @media (min-width:1400px) {
+      .container {
+        max-width: 1320px
+      }
+    }
+
+    :root {
+      --bs-breakpoint-xs: 0;
+      --bs-breakpoint-sm: 576px;
+      --bs-breakpoint-md: 768px;
+      --bs-breakpoint-lg: 992px;
+      --bs-breakpoint-xl: 1200px;
+      --bs-breakpoint-xxl: 1400px
+    }
+
+    .form-control {
+      display: block;
+      width: 100%;
+      padding: .375rem .75rem;
+      font-size: 1rem;
+      font-weight: 400;
+      line-height: 1.5;
+      color: var(--bs-body-color);
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      appearance: none;
+      background-color: var(--bs-body-bg);
+      background-clip: padding-box;
+      border: var(--bs-border-width) solid var(--bs-border-color);
+      border-radius: var(--bs-border-radius)
+    }
+
+    .form-control::-webkit-date-and-time-value {
+      min-width: 85px;
+      height: 1.5em;
+      margin: 0
+    }
+
+    .form-control::-webkit-datetime-edit {
+      display: block;
+      padding: 0
+    }
+
+    .form-control::-webkit-file-upload-button {
+      padding: .375rem .75rem;
+      margin: -.375rem -.75rem;
+      -webkit-margin-end: .75rem;
+      margin-inline-end: .75rem;
+      color: var(--bs-body-color);
+      background-color: var(--bs-tertiary-bg);
+      border-color: inherit;
+      border-style: solid;
+      border-width: 0;
+      border-inline-end-width: var(--bs-border-width);
+      border-radius: 0
+    }
+
+    .form-select {
+      --bs-form-select-bg-img: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23343a40' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+      display: block;
+      width: 100%;
+      padding: .375rem 2.25rem .375rem .75rem;
+      font-size: 1rem;
+      font-weight: 400;
+      line-height: 1.5;
+      color: var(--bs-body-color);
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      appearance: none;
+      background-color: var(--bs-body-bg);
+      background-image: var(--bs-form-select-bg-img), var(--bs-form-select-bg-icon, none);
+      background-repeat: no-repeat;
+      background-position: right .75rem center;
+      background-size: 16px 12px;
+      border: var(--bs-border-width) solid var(--bs-border-color);
+      border-radius: var(--bs-border-radius)
+    }
+
+    .form-select:-moz-focusring {
+      color: transparent;
+      text-shadow: 0 0 0 var(--bs-body-color)
+    }
+
+    .input-group {
+      position: relative;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: stretch;
+      width: 100%
+    }
+
+    .input-group>.form-control,
+    .input-group>.form-select {
+      position: relative;
+      flex: 1 1 auto;
+      width: 1%;
+      min-width: 0
+    }
+
+    .input-group .btn {
+      position: relative;
+      z-index: 2
+    }
+
+    .input-group:not(.has-validation)>:not(:last-child):not(.dropdown-toggle):not(.dropdown-menu):not(.form-floating) {
+      border-top-right-radius: 0;
+      border-bottom-right-radius: 0
+    }
+
+    .input-group>:not(:first-child):not(.dropdown-menu):not(.valid-tooltip):not(.valid-feedback):not(.invalid-tooltip):not(.invalid-feedback) {
+      margin-left: calc(-1 * var(--bs-border-width));
+      border-top-left-radius: 0;
+      border-bottom-left-radius: 0
+    }
+
+    .btn {
+      --bs-btn-padding-x: 0.75rem;
+      --bs-btn-padding-y: 0.375rem;
+      --bs-btn-font-family: ;
+      --bs-btn-font-size: 1rem;
+      --bs-btn-font-weight: 400;
+      --bs-btn-line-height: 1.5;
+      --bs-btn-color: var(--bs-body-color);
+      --bs-btn-bg: transparent;
+      --bs-btn-border-width: var(--bs-border-width);
+      --bs-btn-border-color: transparent;
+      --bs-btn-border-radius: var(--bs-border-radius);
+      --bs-btn-hover-border-color: transparent;
+      --bs-btn-box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15), 0 1px 1px rgba(0, 0, 0, 0.075);
+      --bs-btn-disabled-opacity: 0.65;
+      --bs-btn-focus-box-shadow: 0 0 0 0.25rem rgba(var(--bs-btn-focus-shadow-rgb), .5);
+      display: inline-block;
+      padding: var(--bs-btn-padding-y) var(--bs-btn-padding-x);
+      font-family: var(--bs-btn-font-family);
+      font-size: var(--bs-btn-font-size);
+      font-weight: var(--bs-btn-font-weight);
+      line-height: var(--bs-btn-line-height);
+      color: var(--bs-btn-color);
+      text-align: center;
+      text-decoration: none;
+      vertical-align: middle;
+      border: var(--bs-btn-border-width) solid var(--bs-btn-border-color);
+      border-radius: var(--bs-btn-border-radius);
+      background-color: var(--bs-btn-bg)
+    }
+
+    .btn-danger {
+      --bs-btn-color: #fff;
+      --bs-btn-bg: #dc3545;
+      --bs-btn-border-color: #dc3545;
+      --bs-btn-hover-color: #fff;
+      --bs-btn-hover-bg: #bb2d3b;
+      --bs-btn-hover-border-color: #b02a37;
+      --bs-btn-focus-shadow-rgb: 225, 83, 97;
+      --bs-btn-active-color: #fff;
+      --bs-btn-active-bg: #b02a37;
+      --bs-btn-active-border-color: #a52834;
+      --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+      --bs-btn-disabled-color: #fff;
+      --bs-btn-disabled-bg: #dc3545;
+      --bs-btn-disabled-border-color: #dc3545
+    }
+
+    .collapse:not(.show) {
+      display: none
+    }
+
+    .dropdown {
+      position: relative
+    }
+
+    .dropdown-toggle {
+      white-space: nowrap
+    }
+
+    .dropdown-toggle::after {
+      display: inline-block;
+      margin-left: .255em;
+      vertical-align: .255em;
+      content: "";
+      border-top: .3em solid;
+      border-right: .3em solid transparent;
+      border-bottom: 0;
+      border-left: .3em solid transparent
+    }
+
+    .dropdown-menu {
+      --bs-dropdown-zindex: 1000;
+      --bs-dropdown-min-width: 10rem;
+      --bs-dropdown-padding-x: 0;
+      --bs-dropdown-padding-y: 0.5rem;
+      --bs-dropdown-spacer: 0.125rem;
+      --bs-dropdown-font-size: 1rem;
+      --bs-dropdown-color: var(--bs-body-color);
+      --bs-dropdown-bg: var(--bs-body-bg);
+      --bs-dropdown-border-color: var(--bs-border-color-translucent);
+      --bs-dropdown-border-radius: var(--bs-border-radius);
+      --bs-dropdown-border-width: var(--bs-border-width);
+      --bs-dropdown-inner-border-radius: calc(var(--bs-border-radius) - var(--bs-border-width));
+      --bs-dropdown-divider-bg: var(--bs-border-color-translucent);
+      --bs-dropdown-divider-margin-y: 0.5rem;
+      --bs-dropdown-box-shadow: var(--bs-box-shadow);
+      --bs-dropdown-link-color: var(--bs-body-color);
+      --bs-dropdown-link-hover-color: var(--bs-body-color);
+      --bs-dropdown-link-hover-bg: var(--bs-tertiary-bg);
+      --bs-dropdown-link-active-color: #fff;
+      --bs-dropdown-link-active-bg: #0d6efd;
+      --bs-dropdown-link-disabled-color: var(--bs-tertiary-color);
+      --bs-dropdown-item-padding-x: 1rem;
+      --bs-dropdown-item-padding-y: 0.25rem;
+      --bs-dropdown-header-color: #6c757d;
+      --bs-dropdown-header-padding-x: 1rem;
+      --bs-dropdown-header-padding-y: 0.5rem;
+      position: absolute;
+      z-index: var(--bs-dropdown-zindex);
+      display: none;
+      min-width: var(--bs-dropdown-min-width);
+      padding: var(--bs-dropdown-padding-y) var(--bs-dropdown-padding-x);
+      margin: 0;
+      font-size: var(--bs-dropdown-font-size);
+      color: var(--bs-dropdown-color);
+      text-align: left;
+      list-style: none;
+      background-color: var(--bs-dropdown-bg);
+      background-clip: padding-box;
+      border: var(--bs-dropdown-border-width) solid var(--bs-dropdown-border-color);
+      border-radius: var(--bs-dropdown-border-radius)
+    }
+
+    .dropdown-item {
+      display: block;
+      width: 100%;
+      padding: var(--bs-dropdown-item-padding-y) var(--bs-dropdown-item-padding-x);
+      clear: both;
+      font-weight: 400;
+      color: var(--bs-dropdown-link-color);
+      text-align: inherit;
+      text-decoration: none;
+      white-space: nowrap;
+      background-color: transparent;
+      border: 0;
+      border-radius: var(--bs-dropdown-item-border-radius, 0)
+    }
+
+    .nav-link {
+      display: block;
+      padding: var(--bs-nav-link-padding-y) var(--bs-nav-link-padding-x);
+      font-size: var(--bs-nav-link-font-size);
+      font-weight: var(--bs-nav-link-font-weight);
+      color: var(--bs-nav-link-color);
+      text-decoration: none;
+      background: 0 0;
+      border: 0
+    }
+
+    .navbar {
+      --bs-navbar-padding-x: 0;
+      --bs-navbar-padding-y: 0.5rem;
+      --bs-navbar-color: rgba(var(--bs-emphasis-color-rgb), 0.65);
+      --bs-navbar-hover-color: rgba(var(--bs-emphasis-color-rgb), 0.8);
+      --bs-navbar-disabled-color: rgba(var(--bs-emphasis-color-rgb), 0.3);
+      --bs-navbar-active-color: rgba(var(--bs-emphasis-color-rgb), 1);
+      --bs-navbar-brand-padding-y: 0.3125rem;
+      --bs-navbar-brand-margin-end: 1rem;
+      --bs-navbar-brand-font-size: 1.25rem;
+      --bs-navbar-brand-color: rgba(var(--bs-emphasis-color-rgb), 1);
+      --bs-navbar-brand-hover-color: rgba(var(--bs-emphasis-color-rgb), 1);
+      --bs-navbar-nav-link-padding-x: 0.5rem;
+      --bs-navbar-toggler-padding-y: 0.25rem;
+      --bs-navbar-toggler-padding-x: 0.75rem;
+      --bs-navbar-toggler-font-size: 1.25rem;
+      --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%2833, 37, 41, 0.75%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+      --bs-navbar-toggler-border-color: rgba(var(--bs-emphasis-color-rgb), 0.15);
+      --bs-navbar-toggler-border-radius: var(--bs-border-radius);
+      --bs-navbar-toggler-focus-width: 0.25rem;
+      position: relative;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      padding: var(--bs-navbar-padding-y) var(--bs-navbar-padding-x)
+    }
+
+    .navbar>.container-fluid {
+      display: flex;
+      flex-wrap: inherit;
+      align-items: center;
+      justify-content: space-between
+    }
+
+    .navbar-brand {
+      padding-top: var(--bs-navbar-brand-padding-y);
+      padding-bottom: var(--bs-navbar-brand-padding-y);
+      margin-right: var(--bs-navbar-brand-margin-end);
+      font-size: var(--bs-navbar-brand-font-size);
+      color: var(--bs-navbar-brand-color);
+      text-decoration: none;
+      white-space: nowrap
+    }
+
+    .navbar-nav {
+      --bs-nav-link-padding-x: 0;
+      --bs-nav-link-padding-y: 0.5rem;
+      --bs-nav-link-font-weight: ;
+      --bs-nav-link-color: var(--bs-navbar-color);
+      --bs-nav-link-hover-color: var(--bs-navbar-hover-color);
+      --bs-nav-link-disabled-color: var(--bs-navbar-disabled-color);
+      display: flex;
+      flex-direction: column;
+      padding-left: 0;
+      margin-bottom: 0;
+      list-style: none
+    }
+
+    .navbar-nav .nav-link.active {
+      color: var(--bs-navbar-active-color)
+    }
+
+    .navbar-collapse {
+      flex-grow: 1;
+      flex-basis: 100%;
+      align-items: center
+    }
+
+    .navbar-toggler {
+      padding: var(--bs-navbar-toggler-padding-y) var(--bs-navbar-toggler-padding-x);
+      font-size: var(--bs-navbar-toggler-font-size);
+      line-height: 1;
+      color: var(--bs-navbar-color);
+      background-color: transparent;
+      border: var(--bs-border-width) solid var(--bs-navbar-toggler-border-color);
+      border-radius: var(--bs-navbar-toggler-border-radius)
+    }
+
+    .navbar-toggler-icon {
+      display: inline-block;
+      width: 1.5em;
+      height: 1.5em;
+      vertical-align: middle;
+      background-image: var(--bs-navbar-toggler-icon-bg);
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: 100%
+    }
+
+    @media (min-width:992px) {
+      .navbar-expand-lg {
+        flex-wrap: nowrap;
+        justify-content: flex-start
+      }
+
+      .navbar-expand-lg .navbar-nav {
+        flex-direction: row
+      }
+
+      .navbar-expand-lg .navbar-nav .nav-link {
+        padding-right: var(--bs-navbar-nav-link-padding-x);
+        padding-left: var(--bs-navbar-nav-link-padding-x)
+      }
+
+      .navbar-expand-lg .navbar-collapse {
+        display: flex !important;
+        flex-basis: auto
+      }
+
+      .navbar-expand-lg .navbar-toggler {
+        display: none
+      }
+    }
+
+    :root {
+      --bs-btn-close-filter:
+    }
+
+    :root {
+      --bs-carousel-indicator-active-bg: #fff;
+      --bs-carousel-caption-color: #fff;
+      --bs-carousel-control-icon-filter:
+    }
+
+    .d-flex {
+      display: flex !important
+    }
+
+    .d-none {
+      display: none !important
+    }
+
+    .position-relative {
+      position: relative !important
+    }
+
+    .border {
+      border: var(--bs-border-width) var(--bs-border-style) var(--bs-border-color) !important
+    }
+
+    .border-0 {
+      border: 0 !important
+    }
+
+    .flex-row {
+      flex-direction: row !important
+    }
+
+    .flex-row-reverse {
+      flex-direction: row-reverse !important
+    }
+
+    .flex-wrap {
+      flex-wrap: wrap !important
+    }
+
+    .justify-content-start {
+      justify-content: flex-start !important
+    }
+
+    .justify-content-center {
+      justify-content: center !important
+    }
+
+    .justify-content-between {
+      justify-content: space-between !important
+    }
+
+    .align-items-center {
+      align-items: center !important
+    }
+
+    .mx-auto {
+      margin-right: auto !important;
+      margin-left: auto !important
+    }
+
+    .me-3 {
+      margin-right: 1rem !important
+    }
+
+    .me-4 {
+      margin-right: 1.5rem !important
+    }
+
+    .ms-4 {
+      margin-left: 1.5rem !important
+    }
+
+    .px-0 {
+      padding-right: 0 !important;
+      padding-left: 0 !important
+    }
+
+    .pb-0 {
+      padding-bottom: 0 !important
+    }
+
+    .gap-3 {
+      gap: 1rem !important
+    }
+
+    .gap-4 {
+      gap: 1.5rem !important
+    }
+
+    .text-decoration-none {
+      text-decoration: none !important
+    }
+
+    .text-decoration-underline {
+      text-decoration: underline !important
+    }
+
+    .text-dark {
+      --bs-text-opacity: 1;
+      color: rgba(var(--bs-dark-rgb), var(--bs-text-opacity)) !important
+    }
+
+    @media (min-width:768px) {
+      .d-md-flex {
+        display: flex !important
+      }
+
+      .me-md-3 {
+        margin-right: 1rem !important
+      }
+
+      .pt-md-4 {
+        padding-top: 1.5rem !important
+      }
+
+      .gap-md-0 {
+        gap: 0 !important
+      }
+    }
+
+    @media (min-width:992px) {
+      .d-lg-block {
+        display: block !important
+      }
+
+      .flex-lg-row {
+        flex-direction: row !important
+      }
+
+      .gap-lg-0 {
+        gap: 0 !important
+      }
+    }
+
+    :root {
+      --primary-color: #E41E1E;
+      --secondary-color: #FAE6E7;
+      --brand-color: #081A70;
+      --text-color: #333333;
+      --black-1: #0B0F0E;
+      --bg-white: #FFFFFF;
+      --text-white: #FFFFFF;
+      --text-dark: #424242;
+      --text-black: #000000;
+      --text-muted: #535353;
+      --border-radius: 8px;
+      --font-poppins: 'Poppins', sans-serif;
+      --font-rajdhani: 'Rajdhani', sans-serif;
+      --accent-color: #D33742;
+      --option-hover-bg: #ffe5e5;
+      --option-focus-bg: #ff4d4d;
+      --input-bg: #f9f9f9;
+      --input-color: #333
+    }
+
+    body {
+      font-family: var(--font-poppins);
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-white);
+      box-sizing: border-box;
+      color: var(--text-color);
+      font-size: clamp(14px, 1.2vw, 18px)
+    }
+
+    li {
+      font-size: clamp(14px, 1vw, 16px);
+      line-height: 1.6
+    }
+
+    .btn-danger {
+      background-color: var(--primary-color) !important
+    }
+
+    .form-select {
+      color: #545454 !important
+    }
+
+    .secondary-bg {
+      background-color: var(--secondary-color)
+    }
+
+    select {
+      appearance: base-select !important
+    }
+
+    ::picker-icon {
+      display: none !important
+    }
+
+    ::checkmark {
+      display: none !important
+    }
+
+    .header {
+      width: 100%;
+      height: auto;
+      flex-shrink: 0
+    }
+
+    .promo-banner {
+      padding: 12px 0;
+      background-color: var(--secondary-color)
+    }
+
+    .promo-banner a {
+      color: #000000
+    }
+
+    .search-bar-form {
+      min-width: max-content
+    }
+
+    .search-bar {
+      min-width: 100%
+    }
+
+    .search-input {
+      background-color: transparent;
+      padding: 12.5px 16px;
+      border: 1px solid #FFF;
+      border-radius: 104px;
+      color: var(--text-white);
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 130%;
+      outline: none
+    }
+
+    .category-select,
+    .category-select option {
+      padding: 14px 16px
+    }
+
+    @media screen and (max-width:980px) {
+      .search-bar-form {
+        min-width: unset
+      }
+
+      .m-menu-bg {
+        margin-top: 20px !important
+      }
+    }
+
+    .header-logo {
+      height: 51px
+    }
+
+    .border-separetor {
+      color: #545454;
+      border-left: 1px solid #545454 !important;
+      height: -webkit-fill-available
+    }
+
+    .text-545454 {
+      color: #545454 !important
+    }
+
+    .cart-count-badge {
+      position: absolute;
+      top: -4px;
+      right: -4px;
+      background-color: var(--primary-color);
+      color: var(--text-white);
+      font-size: 14px;
+      font-weight: bold;
+      padding: 2px 6px;
+      border-radius: 50%;
+      line-height: 1;
+      min-width: 20px;
+      text-align: center
+    }
+
+    .form-select.category-select {
+      width: 130px;
+      max-width: 160px;
+      border-right: 0
+    }
+
+    .m-menu-bg {
+      font-size: 14px;
+      margin-top: 36px
+    }
+
+    .navbar-nav .nav-link {
+      padding: unset !important;
+      color: var(--text-color);
+      font-weight: 400 !important;
+      font-size: 18px !important;
+      font-family: var(--font-poppins) !important
+    }
+
+    .m-menu-bg .navbar {
+      padding: 0
+    }
+
+    .dropdown-menu {
+      background: #fff;
+      border: none;
+      border-radius: 6px;
+      border-top-left-radius: 0 !important;
+      border-top-right-radius: 0 !important;
+      width: 220px;
+      padding: 0;
+      animation: fadeIn 0.3s ease-in-out
+    }
+
+    .dropdown-item {
+      padding: 14px 18px;
+      color: #5B5B5B;
+      font-weight: 500;
+      font-size: 14px;
+      border-bottom: 1px solid #D0D0D0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between
+    }
+
+    .dropdown-menu li:last-child .dropdown-item {
+      font-weight: 500;
+      border-bottom: none
+    }
+
+    .dropdown-submenu {
+      position: relative
+    }
+
+    .dropdown-submenu .dropdown-item::after {
+      display: none
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(-10px)
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0)
+      }
+    }
+
+    .all-categories {
+      border-top-right-radius: 8px !important;
+      border-top-left-radius: 8px !important;
+      color: #fff;
+      background: var(--primary-color);
+      padding: 16px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      width: 252px !important;
+      text-decoration: none
+    }
+
+    .custom-dropdown .dropdown-menu {
+      width: 100% !important
+    }
+
+    .search-btn {
+      color: #fff !important;
+      padding: 12.5px 28px;
+      background: var(--primary-color) !important
+    }
+
+    .m-menu-bg .dropdown-toggle::after {
+      display: none !important
+    }
+
+    .all-categories-text {
+      padding: 0
+    }
+
+    .dropdown-menu {
+      min-width: 200px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1)
+    }
+
+    .dropdown-submenu {
+      position: relative
+    }
+
+    .dropdown-icon {
+      width: 16px;
+      height: 16px;
+      margin-left: 8px;
+      vertical-align: middle
+    }
+
+    @media screen and (max-width:768px) {
+      .form-select.category-select {
+        max-width: 130px
+      }
+    }
+
+    @media (max-width:348px) {
+      .header-logo {
+        height: 45px !important
+      }
+
+      .all-categories {
+        width: unset !important
+      }
+
+      .custom-dropdown {
+        width: auto !important
+      }
+    }
+
+    @media (max-width:768px) {
+      .search-btn {
+        padding: 12.5px 20px !important
+      }
+
+      .header-logo {
+        height: auto
+      }
+    }
+
+    @media screen and (max-width:992px) {
+      .nav-small {
+        position: fixed;
+        z-index: 999;
+        bottom: 0;
+        background: var(--secondary-color);
+        width: 100%;
+        display: flex !important;
+        justify-content: space-between !important;
+        left: 0px;
+        padding: 10px 16px !important
+      }
+
+      .cart-count-badge {
+        display: flex;
+        border: 1px solid var(--bg-white)
+      }
+    }
+
+    @media screen and (max-width:991px) {
+      .m-menu-bg .navbar-toggler {
+        border: none;
+        padding: 0
+      }
+
+      .all-categories {
+        min-width: 160px
+      }
+    }
+
+    @media (max-width:768px) {
+      .dropdown-menu {
+        min-width: 100%;
+        border: none;
+        box-shadow: none;
+        background-color: #f8f9fa
+      }
+
+      .dropdown-item {
+        font-size: 14px;
+        padding: 8px 15px
+      }
+
+      .custom-dropdown {
+        display: block;
+        width: 250px
+      }
+
+      .custom-dropdown>.dropdown-toggle {
+        display: flex;
+        align-items: center
+      }
+    }
+
+    :root {
+      --bs-accordion-btn-icon-width: 12px !important
+    }
+  </style>
+  <link rel="stylesheet" href="assets/swiper-js/swiper-bundle.min.css">
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.13.1/font/bootstrap-icons.min.css"
+    as="style" onload="this.rel='stylesheet'">
+  <noscript>
+    <link rel="stylesheet" href="assets/swiper-js/swiper-bundle.min.css">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.13.1/font/bootstrap-icons.min.css">
+  </noscript>
+
+  <link rel="stylesheet" href="assets/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/product-details.css">
+  <style>
+    .dropdown-custom{
+  position:relative;
+  height:32px;
+  width:300px;
+  border:1px solid #ddd;
+  border-radius:3px;
+  margin:12px;
+  
+  &::before{
+    content:'';
+    display:inline-block;
+    width:10px;
+    height:10px;
+    border-width:2px 2px 0 0;
+    border-color:#666;
+    border-style:solid;
+    transform:rotate(135deg);
+    position:absolute;
+    right:8px;
+    top:8px;
+  }
+  
+  input[type="radio"]{
+    display:none;
+  }
+  
+  input[type="radio"] + label{
+    height:0;
+    opacity:0;
+    display:block;
+    transform:scale(0);
+    overflow:hidden;
+    cursor:pointer;
+    box-sizing:border-box;
+    padding:0;
+    
+    &:hover{
+      font-weight:bold;
+    }
+  }
+  
+  input[type="radio"]:checked + label{
+    height:auto;
+    opacity:1;
+    padding:8px 12px;
+    display:block;
+    transform:scale(1);
+  }
+  
+  .dropdown-trigger{
+    position:absolute;
+    left:0;
+    top:0;
+    width:100%;
+    opacity:0;
+    z-index:2;
+    box-sizing:border-box;
+    padding:8px 12px;
+    
+    &:focus{         
+      ~ label, ~ ul input[type="radio"] + label{
+        height:auto;
+        opacity:1;
+        transform:scale(1);
+        position:relative;
+        padding:8px 12px;
+        display:block; 
+      } 
+      
+      ~ ul{
+        border:1px solid #ddd;
+        box-shadow:0 2px 5px rgba(0,0,0,.2);
+        margin:5px 0;
+        border-radius:3px;
+        position:absolute;
+        width:100%;
+      }
+    }
+  }
+}
+
+  </style>
+</head>
+
+<body>
+
+  <header class="header">
+
+    <!-- header top start -->
+    <!-- Promo Banner -->
+    <div class="promo-banner">
+      <div class="container d-flex flex-wrap gap-3 gap-md-0 justify-content-between align-items-center">
+        <div class="promo-text text-dark">
+          Get Upto 25% Cashback On First Order:
+          GET25OFF - <a href="#" class="text-decoration-underline text-dark">SHOP NOW</a>
+        </div>
+        <div class="d-md-flex d-none align-items-center">
+          <a href="#" class="me-4 text-decoration-none text-545454">Help Center</a>
+          <div class="border-separetor me-4"></div>
+          <div class="dropdown me-4">
+            <a class="dropdown-toggle text-decoration-none text-545454" href="#" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false" id="currencyDropdown">
+              USD $
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">USD $</a></li>
+              <li><a class="dropdown-item" href="#">EUR €</a></li>
+              <li><a class="dropdown-item" href="#">BDT ৳</a></li>
+            </ul>
+          </div>
+
+          <div class="border-separetor me-4"></div>
+
+          <div class="dropdown">
+            <a class="dropdown-toggle text-decoration-none text-545454" href="#" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              English
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">English</a></li>
+              <li><a class="dropdown-item" href="#">বাংলা</a></li>
+              <li><a class="dropdown-item" href="#">Français</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- header top end -->
+    <!-- Navigation Start  -->
+    <div class="container">
+      <nav class="navbar navbar-expand-lg navbar-light pt-md-4 pb-0">
+        <div class="container-fluid flex-lg-row px-0 justify-content-center">
+          <div class="col-lg-3 col px-0">
+            <div class="d-flex justify-content-between align-items-center w-100">
+              <a class="navbar-brand" href="/">
+                <div class="d-flex align-items-center justify-content-center">
+                  <div class="">
+                    <img src="assets/img/header.logo.png" alt="Logo" fetchpriority="high" decoding="async"
+                      loading="eager" class="header-logo">
+                  </div>
+                </div>
+              </a>
+              <div class="">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#navbarTogglerDemo03" aria-controls="navbarTogglerDemo03" aria-expanded="false"
+                  aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon search-toggle-icon"></span>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 px-0">
+            <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
+              <div class="mx-auto w-100">
+                <form class="search-bar-form">
+                  <div class="input-group search-bar">
+                    <!-- Category select -->
+                    <select class="form-select category-select" aria-label="Choose a category">
+                      <option selected="">Categories</option>
+                      <option value="mobiles">Mobiles</option>
+                      <option value="laptops">Laptops</option>
+                      <option value="accessories">Accessories</option>
+                    </select>
+                    <div class="d-flex align-items-center">
+                      <div class=""
+                        style="width: 1px !important;height: 22px !important;background: #545454 !important;z-index: 999;">
+                      </div>
+                    </div>
+                    <!-- Search input -->
+                    <input type="text" class="form-control search-input border" style="border-left: 0 !important;"
+                      placeholder="Search">
+
+                    <!-- Search button -->
+                    <button class="btn btn-danger search-btn border-0" type="submit">Search</button>
+                  </div>
+                </form>
+
+              </div>
+
+            </div>
+          </div>
+          <div class="col-lg-3 px-0">
+            <ul
+              class="navbar-nav d-flex flex-row gap-4 align-items-center justify-content-lg-end justify-content-center nav-small">
+              <li class="nav-item d-lg-none">
+                <a class="nav-link active" aria-current="page" href="/">
+                  <span class="menu-icon">
+                    <img src="assets/img/header/hopn.png" fetchpriority="high" decoding="async" loading="eager"
+                      alt="compare-outline">
+                  </span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">
+                  <span class="menu-icon">
+                    <img src="assets/img/header/famicons_git-compare-outline.png" fetchpriority="high" decoding="async"
+                      loading="eager" alt="compare-outline">
+                  </span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">
+                  <span class="menu-icon">
+                    <img src="assets/img/header/love.png" fetchpriority="high" decoding="async" loading="eager"
+                      alt="favorite icon">
+                  </span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">
+                  <span class="menu-icon position-relative">
+                    <img src="assets/img/header/file.png" fetchpriority="high" decoding="async" loading="eager"
+                      alt="cart icon">
+                    <span class="cart-count-badge">3</span> <!-- Example count -->
+                  </span>
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="/signin.html">
+                  <span class="menu-icon">
+                    <img src="assets/img/header/iconamoon_profile-light.png" fetchpriority="high" decoding="async"
+                      loading="eager" alt="account icon">
+                  </span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <div class="m-menu-bg secondary-bg">
+      <nav class="navbar navbar-expand-lg navbar-light container">
+        <div class="container-fluid">
+          <div class="row w-100 align-items-center">
+
+            <!-- LEFT COLUMN: All Categories + Mobile Toggler -->
+            <div class="col-lg-3 d-flex align-items-center">
+              <!-- Mobile toggler (visible only on < lg) -->
+              <button class="navbar-toggler me-3 d-lg-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+
+              <!-- All Categories dropdown -->
+              <div class="all-categories-custom-dropdown custom-dropdown dropdown">
+                <a class="dropdown-toggle all-categories d-flex align-items-center justify-content-between" href="#"
+                  id="customDropdown" role="button" aria-expanded="false">
+                  <span class="d-none d-lg-block me-3">
+                    <svg width="19" height="17" viewBox="0 0 19 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M0 0V2.43902H19V0H0ZM0 7.2439V9.68293H19V7.2439H0ZM0 14.561V17H19V14.561H0Z"
+                        fill="white" />
+                    </svg>
+                  </span>
+                  <span class="all-categories-text">
+                    All Categories
+                  </span>
+                  <span class="ms-4">
+                    <svg class="dropdown-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M9 18l6-6-6-6" />
+                    </svg>
+                  </span>
+
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="customDropdown">
+                  <li class="dropdown-submenu">
+                    <a class="dropdown-item dropdown-toggle" href="/category.html" role="button" aria-expanded="false">
+                      Shop By Category 1
+                      <svg class="dropdown-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M9 18l6-6-6-6" />
+                      </svg>
+                    </a>
+                    <ul class="dropdown-menu l1">
+                      <li class="dropdown-submenu">
+                        <a class="dropdown-item dropdown-toggle" href="#" role="button" aria-expanded="false">
+                          Category 1 Sub
+                          <svg class="dropdown-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 18l6-6-6-6" />
+                          </svg>
+                        </a>
+                        <ul class="dropdown-menu l2">
+                          <li class="dropdown-submenu">
+                            <a class="dropdown-item dropdown-toggle" href="#" role="button" aria-expanded="false">
+                              Category 1 Sub 1 Sub
+                              <svg class="dropdown-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M9 18l6-6-6-6" />
+                              </svg>
+                            </a>
+                            <ul class="dropdown-menu l3">
+                              <li>
+                                <a class="dropdown-item" href="#">Level 5</a>
+                              </li>
+                              <li>
+                                <a class="dropdown-item" href="#">Level 5 Item</a>
+                              </li>
+                            </ul>
+                          </li>
+                          <li>
+                            <a class="dropdown-item" href="#">Level 4 Item</a>
+                          </li>
+                        </ul>
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="#">Level 3 Item</a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">Shop By Category 2</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">Shop By Category 2</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">Shop By Category 2</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">Shop By Category 2</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">Shop By Category 2</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">Shop By Category 2</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">Shop By Category 2</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">Shop By Category 2</a>
+                  </li>
+                  <li class="position-absolute toggle-all-cat">
+
+                    <button class="btn toggle-all-cat" aria-label="Toggle categories">
+                      <svg width="29" height="29" viewBox="0 0 29 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="14.5" cy="14.5" r="14" fill="#B0B0B0" stroke="white" />
+                        <g clip-path="url(#clip0_1582_5484)">
+                          <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M14.297 9.12476L16.9582 11.786L16.293 12.4512L13.9644 10.1225L11.6358 12.4512L10.9706 11.786L13.6318 9.12476C13.72 9.03657 13.8397 8.98702 13.9644 8.98702C14.0891 8.98702 14.2088 9.03657 14.297 9.12476Z"
+                            fill="white" />
+                        </g>
+                        <g clip-path="url(#clip1_1582_5484)">
+                          <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M14.297 14.7703L16.9582 17.4315L16.293 18.0967L13.9644 15.7681L11.6358 18.0967L10.9706 17.4315L13.6318 14.7703C13.72 14.6821 13.8397 14.6325 13.9644 14.6325C14.0891 14.6325 14.2088 14.6821 14.297 14.7703Z"
+                            fill="white" />
+                        </g>
+                        <defs>
+                          <clipPath id="clip0_1582_5484">
+                            <rect width="5.64516" height="11.2903" fill="white"
+                              transform="translate(8.31738 13.9033) rotate(-90)" />
+                          </clipPath>
+                          <clipPath id="clip1_1582_5484">
+                            <rect width="5.64516" height="11.2903" fill="white"
+                              transform="translate(8.31738 19.5488) rotate(-90)" />
+                          </clipPath>
+                        </defs>
+                      </svg>
+
+                    </button>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- MIDDLE COLUMN: Main navigation links -->
+            <div class="col-lg-6 col-9 px-0">
+              <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav align-items-lg-center justify-content-lg-center">
+                  <li class="nav-item"><a class="nav-link" href="/index.html">HOME</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#">SPECIAL</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#">SITE MAP</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#">RETURN</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#">BRAND</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#">BLOG</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#">CONTACT</a></li>
+                </ul>
+                <div class="right-links d-flex d-lg-none align-items-center">
+                  <a href="#" aria-label="Special Offer" class="d-flex align-items-center gap-2 special-offer-link">
+                    <img src="assets/img/header/bxs_offer.svg" fetchpriority="high" alt="Special Offer">
+                    <span>Special Offer!</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- RIGHT COLUMN: Special Offer -->
+            <div class="col-lg-3 d-lg-flex d-none justify-content-lg-end justify-content-center mt-3 mt-lg-0">
+              <div class="right-links d-flex align-items-center">
+                <a href="#" aria-label="Special Offer" class="d-flex align-items-center gap-2 special-offer-link">
+                  <img src="assets/img/header/bxs_offer.svg" fetchpriority="high" alt="Special Offer">
+                  <span>Special Offer!</span>
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </nav>
+    </div>
+    <!-- Navigation End  -->
+  </header>
+
+  <main>
+    <section class="container p-description mt-4">
+      <div class="row justify-content-between align-items-start details-main-container">
+        <div class="col-xl-6">
+          <div class="">
+            <div class="product-details-container" style="width: 100%;">
+              <div class="d-flex slider-and-nav-container">
+                <div style="--swiper-navigation-color: #fff; --swiper-pagination-color: #fff;"
+                  class="swiper product-detailsSwiper2 flex-grow-1">
+                  <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                      <img class="" src="assets/img/peoduct-details/1.png"
+                        srcset="assets/img/peoduct-details/1-333.webp 333w, assets/img/peoduct-details/1-426x427.webp 427w, assets/img/peoduct-details/1.png 563w"
+                        data-original-image="assets/img/peoduct-details/1.png" alt="Product Image" fetchpriority="high"
+                        decoding="async" loading="eager">
+                    </div>
+                    <div class="swiper-slide">
+                      <img
+                        srcset="assets/img/peoduct-details/1-333.webp 333w, assets/img/peoduct-details/1-426x427.webp 427w, assets/img/peoduct-details/1.png 563w"
+                        src="assets/img/peoduct-details/1.png" srcset="assets/img/peoduct-details/1-293x294.webp 230w,
+                      assets/img/peoduct-details/1-426x427.webp 320w, assets/img/peoduct-details/1.png 458w"
+                        data-original-image="assets/img/peoduct-details/1.png" alt="Product Image" fetchpriority="high"
+                        decoding="async" loading="eager">
+                    </div>
+                    <div class="swiper-slide">
+                      <img
+                        srcset="assets/img/peoduct-details/1-333.webp 333w, assets/img/peoduct-details/1-426x427.webp 427w, assets/img/peoduct-details/1.png 563w"
+                        src="assets/img/peoduct-details/1.png" srcset="assets/img/peoduct-details/1-293x294.webp 230w,
+                      assets/img/peoduct-details/1-426x427.webp 320w, assets/img/peoduct-details/1.png 458w"
+                        data-original-image="assets/img/peoduct-details/1.png" alt="Product Image" fetchpriority="high"
+                        decoding="async" loading="eager">
+                    </div>
+                    <div class="swiper-slide">
+                      <img
+                        srcset="assets/img/peoduct-details/1-333.webp 333w, assets/img/peoduct-details/1-426x427.webp 427w, assets/img/peoduct-details/1.png 563w"
+                        src="assets/img/peoduct-details/1.png" srcset="assets/img/peoduct-details/1-293x294.webp 230w,
+                      assets/img/peoduct-details/1-426x427.webp 320w, assets/img/peoduct-details/1.png 458w"
+                        data-original-image="assets/img/peoduct-details/1.png" alt="Product Image" fetchpriority="high"
+                        decoding="async" loading="eager">
+                    </div>
+                    <div class="swiper-slide">
+                      <img
+                        srcset="assets/img/peoduct-details/1-333.webp 333w, assets/img/peoduct-details/1-426x427.webp 427w, assets/img/peoduct-details/1.png 563w"
+                        src="assets/img/peoduct-details/1.png" srcset="assets/img/peoduct-details/1-293x294.webp 230w,
+                      assets/img/peoduct-details/1-426x427.webp 320w, assets/img/peoduct-details/1.png 458w"
+                        data-original-image="assets/img/peoduct-details/1.png" alt="Product Image" fetchpriority="high"
+                        decoding="async" loading="eager">
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+            <div class="swiper product-detailsSwiper product-detailsSwiper-thumbs">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <img src="assets/img/peoduct-details/1.png" alt="Product Image" loading="lazy">
+                </div>
+                <div class="swiper-slide">
+                  <img src="assets/img/peoduct-details/1.png" alt="Product Image" loading="lazy">
+                </div>
+                <div class="swiper-slide">
+                  <img src="assets/img/peoduct-details/1.png" alt="Product Image" loading="lazy">
+                </div>
+                <div class="swiper-slide">
+                  <img src="assets/img/peoduct-details/1.png" alt="Product Image" loading="lazy">
+                </div>
+                <div class="swiper-slide">
+                  <img src="assets/img/peoduct-details/1.png" alt="Product Image" loading="lazy">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-6 ">
+          <div class="" id="preview">
+            <div class="zoom-image-container d-none" style="z-index: 999;"></div>
+            <div class="">
+              <h4 class="title3 mb-3">Casio Edifice Solar Powered </h4>
+              <div class="d-flex align-items-center gap-3 flex-wrap supplier mb-20"> <span
+                  class="text-muted">Smartphone</span>
+                <ul class="d-flex mb-0 gap-5">
+                  <li><span class="text-muted">Sold 500+</span></li>
+                  <li class="d-flex align-items-center gap-2">
+                    <span>
+                      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                          d="M6.42066 10.275L3.30816 12.15C3.17066 12.2375 3.02691 12.275 2.87691 12.2625C2.72691 12.25 2.59566 12.2 2.48316 12.1125C2.37066 12.025 2.28316 11.9158 2.22066 11.7847C2.15816 11.6538 2.14566 11.5068 2.18316 11.3438L3.00816 7.8L0.251907 5.41875C0.126907 5.30625 0.0489068 5.178 0.0179068 5.034C-0.0130932 4.89 -0.0038432 4.7495 0.0456568 4.6125C0.0951568 4.4755 0.170157 4.363 0.270657 4.275C0.371157 4.187 0.508657 4.13075 0.683157 4.10625L4.32066 3.7875L5.72691 0.45C5.78941 0.3 5.88641 0.1875 6.01791 0.1125C6.14941 0.0374999 6.28366 0 6.42066 0C6.55766 0 6.69191 0.0374999 6.82341 0.1125C6.95491 0.1875 7.05191 0.3 7.11441 0.45L8.52066 3.7875L12.1582 4.10625C12.3332 4.13125 12.4707 4.1875 12.5707 4.275C12.6707 4.3625 12.7457 4.475 12.7957 4.6125C12.8457 4.75 12.8552 4.89075 12.8242 5.03475C12.7932 5.17875 12.7149 5.30675 12.5894 5.41875L9.83316 7.8L10.6582 11.3438C10.6957 11.5063 10.6832 11.6533 10.6207 11.7847C10.5582 11.9163 10.4707 12.0255 10.3582 12.1125C10.2457 12.1995 10.1144 12.2495 9.96441 12.2625C9.81441 12.2755 9.67066 12.238 9.53316 12.15L6.42066 10.275Z"
+                          fill="#E8CF0F" />
+                      </svg>
+                    </span>
+                    <span class="fw-semibold">4.8</span> <span class="text-muted">(241)</span>
+                  </li>
+                </ul>
+                <!-- Rating -->
+              </div>
+            </div>
+            <form action="/cart.html" method="get">
+              <div class="description">
+                <p class="mb-2 text-dark">Select Color</p>
+                <div class="d-flex size-button-container flex-wrap mb-4">
+                  <!-- Size 6 -->
+                  <input type="radio" class="btn-check d-none" name="color" id="color6" value="red">
+                  <label class="color-button" for="color6">Red</label>
+
+                  <!-- Size 8 -->
+                  <input type="radio" class="btn-check d-none" name="color" id="color8" value="green">
+                  <label class="color-button" for="color8">Green</label>
+
+                  <!-- Size 10 -->
+                  <input type="radio" class="btn-check d-none" name="color" id="color10" value="sliver">
+                  <label class="color-button" for="color10">Sliver</label>
+
+                  <!-- Size 14 -->
+                  <input type="radio" class="btn-check d-none" name="color" id="color14" value="yellow">
+                  <label class="color-button" for="color14">Yellow</label>
+                </div>
+
+                <div class="d-flex justify-content-between">
+                  <p class="mb-2 text-dark">Select Size</p>
+                </div>
+                <div class="d-flex size-button-container flex-wrap mb-4">
+                  <!-- Size 6 -->
+                  <input type="radio" class="btn-check d-none" name="size" id="size6" value="s">
+                  <label class="size-button" for="size6">S</label>
+
+                  <!-- Size 8 -->
+                  <input type="radio" class="btn-check d-none" name="size" id="size8" value="m">
+                  <label class="size-button" for="size8">M</label>
+
+                  <!-- Size 10 -->
+                  <input type="radio" class="btn-check d-none" name="size" id="size10" value="l">
+                  <label class="size-button" for="size10">L</label>
+
+                  <!-- Size 14 -->
+                  <input type="radio" class="btn-check d-none" name="size" id="size14" value="XL">
+                  <label class="size-button" for="size14">XL</label>
+
+                </div>
+                <p class="mb-2 text-dark">Description:</p>
+                <p class="mb-4 read-more">Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                  Lorem
+                  Ipsum has been the industry's standard dummy text ever since the 1500s,</p>
+                <p class="mb-2 text-dark">Product Feature</p>
+                <ul class="mb-4" style="margin-left: -12px;">
+                  <li>Display: 6.7" FHD+ Super AMOLED 120Hz, Always-on Display</li>
+                  <li>Processor: Exynos 1280 (5nm)</li>
+                  <li>Camera: Triple 50+8+2 MP on Rear, 13 MP Selfie</li>
+                  <li>Features: IP67, Side Fingerprint, 25W Fast Charging</li>
+                </ul>
+                <p class="mb-2 text-dark">Availability</p>
+                <p>In Stock - Ship in 1-2 Business Day</p>
+                <p class="mb-2 text-dark">Quantity</p>
+                <div class="d-flex flex-wrap gap-3 justify-content-between align-items-center">
+                  <div class="d-flex align-items-center">
+                    <div class="">
+                      <div class="input-group quantity-stepper me-4">
+                        <button class="btn btn-outline-secondary btn-minus" type="button">−</button>
+                        <input type="text" name="quantity" min="0" class="form-control text-center" value="1"
+                          aria-label="Quantity">
+                        <button class="btn btn-outline-secondary btn-plus" type="button">+</button>
+                      </div>
+                    </div>
+                    <h5 class="text-dark mb-0">
+                      <strong>$250</strong>
+                    </h5>
+                  </div>
+                  <div class="">
+                    <button class="btn btn-outline-dark chceckout btn-common add-to-cart no-transition">Add to
+                      Cart</button>
+                    <button class="btn btn-danger checkout details btn-common border-0">Buy Now</button>
+                  </div>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="">
+      <h2 class="visually-hidden">description tabs</h2>
+      <div class="container mt-4 ">
+        <!-- Nav tabs -->
+        <ul class="nav nav-tabs align-items-end gap-md-3 gap-1" id="productTab" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="desc-tab" data-bs-toggle="tab" data-bs-target="#desc" type="button"
+              role="tab" aria-controls="desc" aria-selected="true">
+              Description
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="info-tab" data-bs-toggle="tab" data-bs-target="#info" type="button" role="tab"
+              aria-controls="info" aria-selected="false">
+              Additional Information
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="reviews-tab" data-bs-toggle="tab" data-bs-target="#reviews" type="button"
+              role="tab" aria-controls="reviews" aria-selected="false">
+              Reviews (3)
+            </button>
+          </li>
+        </ul>
+
+        <!-- Tab content -->
+        <div class="tab-content border border-top-0 p-3" id="productTabContent">
+          <div class="tab-pane fade show active" id="desc" role="tabpanel" aria-labelledby="desc-tab">
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In sit amet porttitor eros. Praesent quis diam
+              placerat, accumsan velit interdum, accumsan orci. Nunc libero sem, elementum in semper in, sollicitudin
+              vitae dolor. Etiam sed tempus nisl. Integer vel diam nulla. Suspendisse et aliquam est. Nulla molestie
+              ante et tortor sollicitudin, at elementum odio lobortis. Pellentesque neque enim, feugiat in elit sed,
+              pharetra tempus metus. Pellentesque non lorem nunc. Pellentesque habitant morbi tristique senectus et
+              netus et malesuada fames ac turpis egestas.</p>
+            <p>Sed consequat orci vel rutrum blandit. Nam non leo vel risus cursus porta quis non nulla. Vestibulum
+              vitae pellentesque nunc. In hac habitasse platea dictumst. Cras egestas, turpis a malesuada mollis, magna
+              tortor scelerisque urna, in pellentesque diam tellus sit amet velit. Donec vel rhoncus nisi, eget placerat
+              elit. Phasellus dignissim nisl vel lectus vehicula, eget vehicula nisl egestas. Duis pretium sed risus
+              dapibus egestas. Nam lectus felis, sodales sit amet turpis se.</p>
+            <!-- your longer lorem ipsum here -->
+            <div class="">
+              <img class="img-fluid" src="assets/img/peoduct-details/description/1.png"
+                srcset="assets/img/peoduct-details/description/1-480.webp 480w, assets/img/peoduct-details/description/1-768.webp 768w, assets/img/peoduct-details/description/1-1037.webp 1037w"
+                alt="">
+            </div>
+          </div>
+          <div class="tab-pane fade" id="info" role="tabpanel" aria-labelledby="info-tab">
+            <ul class="mb-0" style="margin-left: -12px;">
+              <li>7P aspherical high-transparency lens</li>
+              <li>Anti-glare lens coating</li>
+              <li>Spin-coated infrared light filter</li>
+              <li>Lens edge ink coating technology</li>
+            </ul>
+          </div>
+          <div class="tab-pane fade" id="reviews" role="tabpanel" aria-labelledby="reviews-tab">
+            <section>
+              <div class="">
+                <div class="rating-container">
+                  <div class="row gap-5 gap-md-0">
+                    <div class="col-md-4">
+
+                      <div class="">
+                        <div class="rating d-flex align-items-center">
+
+                          <div class="circular-chart me-3">
+                            <div class="svg-arc-chart ">
+                              <svg viewBox="0 0 84 84" width="84" height="84">
+                                <circle cx="42" cy="42" r="39" stroke="#eee" stroke-width="6" fill="none" />
+                                <circle id="arcProgress" cx="42" cy="42" r="39" stroke="#FFA439" stroke-width="6"
+                                  fill="none" stroke-linecap="round" stroke-dasharray="0 245"
+                                  transform="rotate(-15 42 42)" />
+                                <text x="42" y="48" text-anchor="middle" font-size="16" fill="#333"
+                                  id="arcValue">0%</text>
+                              </svg>
+                            </div>
+                          </div>
+                          <div class="">
+                            <div class="rating-star-container">
+                              <span class="rating-star">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"
+                                  fill="none">
+                                  <path
+                                    d="M11.4416 2.92544L12.9083 5.85877C13.1083 6.26711 13.6416 6.65877 14.0916 6.73377L16.7499 7.17544C18.4499 7.45877 18.8499 8.69211 17.6249 9.90877L15.5583 11.9754C15.2083 12.3254 15.0166 13.0004 15.1249 13.4838L15.7166 16.0421C16.1833 18.0671 15.1083 18.8504 13.3166 17.7921L10.8249 16.3171C10.3749 16.0504 9.63326 16.0504 9.17492 16.3171L6.68326 17.7921C4.89992 18.8504 3.81659 18.0588 4.28326 16.0421L4.87492 13.4838C4.98326 13.0004 4.79159 12.3254 4.44159 11.9754L2.37492 9.90877C1.15826 8.69211 1.54992 7.45877 3.24992 7.17544L5.90826 6.73377C6.34992 6.65877 6.88326 6.26711 7.08326 5.85877L8.54992 2.92544C9.34992 1.33377 10.6499 1.33377 11.4416 2.92544Z"
+                                    fill="#FFA439" />
+                                </svg>
+                              </span>
+                              <span class="rating-star">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"
+                                  fill="none">
+                                  <path
+                                    d="M11.4416 2.92544L12.9083 5.85877C13.1083 6.26711 13.6416 6.65877 14.0916 6.73377L16.7499 7.17544C18.4499 7.45877 18.8499 8.69211 17.6249 9.90877L15.5583 11.9754C15.2083 12.3254 15.0166 13.0004 15.1249 13.4838L15.7166 16.0421C16.1833 18.0671 15.1083 18.8504 13.3166 17.7921L10.8249 16.3171C10.3749 16.0504 9.63326 16.0504 9.17492 16.3171L6.68326 17.7921C4.89992 18.8504 3.81659 18.0588 4.28326 16.0421L4.87492 13.4838C4.98326 13.0004 4.79159 12.3254 4.44159 11.9754L2.37492 9.90877C1.15826 8.69211 1.54992 7.45877 3.24992 7.17544L5.90826 6.73377C6.34992 6.65877 6.88326 6.26711 7.08326 5.85877L8.54992 2.92544C9.34992 1.33377 10.6499 1.33377 11.4416 2.92544Z"
+                                    fill="#FFA439" />
+                                </svg>
+                              </span>
+                              <span class="rating-star">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"
+                                  fill="none">
+                                  <path
+                                    d="M11.4416 2.92544L12.9083 5.85877C13.1083 6.26711 13.6416 6.65877 14.0916 6.73377L16.7499 7.17544C18.4499 7.45877 18.8499 8.69211 17.6249 9.90877L15.5583 11.9754C15.2083 12.3254 15.0166 13.0004 15.1249 13.4838L15.7166 16.0421C16.1833 18.0671 15.1083 18.8504 13.3166 17.7921L10.8249 16.3171C10.3749 16.0504 9.63326 16.0504 9.17492 16.3171L6.68326 17.7921C4.89992 18.8504 3.81659 18.0588 4.28326 16.0421L4.87492 13.4838C4.98326 13.0004 4.79159 12.3254 4.44159 11.9754L2.37492 9.90877C1.15826 8.69211 1.54992 7.45877 3.24992 7.17544L5.90826 6.73377C6.34992 6.65877 6.88326 6.26711 7.08326 5.85877L8.54992 2.92544C9.34992 1.33377 10.6499 1.33377 11.4416 2.92544Z"
+                                    fill="#FFA439" />
+                                </svg>
+                              </span>
+                              <span class="rating-star">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"
+                                  fill="none">
+                                  <path
+                                    d="M11.4416 2.92544L12.9083 5.85877C13.1083 6.26711 13.6416 6.65877 14.0916 6.73377L16.7499 7.17544C18.4499 7.45877 18.8499 8.69211 17.6249 9.90877L15.5583 11.9754C15.2083 12.3254 15.0166 13.0004 15.1249 13.4838L15.7166 16.0421C16.1833 18.0671 15.1083 18.8504 13.3166 17.7921L10.8249 16.3171C10.3749 16.0504 9.63326 16.0504 9.17492 16.3171L6.68326 17.7921C4.89992 18.8504 3.81659 18.0588 4.28326 16.0421L4.87492 13.4838C4.98326 13.0004 4.79159 12.3254 4.44159 11.9754L2.37492 9.90877C1.15826 8.69211 1.54992 7.45877 3.24992 7.17544L5.90826 6.73377C6.34992 6.65877 6.88326 6.26711 7.08326 5.85877L8.54992 2.92544C9.34992 1.33377 10.6499 1.33377 11.4416 2.92544Z"
+                                    fill="#FFA439" />
+                                </svg>
+                              </span>
+                              <span class="rating-star">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"
+                                  fill="none">
+                                  <path
+                                    d="M11.4416 2.92544L12.9083 5.85877C13.1083 6.26711 13.6416 6.65877 14.0916 6.73377L16.7499 7.17544C18.4499 7.45877 18.8499 8.69211 17.6249 9.90877L15.5583 11.9754C15.2083 12.3254 15.0166 13.0004 15.1249 13.4838L15.7166 16.0421C16.1833 18.0671 15.1083 18.8504 13.3166 17.7921L10.8249 16.3171C10.3749 16.0504 9.63326 16.0504 9.17492 16.3171L6.68326 17.7921C4.89992 18.8504 3.81659 18.0588 4.28326 16.0421L4.87492 13.4838C4.98326 13.0004 4.79159 12.3254 4.44159 11.9754L2.37492 9.90877C1.15826 8.69211 1.54992 7.45877 3.24992 7.17544L5.90826 6.73377C6.34992 6.65877 6.88326 6.26711 7.08326 5.85877L8.54992 2.92544C9.34992 1.33377 10.6499 1.33377 11.4416 2.92544Z"
+                                    fill="#FFA439" />
+                                </svg>
+                              </span>
+
+                            </div>
+                            <p class="muted">from 1,25k reviews</p>
+                          </div>
+                        </div>
+
+
+                      </div>
+                    </div>
+                    <div class="col-md-8">
+                      <div class="review-list">
+                        <!-- Repeat this block dynamically -->
+                        <div class="review-single-row d-flex align-items-center justify-content-between ">
+                          <div class="d-flex align-items-center gap-1">
+                            <span class="rating-value">5.0</span>
+                            <svg class="rating-star" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                              viewBox="0 0 20 20" fill="none">
+                              <path
+                                d="M11.4416 2.92544L12.9083 5.85877C13.1083 6.26711 13.6416 6.65877 14.0916 6.73377L16.7499 7.17544C18.4499 7.45877 18.8499 8.69211 17.6249 9.90877L15.5583 11.9754C15.2083 12.3254 15.0166 13.0004 15.1249 13.4838L15.7166 16.0421C16.1833 18.0671 15.1083 18.8504 13.3166 17.7921L10.8249 16.3171C10.3749 16.0504 9.63326 16.0504 9.17492 16.3171L6.68326 17.7921C4.89992 18.8504 3.81659 18.0588 4.28326 16.0421L4.87492 13.4838C4.98326 13.0004 4.79159 12.3254 4.44159 11.9754L2.37492 9.90877C1.15826 8.69211 1.54992 7.45877 3.24992 7.17544L5.90826 6.73377C6.34992 6.65877 6.88326 6.26711 7.08326 5.85877L8.54992 2.92544C9.34992 1.33377 10.6499 1.33377 11.4416 2.92544Z"
+                                fill="#FFA439" />
+                            </svg>
+                          </div>
+                          <div class="flex-grow-1 px-3">
+                            <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100"
+                              aria-label="Customer satisfaction 75 percent">
+                              <div class="progress-bar review-progress-bar" style="width: 75%"></div>
+                            </div>
+                          </div>
+                          <div><span class="review-count">5</span></div>
+                        </div>
+                        <div class="review-single-row d-flex align-items-center justify-content-between ">
+                          <div class="d-flex align-items-center gap-1">
+                            <span class="rating-value">4.0</span>
+                            <svg class="rating-star" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                              viewBox="0 0 20 20" fill="none">
+                              <path
+                                d="M11.4416 2.92544L12.9083 5.85877C13.1083 6.26711 13.6416 6.65877 14.0916 6.73377L16.7499 7.17544C18.4499 7.45877 18.8499 8.69211 17.6249 9.90877L15.5583 11.9754C15.2083 12.3254 15.0166 13.0004 15.1249 13.4838L15.7166 16.0421C16.1833 18.0671 15.1083 18.8504 13.3166 17.7921L10.8249 16.3171C10.3749 16.0504 9.63326 16.0504 9.17492 16.3171L6.68326 17.7921C4.89992 18.8504 3.81659 18.0588 4.28326 16.0421L4.87492 13.4838C4.98326 13.0004 4.79159 12.3254 4.44159 11.9754L2.37492 9.90877C1.15826 8.69211 1.54992 7.45877 3.24992 7.17544L5.90826 6.73377C6.34992 6.65877 6.88326 6.26711 7.08326 5.85877L8.54992 2.92544C9.34992 1.33377 10.6499 1.33377 11.4416 2.92544Z"
+                                fill="#FFA439" />
+                            </svg>
+                          </div>
+                          <div class="flex-grow-1 px-3">
+                            <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100"
+                              aria-label="Customer satisfaction 75 percent">
+                              <div class="progress-bar review-progress-bar" style="width: 75%"></div>
+                            </div>
+                          </div>
+                          <div><span class="review-count">4</span></div>
+                        </div>
+                        <div class="review-single-row d-flex align-items-center justify-content-between ">
+                          <div class="d-flex align-items-center gap-1">
+                            <span class="rating-value">3.0</span>
+                            <svg class="rating-star" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                              viewBox="0 0 20 20" fill="none">
+                              <path
+                                d="M11.4416 2.92544L12.9083 5.85877C13.1083 6.26711 13.6416 6.65877 14.0916 6.73377L16.7499 7.17544C18.4499 7.45877 18.8499 8.69211 17.6249 9.90877L15.5583 11.9754C15.2083 12.3254 15.0166 13.0004 15.1249 13.4838L15.7166 16.0421C16.1833 18.0671 15.1083 18.8504 13.3166 17.7921L10.8249 16.3171C10.3749 16.0504 9.63326 16.0504 9.17492 16.3171L6.68326 17.7921C4.89992 18.8504 3.81659 18.0588 4.28326 16.0421L4.87492 13.4838C4.98326 13.0004 4.79159 12.3254 4.44159 11.9754L2.37492 9.90877C1.15826 8.69211 1.54992 7.45877 3.24992 7.17544L5.90826 6.73377C6.34992 6.65877 6.88326 6.26711 7.08326 5.85877L8.54992 2.92544C9.34992 1.33377 10.6499 1.33377 11.4416 2.92544Z"
+                                fill="#FFA439" />
+                            </svg>
+                          </div>
+                          <div class="flex-grow-1 px-3">
+                            <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100"
+                              aria-label="Customer satisfaction 75 percent">
+                              <div class="progress-bar review-progress-bar" style="width: 75%"></div>
+                            </div>
+                          </div>
+                          <div><span class="review-count">3</span></div>
+                        </div>
+                        <div class="review-single-row d-flex align-items-center justify-content-between ">
+                          <div class="d-flex align-items-center gap-1">
+                            <span class="rating-value">2.0</span>
+                            <svg class="rating-star" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                              viewBox="0 0 20 20" fill="none">
+                              <path
+                                d="M11.4416 2.92544L12.9083 5.85877C13.1083 6.26711 13.6416 6.65877 14.0916 6.73377L16.7499 7.17544C18.4499 7.45877 18.8499 8.69211 17.6249 9.90877L15.5583 11.9754C15.2083 12.3254 15.0166 13.0004 15.1249 13.4838L15.7166 16.0421C16.1833 18.0671 15.1083 18.8504 13.3166 17.7921L10.8249 16.3171C10.3749 16.0504 9.63326 16.0504 9.17492 16.3171L6.68326 17.7921C4.89992 18.8504 3.81659 18.0588 4.28326 16.0421L4.87492 13.4838C4.98326 13.0004 4.79159 12.3254 4.44159 11.9754L2.37492 9.90877C1.15826 8.69211 1.54992 7.45877 3.24992 7.17544L5.90826 6.73377C6.34992 6.65877 6.88326 6.26711 7.08326 5.85877L8.54992 2.92544C9.34992 1.33377 10.6499 1.33377 11.4416 2.92544Z"
+                                fill="#FFA439" />
+                            </svg>
+                          </div>
+                          <div class="flex-grow-1 px-3">
+                            <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100"
+                              aria-label="Customer satisfaction 75 percent">
+                              <div class="progress-bar review-progress-bar" style="width: 50%"></div>
+                            </div>
+                          </div>
+                          <div><span class="review-count">50</span></div>
+                        </div>
+                        <div class="review-single-row d-flex align-items-center justify-content-between ">
+                          <div class="d-flex align-items-center gap-1">
+                            <span class="rating-value">1.0</span>
+                            <svg class="rating-star" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                              viewBox="0 0 20 20" fill="none">
+                              <path
+                                d="M11.4416 2.92544L12.9083 5.85877C13.1083 6.26711 13.6416 6.65877 14.0916 6.73377L16.7499 7.17544C18.4499 7.45877 18.8499 8.69211 17.6249 9.90877L15.5583 11.9754C15.2083 12.3254 15.0166 13.0004 15.1249 13.4838L15.7166 16.0421C16.1833 18.0671 15.1083 18.8504 13.3166 17.7921L10.8249 16.3171C10.3749 16.0504 9.63326 16.0504 9.17492 16.3171L6.68326 17.7921C4.89992 18.8504 3.81659 18.0588 4.28326 16.0421L4.87492 13.4838C4.98326 13.0004 4.79159 12.3254 4.44159 11.9754L2.37492 9.90877C1.15826 8.69211 1.54992 7.45877 3.24992 7.17544L5.90826 6.73377C6.34992 6.65877 6.88326 6.26711 7.08326 5.85877L8.54992 2.92544C9.34992 1.33377 10.6499 1.33377 11.4416 2.92544Z"
+                                fill="#FFA439" />
+                            </svg>
+                          </div>
+                          <div class="flex-grow-1 px-3">
+                            <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100"
+                              aria-label="Customer satisfaction 75 percent">
+                              <div class="progress-bar review-progress-bar" style="width: 15%"></div>
+                            </div>
+                          </div>
+                          <div><span class="review-count">1</span></div>
+                        </div>
+                        <!-- End repeat -->
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- Reviews Filter and Review Lists -->
+
+                <div class="d-flex gap-md-5 flex-wrap product-reviews">
+                  <div class="flex-grow-1">
+                    <h2 class="title5 mb-3">Review Lists</h2>
+                    <div class="filter-buttons flex-wrap">
+                      <button class="btn btn-outline-dark btn-common" data-bs-toggle="modal"
+                        data-bs-target="#feedbackModal">Give your Feedback</button>
+                    </div>
+                    <div class="review-content">
+                      <p>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                          <path
+                            d="M11.4416 2.92568L12.9083 5.85902C13.1083 6.26735 13.6416 6.65902 14.0916 6.73402L16.7499 7.17568C18.4499 7.45902 18.8499 8.69235 17.6249 9.90902L15.5583 11.9757C15.2083 12.3257 15.0166 13.0007 15.1249 13.484L15.7166 16.0424C16.1833 18.0674 15.1083 18.8507 13.3166 17.7924L10.8249 16.3174C10.3749 16.0507 9.63326 16.0507 9.17492 16.3174L6.68326 17.7924C4.89992 18.8507 3.81659 18.059 4.28326 16.0424L4.87492 13.484C4.98326 13.0007 4.79159 12.3257 4.44159 11.9757L2.37492 9.90902C1.15826 8.69235 1.54992 7.45902 3.24992 7.17568L5.90826 6.73402C6.34992 6.65902 6.88326 6.26735 7.08326 5.85902L8.54992 2.92568C9.34992 1.33402 10.6499 1.33402 11.4416 2.92568Z"
+                            fill="#FFA439" />
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                          <path
+                            d="M11.4416 2.92568L12.9083 5.85902C13.1083 6.26735 13.6416 6.65902 14.0916 6.73402L16.7499 7.17568C18.4499 7.45902 18.8499 8.69235 17.6249 9.90902L15.5583 11.9757C15.2083 12.3257 15.0166 13.0007 15.1249 13.484L15.7166 16.0424C16.1833 18.0674 15.1083 18.8507 13.3166 17.7924L10.8249 16.3174C10.3749 16.0507 9.63326 16.0507 9.17492 16.3174L6.68326 17.7924C4.89992 18.8507 3.81659 18.059 4.28326 16.0424L4.87492 13.484C4.98326 13.0007 4.79159 12.3257 4.44159 11.9757L2.37492 9.90902C1.15826 8.69235 1.54992 7.45902 3.24992 7.17568L5.90826 6.73402C6.34992 6.65902 6.88326 6.26735 7.08326 5.85902L8.54992 2.92568C9.34992 1.33402 10.6499 1.33402 11.4416 2.92568Z"
+                            fill="#FFA439" />
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                          <path
+                            d="M11.4416 2.92568L12.9083 5.85902C13.1083 6.26735 13.6416 6.65902 14.0916 6.73402L16.7499 7.17568C18.4499 7.45902 18.8499 8.69235 17.6249 9.90902L15.5583 11.9757C15.2083 12.3257 15.0166 13.0007 15.1249 13.484L15.7166 16.0424C16.1833 18.0674 15.1083 18.8507 13.3166 17.7924L10.8249 16.3174C10.3749 16.0507 9.63326 16.0507 9.17492 16.3174L6.68326 17.7924C4.89992 18.8507 3.81659 18.059 4.28326 16.0424L4.87492 13.484C4.98326 13.0007 4.79159 12.3257 4.44159 11.9757L2.37492 9.90902C1.15826 8.69235 1.54992 7.45902 3.24992 7.17568L5.90826 6.73402C6.34992 6.65902 6.88326 6.26735 7.08326 5.85902L8.54992 2.92568C9.34992 1.33402 10.6499 1.33402 11.4416 2.92568Z"
+                            fill="#FFA439" />
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                          <path
+                            d="M11.4416 2.92568L12.9083 5.85902C13.1083 6.26735 13.6416 6.65902 14.0916 6.73402L16.7499 7.17568C18.4499 7.45902 18.8499 8.69235 17.6249 9.90902L15.5583 11.9757C15.2083 12.3257 15.0166 13.0007 15.1249 13.484L15.7166 16.0424C16.1833 18.0674 15.1083 18.8507 13.3166 17.7924L10.8249 16.3174C10.3749 16.0507 9.63326 16.0507 9.17492 16.3174L6.68326 17.7924C4.89992 18.8507 3.81659 18.059 4.28326 16.0424L4.87492 13.484C4.98326 13.0007 4.79159 12.3257 4.44159 11.9757L2.37492 9.90902C1.15826 8.69235 1.54992 7.45902 3.24992 7.17568L5.90826 6.73402C6.34992 6.65902 6.88326 6.26735 7.08326 5.85902L8.54992 2.92568C9.34992 1.33402 10.6499 1.33402 11.4416 2.92568Z"
+                            fill="#FFA439" />
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                          <path
+                            d="M11.4416 2.92568L12.9083 5.85902C13.1083 6.26735 13.6416 6.65902 14.0916 6.73402L16.7499 7.17568C18.4499 7.45902 18.8499 8.69235 17.6249 9.90902L15.5583 11.9757C15.2083 12.3257 15.0166 13.0007 15.1249 13.484L15.7166 16.0424C16.1833 18.0674 15.1083 18.8507 13.3166 17.7924L10.8249 16.3174C10.3749 16.0507 9.63326 16.0507 9.17492 16.3174L6.68326 17.7924C4.89992 18.8507 3.81659 18.059 4.28326 16.0424L4.87492 13.484C4.98326 13.0007 4.79159 12.3257 4.44159 11.9757L2.37492 9.90902C1.15826 8.69235 1.54992 7.45902 3.24992 7.17568L5.90826 6.73402C6.34992 6.65902 6.88326 6.26735 7.08326 5.85902L8.54992 2.92568C9.34992 1.33402 10.6499 1.33402 11.4416 2.92568Z"
+                            fill="#FFA439" />
+                        </svg>
+                      </p>
+                      <h2 class="review-text title6">This is amazing product I have.</h2>
+                      <p class=" subtitle my-0">July 2, 2020 03:29 PM</p>
+                      <div
+                        class="profile-container flex-wrap gap-2 gap-md-0 flex-md-nowrap mt-md-4 d-flex justify-content-between align-items-center">
+                        <div class="user-profile">
+                          <img class="img-fluid" src="assets/img/peoduct-details/description/review/1.png"
+                            alt="Product Image" loading="lazy">
+                          <h2 class="py-0 my-0 title6">Darrell Steward</h2>
+                        </div>
+                        <div class="like-unline d-flex justify-content-center gap-2">
+                          <button class="like btn-common" aria-label="like button">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="24" viewBox="0 0 25 24"
+                              fill="none">
+                              <path
+                                d="M7.97998 18.3505L11.08 20.7505C11.48 21.1505 12.38 21.3505 12.98 21.3505H16.78C17.98 21.3505 19.28 20.4505 19.58 19.2505L21.98 11.9505C22.48 10.5505 21.58 9.35046 20.08 9.35046H16.08C15.48 9.35046 14.98 8.85046 15.08 8.15046L15.58 4.95046C15.78 4.05046 15.18 3.05046 14.28 2.75046C13.48 2.45046 12.48 2.85046 12.08 3.45046L7.97998 9.55046"
+                                stroke="#0B0F0E" stroke-width="1.5" stroke-miterlimit="10" />
+                              <path
+                                d="M2.88 18.3504V8.55039C2.88 7.15039 3.48 6.65039 4.88 6.65039H5.88C7.28 6.65039 7.88 7.15039 7.88 8.55039V18.3504C7.88 19.7504 7.28 20.2504 5.88 20.2504H4.88C3.48 20.2504 2.88 19.7504 2.88 18.3504Z"
+                                stroke="#0B0F0E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+
+                            <span class="ms-2">128</span>
+                          </button>
+                          <button class="unlike d-flex btn-common justify-content-center gap-2"
+                            aria-label="unlike button">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                              fill="none">
+                              <path
+                                d="M7.47998 5.65052L10.58 3.25052C10.98 2.85052 11.88 2.65052 12.48 2.65052H16.28C17.48 2.65052 18.78 3.55052 19.08 4.75052L21.48 12.0505C21.98 13.4505 21.08 14.6505 19.58 14.6505H15.58C14.98 14.6505 14.48 15.1505 14.58 15.8505L15.08 19.0505C15.28 19.9505 14.68 20.9505 13.78 21.2505C12.98 21.5505 11.98 21.1505 11.58 20.5505L7.47998 14.4505"
+                                stroke="#0B0F0E" stroke-width="1.5" stroke-miterlimit="10" />
+                              <path
+                                d="M2.38 5.65059V15.4506C2.38 16.8506 2.98 17.3506 4.38 17.3506H5.38C6.78 17.3506 7.38 16.8506 7.38 15.4506V5.65059C7.38 4.25059 6.78 3.75059 5.38 3.75059H4.38C2.98 3.75059 2.38 4.25059 2.38 5.65059Z"
+                                stroke="#0B0F0E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="hr-container hr-review-filter">
+                      <div class="hr"></div>
+                    </div>
+                    <div class="review-content">
+                      <p>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                          <path
+                            d="M11.4416 2.92568L12.9083 5.85902C13.1083 6.26735 13.6416 6.65902 14.0916 6.73402L16.7499 7.17568C18.4499 7.45902 18.8499 8.69235 17.6249 9.90902L15.5583 11.9757C15.2083 12.3257 15.0166 13.0007 15.1249 13.484L15.7166 16.0424C16.1833 18.0674 15.1083 18.8507 13.3166 17.7924L10.8249 16.3174C10.3749 16.0507 9.63326 16.0507 9.17492 16.3174L6.68326 17.7924C4.89992 18.8507 3.81659 18.059 4.28326 16.0424L4.87492 13.484C4.98326 13.0007 4.79159 12.3257 4.44159 11.9757L2.37492 9.90902C1.15826 8.69235 1.54992 7.45902 3.24992 7.17568L5.90826 6.73402C6.34992 6.65902 6.88326 6.26735 7.08326 5.85902L8.54992 2.92568C9.34992 1.33402 10.6499 1.33402 11.4416 2.92568Z"
+                            fill="#FFA439" />
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                          <path
+                            d="M11.4416 2.92568L12.9083 5.85902C13.1083 6.26735 13.6416 6.65902 14.0916 6.73402L16.7499 7.17568C18.4499 7.45902 18.8499 8.69235 17.6249 9.90902L15.5583 11.9757C15.2083 12.3257 15.0166 13.0007 15.1249 13.484L15.7166 16.0424C16.1833 18.0674 15.1083 18.8507 13.3166 17.7924L10.8249 16.3174C10.3749 16.0507 9.63326 16.0507 9.17492 16.3174L6.68326 17.7924C4.89992 18.8507 3.81659 18.059 4.28326 16.0424L4.87492 13.484C4.98326 13.0007 4.79159 12.3257 4.44159 11.9757L2.37492 9.90902C1.15826 8.69235 1.54992 7.45902 3.24992 7.17568L5.90826 6.73402C6.34992 6.65902 6.88326 6.26735 7.08326 5.85902L8.54992 2.92568C9.34992 1.33402 10.6499 1.33402 11.4416 2.92568Z"
+                            fill="#FFA439" />
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                          <path
+                            d="M11.4416 2.92568L12.9083 5.85902C13.1083 6.26735 13.6416 6.65902 14.0916 6.73402L16.7499 7.17568C18.4499 7.45902 18.8499 8.69235 17.6249 9.90902L15.5583 11.9757C15.2083 12.3257 15.0166 13.0007 15.1249 13.484L15.7166 16.0424C16.1833 18.0674 15.1083 18.8507 13.3166 17.7924L10.8249 16.3174C10.3749 16.0507 9.63326 16.0507 9.17492 16.3174L6.68326 17.7924C4.89992 18.8507 3.81659 18.059 4.28326 16.0424L4.87492 13.484C4.98326 13.0007 4.79159 12.3257 4.44159 11.9757L2.37492 9.90902C1.15826 8.69235 1.54992 7.45902 3.24992 7.17568L5.90826 6.73402C6.34992 6.65902 6.88326 6.26735 7.08326 5.85902L8.54992 2.92568C9.34992 1.33402 10.6499 1.33402 11.4416 2.92568Z"
+                            fill="#FFA439" />
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                          <path
+                            d="M11.4416 2.92568L12.9083 5.85902C13.1083 6.26735 13.6416 6.65902 14.0916 6.73402L16.7499 7.17568C18.4499 7.45902 18.8499 8.69235 17.6249 9.90902L15.5583 11.9757C15.2083 12.3257 15.0166 13.0007 15.1249 13.484L15.7166 16.0424C16.1833 18.0674 15.1083 18.8507 13.3166 17.7924L10.8249 16.3174C10.3749 16.0507 9.63326 16.0507 9.17492 16.3174L6.68326 17.7924C4.89992 18.8507 3.81659 18.059 4.28326 16.0424L4.87492 13.484C4.98326 13.0007 4.79159 12.3257 4.44159 11.9757L2.37492 9.90902C1.15826 8.69235 1.54992 7.45902 3.24992 7.17568L5.90826 6.73402C6.34992 6.65902 6.88326 6.26735 7.08326 5.85902L8.54992 2.92568C9.34992 1.33402 10.6499 1.33402 11.4416 2.92568Z"
+                            fill="#FFA439" />
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                          <path
+                            d="M11.4416 2.92568L12.9083 5.85902C13.1083 6.26735 13.6416 6.65902 14.0916 6.73402L16.7499 7.17568C18.4499 7.45902 18.8499 8.69235 17.6249 9.90902L15.5583 11.9757C15.2083 12.3257 15.0166 13.0007 15.1249 13.484L15.7166 16.0424C16.1833 18.0674 15.1083 18.8507 13.3166 17.7924L10.8249 16.3174C10.3749 16.0507 9.63326 16.0507 9.17492 16.3174L6.68326 17.7924C4.89992 18.8507 3.81659 18.059 4.28326 16.0424L4.87492 13.484C4.98326 13.0007 4.79159 12.3257 4.44159 11.9757L2.37492 9.90902C1.15826 8.69235 1.54992 7.45902 3.24992 7.17568L5.90826 6.73402C6.34992 6.65902 6.88326 6.26735 7.08326 5.85902L8.54992 2.92568C9.34992 1.33402 10.6499 1.33402 11.4416 2.92568Z"
+                            fill="#FFA439" />
+                        </svg>
+                      </p>
+                      <h2 class="review-text title6">This is amazing product I have.</h2>
+                      <p class=" subtitle my-0">July 2, 2020 03:29 PM</p>
+                      <div
+                        class="profile-container d-flex flex-wrap gap-2 gap-md-0 justify-content-between align-items-end">
+                        <div class="user-profile mt-4">
+                          <img src="/assets/img/peoduct-details/description/review/2.png" alt="Product Image"
+                            loading="lazy">
+                          <h2 class="title6 py-0 my-0">Darrell Steward</h2>
+                        </div>
+                        <div class="like-unline d-flex justify-content-center gap-2">
+                          <button class="like btn-common" aria-label="like button">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="24" viewBox="0 0 25 24"
+                              fill="none">
+                              <path
+                                d="M7.97998 18.3505L11.08 20.7505C11.48 21.1505 12.38 21.3505 12.98 21.3505H16.78C17.98 21.3505 19.28 20.4505 19.58 19.2505L21.98 11.9505C22.48 10.5505 21.58 9.35046 20.08 9.35046H16.08C15.48 9.35046 14.98 8.85046 15.08 8.15046L15.58 4.95046C15.78 4.05046 15.18 3.05046 14.28 2.75046C13.48 2.45046 12.48 2.85046 12.08 3.45046L7.97998 9.55046"
+                                stroke="#0B0F0E" stroke-width="1.5" stroke-miterlimit="10" />
+                              <path
+                                d="M2.88 18.3504V8.55039C2.88 7.15039 3.48 6.65039 4.88 6.65039H5.88C7.28 6.65039 7.88 7.15039 7.88 8.55039V18.3504C7.88 19.7504 7.28 20.2504 5.88 20.2504H4.88C3.48 20.2504 2.88 19.7504 2.88 18.3504Z"
+                                stroke="#0B0F0E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+
+                            <span class="ms-2">128</span>
+                          </button>
+                          <button class="unlike d-flex btn-common justify-content-center gap-2"
+                            aria-label="unlike button">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                              fill="none">
+                              <path
+                                d="M7.47998 5.65052L10.58 3.25052C10.98 2.85052 11.88 2.65052 12.48 2.65052H16.28C17.48 2.65052 18.78 3.55052 19.08 4.75052L21.48 12.0505C21.98 13.4505 21.08 14.6505 19.58 14.6505H15.58C14.98 14.6505 14.48 15.1505 14.58 15.8505L15.08 19.0505C15.28 19.9505 14.68 20.9505 13.78 21.2505C12.98 21.5505 11.98 21.1505 11.58 20.5505L7.47998 14.4505"
+                                stroke="#0B0F0E" stroke-width="1.5" stroke-miterlimit="10" />
+                              <path
+                                d="M2.38 5.65059V15.4506C2.38 16.8506 2.98 17.3506 4.38 17.3506H5.38C6.78 17.3506 7.38 16.8506 7.38 15.4506V5.65059C7.38 4.25059 6.78 3.75059 5.38 3.75059H4.38C2.98 3.75059 2.38 4.25059 2.38 5.65059Z"
+                                stroke="#0B0F0E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="hr-container hr-review-filter">
+                      <div class="hr"></div>
+                    </div>
+                    <div class="review-content">
+                      <p><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                          <path
+                            d="M11.4416 2.92568L12.9083 5.85902C13.1083 6.26735 13.6416 6.65902 14.0916 6.73402L16.7499 7.17568C18.4499 7.45902 18.8499 8.69235 17.6249 9.90902L15.5583 11.9757C15.2083 12.3257 15.0166 13.0007 15.1249 13.484L15.7166 16.0424C16.1833 18.0674 15.1083 18.8507 13.3166 17.7924L10.8249 16.3174C10.3749 16.0507 9.63326 16.0507 9.17492 16.3174L6.68326 17.7924C4.89992 18.8507 3.81659 18.059 4.28326 16.0424L4.87492 13.484C4.98326 13.0007 4.79159 12.3257 4.44159 11.9757L2.37492 9.90902C1.15826 8.69235 1.54992 7.45902 3.24992 7.17568L5.90826 6.73402C6.34992 6.65902 6.88326 6.26735 7.08326 5.85902L8.54992 2.92568C9.34992 1.33402 10.6499 1.33402 11.4416 2.92568Z"
+                            fill="#FFA439" />
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                          <path
+                            d="M11.4416 2.92568L12.9083 5.85902C13.1083 6.26735 13.6416 6.65902 14.0916 6.73402L16.7499 7.17568C18.4499 7.45902 18.8499 8.69235 17.6249 9.90902L15.5583 11.9757C15.2083 12.3257 15.0166 13.0007 15.1249 13.484L15.7166 16.0424C16.1833 18.0674 15.1083 18.8507 13.3166 17.7924L10.8249 16.3174C10.3749 16.0507 9.63326 16.0507 9.17492 16.3174L6.68326 17.7924C4.89992 18.8507 3.81659 18.059 4.28326 16.0424L4.87492 13.484C4.98326 13.0007 4.79159 12.3257 4.44159 11.9757L2.37492 9.90902C1.15826 8.69235 1.54992 7.45902 3.24992 7.17568L5.90826 6.73402C6.34992 6.65902 6.88326 6.26735 7.08326 5.85902L8.54992 2.92568C9.34992 1.33402 10.6499 1.33402 11.4416 2.92568Z"
+                            fill="#FFA439" />
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                          <path
+                            d="M11.4416 2.92568L12.9083 5.85902C13.1083 6.26735 13.6416 6.65902 14.0916 6.73402L16.7499 7.17568C18.4499 7.45902 18.8499 8.69235 17.6249 9.90902L15.5583 11.9757C15.2083 12.3257 15.0166 13.0007 15.1249 13.484L15.7166 16.0424C16.1833 18.0674 15.1083 18.8507 13.3166 17.7924L10.8249 16.3174C10.3749 16.0507 9.63326 16.0507 9.17492 16.3174L6.68326 17.7924C4.89992 18.8507 3.81659 18.059 4.28326 16.0424L4.87492 13.484C4.98326 13.0007 4.79159 12.3257 4.44159 11.9757L2.37492 9.90902C1.15826 8.69235 1.54992 7.45902 3.24992 7.17568L5.90826 6.73402C6.34992 6.65902 6.88326 6.26735 7.08326 5.85902L8.54992 2.92568C9.34992 1.33402 10.6499 1.33402 11.4416 2.92568Z"
+                            fill="#FFA439" />
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                          <path
+                            d="M11.4416 2.92568L12.9083 5.85902C13.1083 6.26735 13.6416 6.65902 14.0916 6.73402L16.7499 7.17568C18.4499 7.45902 18.8499 8.69235 17.6249 9.90902L15.5583 11.9757C15.2083 12.3257 15.0166 13.0007 15.1249 13.484L15.7166 16.0424C16.1833 18.0674 15.1083 18.8507 13.3166 17.7924L10.8249 16.3174C10.3749 16.0507 9.63326 16.0507 9.17492 16.3174L6.68326 17.7924C4.89992 18.8507 3.81659 18.059 4.28326 16.0424L4.87492 13.484C4.98326 13.0007 4.79159 12.3257 4.44159 11.9757L2.37492 9.90902C1.15826 8.69235 1.54992 7.45902 3.24992 7.17568L5.90826 6.73402C6.34992 6.65902 6.88326 6.26735 7.08326 5.85902L8.54992 2.92568C9.34992 1.33402 10.6499 1.33402 11.4416 2.92568Z"
+                            fill="#FFA439" />
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                          <path
+                            d="M11.4416 2.92568L12.9083 5.85902C13.1083 6.26735 13.6416 6.65902 14.0916 6.73402L16.7499 7.17568C18.4499 7.45902 18.8499 8.69235 17.6249 9.90902L15.5583 11.9757C15.2083 12.3257 15.0166 13.0007 15.1249 13.484L15.7166 16.0424C16.1833 18.0674 15.1083 18.8507 13.3166 17.7924L10.8249 16.3174C10.3749 16.0507 9.63326 16.0507 9.17492 16.3174L6.68326 17.7924C4.89992 18.8507 3.81659 18.059 4.28326 16.0424L4.87492 13.484C4.98326 13.0007 4.79159 12.3257 4.44159 11.9757L2.37492 9.90902C1.15826 8.69235 1.54992 7.45902 3.24992 7.17568L5.90826 6.73402C6.34992 6.65902 6.88326 6.26735 7.08326 5.85902L8.54992 2.92568C9.34992 1.33402 10.6499 1.33402 11.4416 2.92568Z"
+                            fill="#FFA439" />
+                        </svg>
+                      </p>
+                      <h2 class="review-text title6">This is amazing product I have.</h2>
+                      <p class=" subtitle my-0">July 2, 2020 03:29 PM</p>
+                      <div
+                        class="profile-container flex-wrap gap-2 gap-md-0  d-flex justify-content-between align-items-end">
+                        <div class="user-profile mt-4">
+                          <img src="assets/img/peoduct-details/description/review/3.png" alt="Product Image"
+                            loading="lazy">
+                          <h2 class="title6 py-0 my-0">Darrell Steward</h2>
+                        </div>
+                        <div class="like-unline d-flex justify-content-center gap-2">
+                          <button class="like btn-common" aria-label="like button">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="24" viewBox="0 0 25 24"
+                              fill="none">
+                              <path
+                                d="M7.97998 18.3505L11.08 20.7505C11.48 21.1505 12.38 21.3505 12.98 21.3505H16.78C17.98 21.3505 19.28 20.4505 19.58 19.2505L21.98 11.9505C22.48 10.5505 21.58 9.35046 20.08 9.35046H16.08C15.48 9.35046 14.98 8.85046 15.08 8.15046L15.58 4.95046C15.78 4.05046 15.18 3.05046 14.28 2.75046C13.48 2.45046 12.48 2.85046 12.08 3.45046L7.97998 9.55046"
+                                stroke="#0B0F0E" stroke-width="1.5" stroke-miterlimit="10" />
+                              <path
+                                d="M2.88 18.3504V8.55039C2.88 7.15039 3.48 6.65039 4.88 6.65039H5.88C7.28 6.65039 7.88 7.15039 7.88 8.55039V18.3504C7.88 19.7504 7.28 20.2504 5.88 20.2504H4.88C3.48 20.2504 2.88 19.7504 2.88 18.3504Z"
+                                stroke="#0B0F0E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+
+                            <span class="ms-2">128</span>
+                          </button>
+                          <button class="unlike d-flex btn-common justify-content-center gap-2"
+                            aria-label="unlike button">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                              fill="none">
+                              <path
+                                d="M7.47998 5.65052L10.58 3.25052C10.98 2.85052 11.88 2.65052 12.48 2.65052H16.28C17.48 2.65052 18.78 3.55052 19.08 4.75052L21.48 12.0505C21.98 13.4505 21.08 14.6505 19.58 14.6505H15.58C14.98 14.6505 14.48 15.1505 14.58 15.8505L15.08 19.0505C15.28 19.9505 14.68 20.9505 13.78 21.2505C12.98 21.5505 11.98 21.1505 11.58 20.5505L7.47998 14.4505"
+                                stroke="#0B0F0E" stroke-width="1.5" stroke-miterlimit="10" />
+                              <path
+                                d="M2.38 5.65059V15.4506C2.38 16.8506 2.98 17.3506 4.38 17.3506H5.38C6.78 17.3506 7.38 16.8506 7.38 15.4506V5.65059C7.38 4.25059 6.78 3.75059 5.38 3.75059H4.38C2.98 3.75059 2.38 4.25059 2.38 5.65059Z"
+                                stroke="#0B0F0E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="hr-container hr-review-filter">
+                      <div class="hr"></div>
+                    </div>
+                    <div class="review-content">
+                      <p><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                          <path
+                            d="M11.4416 2.92568L12.9083 5.85902C13.1083 6.26735 13.6416 6.65902 14.0916 6.73402L16.7499 7.17568C18.4499 7.45902 18.8499 8.69235 17.6249 9.90902L15.5583 11.9757C15.2083 12.3257 15.0166 13.0007 15.1249 13.484L15.7166 16.0424C16.1833 18.0674 15.1083 18.8507 13.3166 17.7924L10.8249 16.3174C10.3749 16.0507 9.63326 16.0507 9.17492 16.3174L6.68326 17.7924C4.89992 18.8507 3.81659 18.059 4.28326 16.0424L4.87492 13.484C4.98326 13.0007 4.79159 12.3257 4.44159 11.9757L2.37492 9.90902C1.15826 8.69235 1.54992 7.45902 3.24992 7.17568L5.90826 6.73402C6.34992 6.65902 6.88326 6.26735 7.08326 5.85902L8.54992 2.92568C9.34992 1.33402 10.6499 1.33402 11.4416 2.92568Z"
+                            fill="#FFA439" />
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                          <path
+                            d="M11.4416 2.92568L12.9083 5.85902C13.1083 6.26735 13.6416 6.65902 14.0916 6.73402L16.7499 7.17568C18.4499 7.45902 18.8499 8.69235 17.6249 9.90902L15.5583 11.9757C15.2083 12.3257 15.0166 13.0007 15.1249 13.484L15.7166 16.0424C16.1833 18.0674 15.1083 18.8507 13.3166 17.7924L10.8249 16.3174C10.3749 16.0507 9.63326 16.0507 9.17492 16.3174L6.68326 17.7924C4.89992 18.8507 3.81659 18.059 4.28326 16.0424L4.87492 13.484C4.98326 13.0007 4.79159 12.3257 4.44159 11.9757L2.37492 9.90902C1.15826 8.69235 1.54992 7.45902 3.24992 7.17568L5.90826 6.73402C6.34992 6.65902 6.88326 6.26735 7.08326 5.85902L8.54992 2.92568C9.34992 1.33402 10.6499 1.33402 11.4416 2.92568Z"
+                            fill="#FFA439" />
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                          <path
+                            d="M11.4416 2.92568L12.9083 5.85902C13.1083 6.26735 13.6416 6.65902 14.0916 6.73402L16.7499 7.17568C18.4499 7.45902 18.8499 8.69235 17.6249 9.90902L15.5583 11.9757C15.2083 12.3257 15.0166 13.0007 15.1249 13.484L15.7166 16.0424C16.1833 18.0674 15.1083 18.8507 13.3166 17.7924L10.8249 16.3174C10.3749 16.0507 9.63326 16.0507 9.17492 16.3174L6.68326 17.7924C4.89992 18.8507 3.81659 18.059 4.28326 16.0424L4.87492 13.484C4.98326 13.0007 4.79159 12.3257 4.44159 11.9757L2.37492 9.90902C1.15826 8.69235 1.54992 7.45902 3.24992 7.17568L5.90826 6.73402C6.34992 6.65902 6.88326 6.26735 7.08326 5.85902L8.54992 2.92568C9.34992 1.33402 10.6499 1.33402 11.4416 2.92568Z"
+                            fill="#FFA439" />
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                          <path
+                            d="M11.4416 2.92568L12.9083 5.85902C13.1083 6.26735 13.6416 6.65902 14.0916 6.73402L16.7499 7.17568C18.4499 7.45902 18.8499 8.69235 17.6249 9.90902L15.5583 11.9757C15.2083 12.3257 15.0166 13.0007 15.1249 13.484L15.7166 16.0424C16.1833 18.0674 15.1083 18.8507 13.3166 17.7924L10.8249 16.3174C10.3749 16.0507 9.63326 16.0507 9.17492 16.3174L6.68326 17.7924C4.89992 18.8507 3.81659 18.059 4.28326 16.0424L4.87492 13.484C4.98326 13.0007 4.79159 12.3257 4.44159 11.9757L2.37492 9.90902C1.15826 8.69235 1.54992 7.45902 3.24992 7.17568L5.90826 6.73402C6.34992 6.65902 6.88326 6.26735 7.08326 5.85902L8.54992 2.92568C9.34992 1.33402 10.6499 1.33402 11.4416 2.92568Z"
+                            fill="#FFA439" />
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                          <path
+                            d="M11.4416 2.92568L12.9083 5.85902C13.1083 6.26735 13.6416 6.65902 14.0916 6.73402L16.7499 7.17568C18.4499 7.45902 18.8499 8.69235 17.6249 9.90902L15.5583 11.9757C15.2083 12.3257 15.0166 13.0007 15.1249 13.484L15.7166 16.0424C16.1833 18.0674 15.1083 18.8507 13.3166 17.7924L10.8249 16.3174C10.3749 16.0507 9.63326 16.0507 9.17492 16.3174L6.68326 17.7924C4.89992 18.8507 3.81659 18.059 4.28326 16.0424L4.87492 13.484C4.98326 13.0007 4.79159 12.3257 4.44159 11.9757L2.37492 9.90902C1.15826 8.69235 1.54992 7.45902 3.24992 7.17568L5.90826 6.73402C6.34992 6.65902 6.88326 6.26735 7.08326 5.85902L8.54992 2.92568C9.34992 1.33402 10.6499 1.33402 11.4416 2.92568Z"
+                            fill="#FFA439" />
+                        </svg>
+                      </p>
+                      <h2 class="review-text title6">This is amazing product I have.</h2>
+                      <p class=" subtitle my-0">July 2, 2020 03:29 PM</p>
+                      <div
+                        class="profile-container flex-wrap gap-2 gap-md-0  d-flex justify-content-between align-items-end">
+                        <div class="user-profile mt-4">
+                          <img src="assets/img/peoduct-details/description/review/4.png" alt="Product Image"
+                            loading="lazy">
+                          <h2 class="title6 py-0 my-0">Darrell Steward</h2>
+                        </div>
+                        <div class="like-unline d-flex justify-content-center gap-2">
+                          <button class="like btn-common liked">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="24" viewBox="0 0 25 24"
+                              fill="none">
+                              <path
+                                d="M7.97998 18.3505L11.08 20.7505C11.48 21.1505 12.38 21.3505 12.98 21.3505H16.78C17.98 21.3505 19.28 20.4505 19.58 19.2505L21.98 11.9505C22.48 10.5505 21.58 9.35046 20.08 9.35046H16.08C15.48 9.35046 14.98 8.85046 15.08 8.15046L15.58 4.95046C15.78 4.05046 15.18 3.05046 14.28 2.75046C13.48 2.45046 12.48 2.85046 12.08 3.45046L7.97998 9.55046"
+                                stroke="#0B0F0E" stroke-width="1.5" stroke-miterlimit="10" />
+                              <path
+                                d="M2.88 18.3504V8.55039C2.88 7.15039 3.48 6.65039 4.88 6.65039H5.88C7.28 6.65039 7.88 7.15039 7.88 8.55039V18.3504C7.88 19.7504 7.28 20.2504 5.88 20.2504H4.88C3.48 20.2504 2.88 19.7504 2.88 18.3504Z"
+                                stroke="#0B0F0E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+
+                            <span class="ms-2">128</span>
+                          </button>
+                          <button class="unlike d-flex btn-common justify-content-center gap-2"
+                            aria-label="unlike button">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                              fill="none">
+                              <path
+                                d="M7.47998 5.65052L10.58 3.25052C10.98 2.85052 11.88 2.65052 12.48 2.65052H16.28C17.48 2.65052 18.78 3.55052 19.08 4.75052L21.48 12.0505C21.98 13.4505 21.08 14.6505 19.58 14.6505H15.58C14.98 14.6505 14.48 15.1505 14.58 15.8505L15.08 19.0505C15.28 19.9505 14.68 20.9505 13.78 21.2505C12.98 21.5505 11.98 21.1505 11.58 20.5505L7.47998 14.4505"
+                                stroke="#0B0F0E" stroke-width="1.5" stroke-miterlimit="10" />
+                              <path
+                                d="M2.38 5.65059V15.4506C2.38 16.8506 2.98 17.3506 4.38 17.3506H5.38C6.78 17.3506 7.38 16.8506 7.38 15.4506V5.65059C7.38 4.25059 6.78 3.75059 5.38 3.75059H4.38C2.98 3.75059 2.38 4.25059 2.38 5.65059Z"
+                                stroke="#0B0F0E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="reviews-pagination d-flex justify-content-center">
+                      <nav aria-label="Page navigation">
+                        <ul class="pagination justify-content-center  gap-2">
+                          <li class="page-item active">
+                            <a class="page-link" href="#">1</a>
+                          </li>
+                          <li class="page-item">
+                            <a class="page-link" href="#">2</a>
+                          </li>
+                          <li class="page-item disabled">
+                            <span class="page-link">...</span>
+                          </li>
+                          <li class="page-item">
+                            <a class="page-link" href="#">19</a>
+                          </li>
+                          <li class="page-item">
+                            <a class="page-link" href="#" aria-label="Next">
+                              <span aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="9" height="18"
+                                  viewBox="0 0 9 18" fill="none">
+                                  <path
+                                    d="M0.950012 1.08041L7.47001 7.60041C8.24001 8.37041 8.24001 9.63041 7.47001 10.4004L0.950012 16.9204"
+                                    stroke="#141414" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                </svg></span>
+                            </a>
+                          </li>
+                        </ul>
+                      </nav>
+
+                    </div>
+                  </div>
+                </div>
+                <!-- Reviews Filter -->
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+      <hr class="my-60" style="color: #CFCFCF !important;">
+    </section>
+    <section>
+      <div class="container  mb-110">
+        <h2 class="title3 mb-30">Related Product</h2>
+
+        <div
+          class="row row-cols-lg-4 row-cols-md-3 row-cols-sm-2 row-cols-1 justify-content-md-start justify-content-center g-3">
+          <div class="col">
+            <div class="product-card card position-relative hover-lift">
+              <div class="position-relative overflow-hidden">
+                <img src="assets/img/peoduct-details/product/1.png" draggable="false" class="card-img-top img-fluid"
+                  alt="Smartwatch">
+                <div class="product-hover">
+                  <div class="d-flex justify-content-center gap-3">
+                    <a href="#" class="icon-container tooltip-icon" data-tooltip="Add to Cart" aria-label="Add to Cart">
+                      <svg width="17" height="18" viewBox="0 0 17 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                          d="M8.13152 1.25C7.63424 1.25 7.15732 1.44754 6.80569 1.79917C6.45406 2.15081 6.25652 2.62772 6.25652 3.125V3.34167C6.72069 3.33333 7.22985 3.33333 7.78985 3.33333H8.47402C9.03235 3.33333 9.54235 3.33333 10.0074 3.34167V3.125C10.0074 2.8787 9.95883 2.63482 9.86455 2.40728C9.77027 2.17974 9.63208 1.973 9.45788 1.79888C9.28368 1.62476 9.07689 1.48667 8.84931 1.39249C8.62173 1.29831 8.37782 1.24989 8.13152 1.25ZM11.2565 3.39833V3.125C11.2565 2.2962 10.9273 1.50134 10.3412 0.915291C9.75518 0.32924 8.96032 0 8.13152 0C7.30272 0 6.50786 0.32924 5.92181 0.915291C5.33576 1.50134 5.00652 2.2962 5.00652 3.125V3.39833C4.88763 3.40833 4.77263 3.42028 4.66152 3.43417C3.81985 3.53833 3.12652 3.75667 2.53652 4.24583C1.94652 4.735 1.60485 5.37667 1.34819 6.185C1.09819 6.96833 0.909852 7.97417 0.673185 9.24L0.655685 9.33167C0.320685 11.1175 0.057352 12.525 0.00818537 13.6342C-0.0418146 14.7717 0.128185 15.7133 0.769852 16.4858C1.41152 17.2592 2.30569 17.5992 3.43235 17.76C4.53235 17.9167 5.96319 17.9167 7.78069 17.9167H8.48485C10.3015 17.9167 11.7332 17.9167 12.8324 17.76C13.959 17.5992 14.854 17.2592 15.4957 16.4858C16.1374 15.7125 16.3057 14.7717 16.2565 13.6342C16.2082 12.525 15.944 11.1175 15.609 9.33167L15.5924 9.24C15.3549 7.97417 15.1657 6.9675 14.9174 6.185C14.659 5.37667 14.3174 4.735 13.7274 4.24583C13.1382 3.75667 12.444 3.5375 11.6024 3.43417C11.4876 3.42005 11.3726 3.4081 11.2574 3.39833M4.81485 4.675C4.10235 4.7625 3.67152 4.92833 3.33485 5.20833C2.99902 5.48667 2.75652 5.87917 2.53819 6.56417C2.31569 7.26417 2.13985 8.19583 1.89319 9.51167C1.54652 11.3592 1.30069 12.6783 1.25652 13.6892C1.21319 14.6808 1.37319 15.2558 1.73069 15.6883C2.08902 16.1192 2.62485 16.3817 3.60819 16.5217C4.60819 16.665 5.95152 16.6667 7.83152 16.6667H8.43152C10.3124 16.6667 11.654 16.665 12.6549 16.5225C13.6382 16.3817 14.174 16.1192 14.5324 15.6883C14.8907 15.2567 15.0499 14.6817 15.0074 13.6883C14.9624 12.6792 14.7165 11.3592 14.3699 9.51167C14.1232 8.195 13.9482 7.265 13.7249 6.56417C13.5065 5.87917 13.2649 5.48667 12.9282 5.2075C12.5915 4.92833 12.1615 4.7625 11.4482 4.67417C10.7182 4.58417 9.77069 4.58333 8.43152 4.58333H7.83152C6.49235 4.58333 5.54485 4.58417 4.81485 4.675Z"
+                          fill="#454545" />
+                      </svg>
+                    </a>
+                    <a href="#" class="icon-container tooltip-icon" data-tooltip="Compare Product"
+                      aria-label="Add to compare">
+                      <svg width="18" height="19" viewBox="0 0 18 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                          d="M14.9722 13.391V8.16026C14.9722 5.69482 14.9722 4.46123 14.1909 3.6958C13.4104 2.92949 12.1527 2.92949 9.63889 2.92949H6.97222M14.9722 13.391C13.9904 13.391 13.1944 14.1717 13.1944 15.1346C13.1944 16.0976 13.9904 16.8782 14.9722 16.8782C15.9541 16.8782 16.75 16.0976 16.75 15.1346C16.75 14.1717 15.9541 13.391 14.9722 13.391ZM6.97222 2.92949C6.97222 2.31923 8.74467 1.17892 9.19444 0.75M6.97222 2.92949C6.97222 3.53974 8.74467 4.68005 9.19444 5.10897M2.52778 5.10897V10.3397C2.52778 12.8052 2.52778 14.0388 3.30911 14.8042C4.08956 15.5705 5.34733 15.5705 7.86111 15.5705H10.5278M10.5278 15.5705C10.5278 16.1808 8.75533 17.3219 8.30556 17.75M10.5278 15.5705C10.5278 14.9603 8.75533 13.8191 8.30556 13.391M4.30556 2.92949C4.30556 3.89245 3.50962 4.67308 2.52778 4.67308C1.54594 4.67308 0.75 3.89245 0.75 2.92949C0.75 1.96653 1.54594 1.1859 2.52778 1.1859C3.50962 1.1859 4.30556 1.96653 4.30556 2.92949Z"
+                          stroke="#474747" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </a>
+                    <a href="#" class="icon-container  tooltip-icon" data-tooltip="Favorite"
+                      aria-label="Add to favorite">
+                      <svg width="15" height="14" viewBox="0 0 15 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                          d="M7.5 13.7625L6.4125 12.7725C2.55 9.27 0 6.9525 0 4.125C0 1.8075 1.815 0 4.125 0C5.43 0 6.6825 0.6075 7.5 1.56C8.3175 0.6075 9.57 0 10.875 0C13.185 0 15 1.8075 15 4.125C15 6.9525 12.45 9.27 8.5875 12.7725L7.5 13.7625Z"
+                          fill="#474747" />
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body text-center p-3">
+                <!-- Rating -->
+                <div class="mb-12">
+                  <span class="text-warning">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </span>
+                  <span class="small text-muted">(20 Review)</span>
+                </div>
+                <!-- Title -->
+                <a class="card-title title6 text-decoration-none" href="">
+                  <h2 class="card-title title6 mb-12">Casio Edifice Solar Powered</h2>
+                </a>
+
+                <!-- Price -->
+                <p class="card-text mb-12">
+                  <span class="text-muted text-decoration-line-through" style="font-size: 14px;">$1800</span>
+                  <span class="ms-2">$1500</span>
+                </p>
+              </div>
+              <div class="position-absolute top-6 w-100 pt-2">
+                <div class="d-flex justify-content-between align-items-center w-100 px-3">
+                  <span class="badge light-yellow-badge">-10%</span>
+                  <span class="badge tomato-badge">Hot</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="product-card card position-relative hover-lift">
+              <div class="position-relative overflow-hidden">
+                <img src="assets/img/peoduct-details/product/1.png" draggable="false" class="card-img-top img-fluid"
+                  alt="Smartwatch">
+                <div class="product-hover">
+                  <div class="d-flex justify-content-center gap-3">
+                    <a href="#" class="icon-container tooltip-icon" data-tooltip="Add to Cart" aria-label="Add to Cart">
+                      <svg width="17" height="18" viewBox="0 0 17 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                          d="M8.13152 1.25C7.63424 1.25 7.15732 1.44754 6.80569 1.79917C6.45406 2.15081 6.25652 2.62772 6.25652 3.125V3.34167C6.72069 3.33333 7.22985 3.33333 7.78985 3.33333H8.47402C9.03235 3.33333 9.54235 3.33333 10.0074 3.34167V3.125C10.0074 2.8787 9.95883 2.63482 9.86455 2.40728C9.77027 2.17974 9.63208 1.973 9.45788 1.79888C9.28368 1.62476 9.07689 1.48667 8.84931 1.39249C8.62173 1.29831 8.37782 1.24989 8.13152 1.25ZM11.2565 3.39833V3.125C11.2565 2.2962 10.9273 1.50134 10.3412 0.915291C9.75518 0.32924 8.96032 0 8.13152 0C7.30272 0 6.50786 0.32924 5.92181 0.915291C5.33576 1.50134 5.00652 2.2962 5.00652 3.125V3.39833C4.88763 3.40833 4.77263 3.42028 4.66152 3.43417C3.81985 3.53833 3.12652 3.75667 2.53652 4.24583C1.94652 4.735 1.60485 5.37667 1.34819 6.185C1.09819 6.96833 0.909852 7.97417 0.673185 9.24L0.655685 9.33167C0.320685 11.1175 0.057352 12.525 0.00818537 13.6342C-0.0418146 14.7717 0.128185 15.7133 0.769852 16.4858C1.41152 17.2592 2.30569 17.5992 3.43235 17.76C4.53235 17.9167 5.96319 17.9167 7.78069 17.9167H8.48485C10.3015 17.9167 11.7332 17.9167 12.8324 17.76C13.959 17.5992 14.854 17.2592 15.4957 16.4858C16.1374 15.7125 16.3057 14.7717 16.2565 13.6342C16.2082 12.525 15.944 11.1175 15.609 9.33167L15.5924 9.24C15.3549 7.97417 15.1657 6.9675 14.9174 6.185C14.659 5.37667 14.3174 4.735 13.7274 4.24583C13.1382 3.75667 12.444 3.5375 11.6024 3.43417C11.4876 3.42005 11.3726 3.4081 11.2574 3.39833M4.81485 4.675C4.10235 4.7625 3.67152 4.92833 3.33485 5.20833C2.99902 5.48667 2.75652 5.87917 2.53819 6.56417C2.31569 7.26417 2.13985 8.19583 1.89319 9.51167C1.54652 11.3592 1.30069 12.6783 1.25652 13.6892C1.21319 14.6808 1.37319 15.2558 1.73069 15.6883C2.08902 16.1192 2.62485 16.3817 3.60819 16.5217C4.60819 16.665 5.95152 16.6667 7.83152 16.6667H8.43152C10.3124 16.6667 11.654 16.665 12.6549 16.5225C13.6382 16.3817 14.174 16.1192 14.5324 15.6883C14.8907 15.2567 15.0499 14.6817 15.0074 13.6883C14.9624 12.6792 14.7165 11.3592 14.3699 9.51167C14.1232 8.195 13.9482 7.265 13.7249 6.56417C13.5065 5.87917 13.2649 5.48667 12.9282 5.2075C12.5915 4.92833 12.1615 4.7625 11.4482 4.67417C10.7182 4.58417 9.77069 4.58333 8.43152 4.58333H7.83152C6.49235 4.58333 5.54485 4.58417 4.81485 4.675Z"
+                          fill="#454545" />
+                      </svg>
+                    </a>
+                    <a href="#" class="icon-container tooltip-icon" data-tooltip="Compare Product"
+                      aria-label="Add to compare">
+                      <svg width="18" height="19" viewBox="0 0 18 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                          d="M14.9722 13.391V8.16026C14.9722 5.69482 14.9722 4.46123 14.1909 3.6958C13.4104 2.92949 12.1527 2.92949 9.63889 2.92949H6.97222M14.9722 13.391C13.9904 13.391 13.1944 14.1717 13.1944 15.1346C13.1944 16.0976 13.9904 16.8782 14.9722 16.8782C15.9541 16.8782 16.75 16.0976 16.75 15.1346C16.75 14.1717 15.9541 13.391 14.9722 13.391ZM6.97222 2.92949C6.97222 2.31923 8.74467 1.17892 9.19444 0.75M6.97222 2.92949C6.97222 3.53974 8.74467 4.68005 9.19444 5.10897M2.52778 5.10897V10.3397C2.52778 12.8052 2.52778 14.0388 3.30911 14.8042C4.08956 15.5705 5.34733 15.5705 7.86111 15.5705H10.5278M10.5278 15.5705C10.5278 16.1808 8.75533 17.3219 8.30556 17.75M10.5278 15.5705C10.5278 14.9603 8.75533 13.8191 8.30556 13.391M4.30556 2.92949C4.30556 3.89245 3.50962 4.67308 2.52778 4.67308C1.54594 4.67308 0.75 3.89245 0.75 2.92949C0.75 1.96653 1.54594 1.1859 2.52778 1.1859C3.50962 1.1859 4.30556 1.96653 4.30556 2.92949Z"
+                          stroke="#474747" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </a>
+                    <a href="#" class="icon-container  tooltip-icon" data-tooltip="Favorite"
+                      aria-label="Add to favorite">
+                      <svg width="15" height="14" viewBox="0 0 15 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                          d="M7.5 13.7625L6.4125 12.7725C2.55 9.27 0 6.9525 0 4.125C0 1.8075 1.815 0 4.125 0C5.43 0 6.6825 0.6075 7.5 1.56C8.3175 0.6075 9.57 0 10.875 0C13.185 0 15 1.8075 15 4.125C15 6.9525 12.45 9.27 8.5875 12.7725L7.5 13.7625Z"
+                          fill="#474747" />
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body text-center p-3">
+                <!-- Rating -->
+                <div class="mb-12">
+                  <span class="text-warning">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </span>
+                  <span class="small text-muted">(20 Review)</span>
+                </div>
+                <!-- Title -->
+                <a class="card-title title6 text-decoration-none" href="">
+                  <h2 class="card-title title6 mb-12">Casio Edifice Solar Powered</h2>
+                </a>
+
+                <!-- Price -->
+                <p class="card-text mb-12">
+                  <span class="text-muted text-decoration-line-through" style="font-size: 14px;">$1800</span>
+                  <span class="ms-2">$1500</span>
+                </p>
+              </div>
+              <div class="position-absolute top-6 w-100 pt-2">
+                <div class="d-flex justify-content-between align-items-center w-100 px-3">
+                  <span class="badge light-yellow-badge">-10%</span>
+                  <span class="badge tomato-badge">Hot</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="product-card card position-relative hover-lift">
+              <div class="position-relative overflow-hidden">
+                <img src="assets/img/peoduct-details/product/1.png" draggable="false" class="card-img-top img-fluid"
+                  alt="Smartwatch">
+                <div class="product-hover">
+                  <div class="d-flex justify-content-center gap-3">
+                    <a href="#" class="icon-container tooltip-icon" data-tooltip="Add to Cart" aria-label="Add to Cart">
+                      <svg width="17" height="18" viewBox="0 0 17 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                          d="M8.13152 1.25C7.63424 1.25 7.15732 1.44754 6.80569 1.79917C6.45406 2.15081 6.25652 2.62772 6.25652 3.125V3.34167C6.72069 3.33333 7.22985 3.33333 7.78985 3.33333H8.47402C9.03235 3.33333 9.54235 3.33333 10.0074 3.34167V3.125C10.0074 2.8787 9.95883 2.63482 9.86455 2.40728C9.77027 2.17974 9.63208 1.973 9.45788 1.79888C9.28368 1.62476 9.07689 1.48667 8.84931 1.39249C8.62173 1.29831 8.37782 1.24989 8.13152 1.25ZM11.2565 3.39833V3.125C11.2565 2.2962 10.9273 1.50134 10.3412 0.915291C9.75518 0.32924 8.96032 0 8.13152 0C7.30272 0 6.50786 0.32924 5.92181 0.915291C5.33576 1.50134 5.00652 2.2962 5.00652 3.125V3.39833C4.88763 3.40833 4.77263 3.42028 4.66152 3.43417C3.81985 3.53833 3.12652 3.75667 2.53652 4.24583C1.94652 4.735 1.60485 5.37667 1.34819 6.185C1.09819 6.96833 0.909852 7.97417 0.673185 9.24L0.655685 9.33167C0.320685 11.1175 0.057352 12.525 0.00818537 13.6342C-0.0418146 14.7717 0.128185 15.7133 0.769852 16.4858C1.41152 17.2592 2.30569 17.5992 3.43235 17.76C4.53235 17.9167 5.96319 17.9167 7.78069 17.9167H8.48485C10.3015 17.9167 11.7332 17.9167 12.8324 17.76C13.959 17.5992 14.854 17.2592 15.4957 16.4858C16.1374 15.7125 16.3057 14.7717 16.2565 13.6342C16.2082 12.525 15.944 11.1175 15.609 9.33167L15.5924 9.24C15.3549 7.97417 15.1657 6.9675 14.9174 6.185C14.659 5.37667 14.3174 4.735 13.7274 4.24583C13.1382 3.75667 12.444 3.5375 11.6024 3.43417C11.4876 3.42005 11.3726 3.4081 11.2574 3.39833M4.81485 4.675C4.10235 4.7625 3.67152 4.92833 3.33485 5.20833C2.99902 5.48667 2.75652 5.87917 2.53819 6.56417C2.31569 7.26417 2.13985 8.19583 1.89319 9.51167C1.54652 11.3592 1.30069 12.6783 1.25652 13.6892C1.21319 14.6808 1.37319 15.2558 1.73069 15.6883C2.08902 16.1192 2.62485 16.3817 3.60819 16.5217C4.60819 16.665 5.95152 16.6667 7.83152 16.6667H8.43152C10.3124 16.6667 11.654 16.665 12.6549 16.5225C13.6382 16.3817 14.174 16.1192 14.5324 15.6883C14.8907 15.2567 15.0499 14.6817 15.0074 13.6883C14.9624 12.6792 14.7165 11.3592 14.3699 9.51167C14.1232 8.195 13.9482 7.265 13.7249 6.56417C13.5065 5.87917 13.2649 5.48667 12.9282 5.2075C12.5915 4.92833 12.1615 4.7625 11.4482 4.67417C10.7182 4.58417 9.77069 4.58333 8.43152 4.58333H7.83152C6.49235 4.58333 5.54485 4.58417 4.81485 4.675Z"
+                          fill="#454545" />
+                      </svg>
+                    </a>
+                    <a href="#" class="icon-container tooltip-icon" data-tooltip="Compare Product"
+                      aria-label="Add to compare">
+                      <svg width="18" height="19" viewBox="0 0 18 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                          d="M14.9722 13.391V8.16026C14.9722 5.69482 14.9722 4.46123 14.1909 3.6958C13.4104 2.92949 12.1527 2.92949 9.63889 2.92949H6.97222M14.9722 13.391C13.9904 13.391 13.1944 14.1717 13.1944 15.1346C13.1944 16.0976 13.9904 16.8782 14.9722 16.8782C15.9541 16.8782 16.75 16.0976 16.75 15.1346C16.75 14.1717 15.9541 13.391 14.9722 13.391ZM6.97222 2.92949C6.97222 2.31923 8.74467 1.17892 9.19444 0.75M6.97222 2.92949C6.97222 3.53974 8.74467 4.68005 9.19444 5.10897M2.52778 5.10897V10.3397C2.52778 12.8052 2.52778 14.0388 3.30911 14.8042C4.08956 15.5705 5.34733 15.5705 7.86111 15.5705H10.5278M10.5278 15.5705C10.5278 16.1808 8.75533 17.3219 8.30556 17.75M10.5278 15.5705C10.5278 14.9603 8.75533 13.8191 8.30556 13.391M4.30556 2.92949C4.30556 3.89245 3.50962 4.67308 2.52778 4.67308C1.54594 4.67308 0.75 3.89245 0.75 2.92949C0.75 1.96653 1.54594 1.1859 2.52778 1.1859C3.50962 1.1859 4.30556 1.96653 4.30556 2.92949Z"
+                          stroke="#474747" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </a>
+                    <a href="#" class="icon-container  tooltip-icon" data-tooltip="Favorite"
+                      aria-label="Add to favorite">
+                      <svg width="15" height="14" viewBox="0 0 15 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                          d="M7.5 13.7625L6.4125 12.7725C2.55 9.27 0 6.9525 0 4.125C0 1.8075 1.815 0 4.125 0C5.43 0 6.6825 0.6075 7.5 1.56C8.3175 0.6075 9.57 0 10.875 0C13.185 0 15 1.8075 15 4.125C15 6.9525 12.45 9.27 8.5875 12.7725L7.5 13.7625Z"
+                          fill="#474747" />
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body text-center p-3">
+                <!-- Rating -->
+                <div class="mb-12">
+                  <span class="text-warning">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </span>
+                  <span class="small text-muted">(20 Review)</span>
+                </div>
+                <!-- Title -->
+                <a class="card-title title6 text-decoration-none" href="">
+                  <h2 class="card-title title6 mb-12">Casio Edifice Solar Powered</h2>
+                </a>
+
+                <!-- Price -->
+                <p class="card-text mb-12">
+                  <span class="text-muted text-decoration-line-through" style="font-size: 14px;">$1800</span>
+                  <span class="ms-2">$1500</span>
+                </p>
+              </div>
+              <div class="position-absolute top-6 w-100 pt-2">
+                <div class="d-flex justify-content-between align-items-center w-100 px-3">
+                  <span class="badge light-yellow-badge">-10%</span>
+                  <span class="badge tomato-badge">Hot</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="product-card card position-relative hover-lift">
+              <div class="position-relative overflow-hidden">
+                <img src="assets/img/peoduct-details/product/1.png" draggable="false" class="card-img-top img-fluid"
+                  alt="Smartwatch">
+                <div class="product-hover">
+                  <div class="d-flex justify-content-center gap-3">
+                    <a href="#" class="icon-container tooltip-icon" data-tooltip="Add to Cart" aria-label="Add to Cart">
+                      <svg width="17" height="18" viewBox="0 0 17 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                          d="M8.13152 1.25C7.63424 1.25 7.15732 1.44754 6.80569 1.79917C6.45406 2.15081 6.25652 2.62772 6.25652 3.125V3.34167C6.72069 3.33333 7.22985 3.33333 7.78985 3.33333H8.47402C9.03235 3.33333 9.54235 3.33333 10.0074 3.34167V3.125C10.0074 2.8787 9.95883 2.63482 9.86455 2.40728C9.77027 2.17974 9.63208 1.973 9.45788 1.79888C9.28368 1.62476 9.07689 1.48667 8.84931 1.39249C8.62173 1.29831 8.37782 1.24989 8.13152 1.25ZM11.2565 3.39833V3.125C11.2565 2.2962 10.9273 1.50134 10.3412 0.915291C9.75518 0.32924 8.96032 0 8.13152 0C7.30272 0 6.50786 0.32924 5.92181 0.915291C5.33576 1.50134 5.00652 2.2962 5.00652 3.125V3.39833C4.88763 3.40833 4.77263 3.42028 4.66152 3.43417C3.81985 3.53833 3.12652 3.75667 2.53652 4.24583C1.94652 4.735 1.60485 5.37667 1.34819 6.185C1.09819 6.96833 0.909852 7.97417 0.673185 9.24L0.655685 9.33167C0.320685 11.1175 0.057352 12.525 0.00818537 13.6342C-0.0418146 14.7717 0.128185 15.7133 0.769852 16.4858C1.41152 17.2592 2.30569 17.5992 3.43235 17.76C4.53235 17.9167 5.96319 17.9167 7.78069 17.9167H8.48485C10.3015 17.9167 11.7332 17.9167 12.8324 17.76C13.959 17.5992 14.854 17.2592 15.4957 16.4858C16.1374 15.7125 16.3057 14.7717 16.2565 13.6342C16.2082 12.525 15.944 11.1175 15.609 9.33167L15.5924 9.24C15.3549 7.97417 15.1657 6.9675 14.9174 6.185C14.659 5.37667 14.3174 4.735 13.7274 4.24583C13.1382 3.75667 12.444 3.5375 11.6024 3.43417C11.4876 3.42005 11.3726 3.4081 11.2574 3.39833M4.81485 4.675C4.10235 4.7625 3.67152 4.92833 3.33485 5.20833C2.99902 5.48667 2.75652 5.87917 2.53819 6.56417C2.31569 7.26417 2.13985 8.19583 1.89319 9.51167C1.54652 11.3592 1.30069 12.6783 1.25652 13.6892C1.21319 14.6808 1.37319 15.2558 1.73069 15.6883C2.08902 16.1192 2.62485 16.3817 3.60819 16.5217C4.60819 16.665 5.95152 16.6667 7.83152 16.6667H8.43152C10.3124 16.6667 11.654 16.665 12.6549 16.5225C13.6382 16.3817 14.174 16.1192 14.5324 15.6883C14.8907 15.2567 15.0499 14.6817 15.0074 13.6883C14.9624 12.6792 14.7165 11.3592 14.3699 9.51167C14.1232 8.195 13.9482 7.265 13.7249 6.56417C13.5065 5.87917 13.2649 5.48667 12.9282 5.2075C12.5915 4.92833 12.1615 4.7625 11.4482 4.67417C10.7182 4.58417 9.77069 4.58333 8.43152 4.58333H7.83152C6.49235 4.58333 5.54485 4.58417 4.81485 4.675Z"
+                          fill="#454545" />
+                      </svg>
+                    </a>
+                    <a href="#" class="icon-container tooltip-icon" data-tooltip="Compare Product"
+                      aria-label="Add to compare">
+                      <svg width="18" height="19" viewBox="0 0 18 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                          d="M14.9722 13.391V8.16026C14.9722 5.69482 14.9722 4.46123 14.1909 3.6958C13.4104 2.92949 12.1527 2.92949 9.63889 2.92949H6.97222M14.9722 13.391C13.9904 13.391 13.1944 14.1717 13.1944 15.1346C13.1944 16.0976 13.9904 16.8782 14.9722 16.8782C15.9541 16.8782 16.75 16.0976 16.75 15.1346C16.75 14.1717 15.9541 13.391 14.9722 13.391ZM6.97222 2.92949C6.97222 2.31923 8.74467 1.17892 9.19444 0.75M6.97222 2.92949C6.97222 3.53974 8.74467 4.68005 9.19444 5.10897M2.52778 5.10897V10.3397C2.52778 12.8052 2.52778 14.0388 3.30911 14.8042C4.08956 15.5705 5.34733 15.5705 7.86111 15.5705H10.5278M10.5278 15.5705C10.5278 16.1808 8.75533 17.3219 8.30556 17.75M10.5278 15.5705C10.5278 14.9603 8.75533 13.8191 8.30556 13.391M4.30556 2.92949C4.30556 3.89245 3.50962 4.67308 2.52778 4.67308C1.54594 4.67308 0.75 3.89245 0.75 2.92949C0.75 1.96653 1.54594 1.1859 2.52778 1.1859C3.50962 1.1859 4.30556 1.96653 4.30556 2.92949Z"
+                          stroke="#474747" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </a>
+                    <a href="#" class="icon-container  tooltip-icon" data-tooltip="Favorite"
+                      aria-label="Add to favorite">
+                      <svg width="15" height="14" viewBox="0 0 15 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                          d="M7.5 13.7625L6.4125 12.7725C2.55 9.27 0 6.9525 0 4.125C0 1.8075 1.815 0 4.125 0C5.43 0 6.6825 0.6075 7.5 1.56C8.3175 0.6075 9.57 0 10.875 0C13.185 0 15 1.8075 15 4.125C15 6.9525 12.45 9.27 8.5875 12.7725L7.5 13.7625Z"
+                          fill="#474747" />
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body text-center p-3">
+                <!-- Rating -->
+                <div class="mb-12">
+                  <span class="text-warning">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </span>
+                  <span class="small text-muted">(20 Review)</span>
+                </div>
+                <!-- Title -->
+                <a class="card-title title6 text-decoration-none" href="">
+                  <h2 class="card-title title6 mb-12">Casio Edifice Solar Powered</h2>
+                </a>
+
+                <!-- Price -->
+                <p class="card-text mb-12">
+                  <span class="text-muted text-decoration-line-through" style="font-size: 14px;">$1800</span>
+                  <span class="ms-2">$1500</span>
+                </p>
+              </div>
+              <div class="position-absolute top-6 w-100 pt-2">
+                <div class="d-flex justify-content-between align-items-center w-100 px-3">
+                  <span class="badge light-yellow-badge">-10%</span>
+                  <span class="badge tomato-badge">Hot</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- The Modal -->
+    <div class="modal fade feedback" id="feedbackModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-md"> <!-- centered + medium size -->
+        <div class="modal-content border-0 shadow-lg rounded-1"> <!-- rounded corners, shadow -->
+
+          <!-- header (you can remove if you want no title bar) -->
+          <div class="modal-header border-0 pb-0">
+            <h2 class="modal-title title5" id="feedbackModalLabel">Give Feedback</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+
+          <div class="modal-body px-3 pb-3 pt-2">
+            <form>
+              <p class="mb-3">What do you think about this product?</p>
+
+              <!-- Labels under stars -->
+              <div class="d-flex justify-content-center text-muted small mb-4 px-5 rating-group gap-4">
+                <label class="d-flex flex-column align-items-center justify-content-center" data-value="1">
+                  <input type="radio" name="rating" value="1" hidden>
+                  <i class="bi bi-star star"></i>
+                  <span>Bad</span>
+                </label>
+                <label class="d-flex flex-column align-items-center justify-content-center" data-value="2">
+                  <input type="radio" name="rating" value="2" hidden>
+                  <i class="bi bi-star star"></i>
+                  <span>Poor</span>
+                </label>
+                <label class="d-flex flex-column align-items-center justify-content-center" data-value="3">
+                  <input type="radio" name="rating" value="3" hidden>
+                  <i class="bi bi-star star"></i>
+                  <span>Medium</span>
+                </label>
+                <label class="d-flex flex-column align-items-center justify-content-center" data-value="4">
+                  <input type="radio" name="rating" value="4" hidden>
+                  <i class="bi bi-star star"></i>
+                  <span>Good</span>
+                </label>
+                <label class="d-flex flex-column align-items-center justify-content-center" data-value="5">
+                  <input type="radio" name="rating" value="5" hidden>
+                  <i class="bi bi-star star"></i>
+                  <span>Excellent</span>
+                </label>
+              </div>
+
+
+
+              <!-- Comment Textarea -->
+              <div class="mb-4">
+                <label for="comment" class="form-label mb-2">Your Comment</label>
+                <textarea class="form-control comment-input" id="comment" rows="4"
+                  placeholder="This is very good product"></textarea>
+              </div>
+
+              <!-- Red Post Button -->
+              <button type="submit" class="btn btn-danger post-btn btn-common w-100">Post</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="">
+    <div class="footer-top">
+      <div class="container">
+        <div class="row gy-5">
+          <div class="col-md-8">
+            <div class="d-flex gap-3 align-items-center">
+              <img class="profile rounded-circle" src="assets/img/footer/profile.png" fetchpriority="high" alt="">
+              <div class="">
+                <p class="header">“Excellent product, worth every penny.”</p>
+                <p class="mb-0">There are many variations of passages of Lorem Ipsum available, but the majority have
+                  suffered
+                  alteration </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="text-center">
+              <p class="sign-up-text">SIGN UP FOR NEWSLETTER</p>
+              <div class="input-group">
+                <input type="text" class="form-control" placeholder="Search" aria-label="Search"
+                  aria-describedby="button-addon2">
+                <button class="btn btn-danger btn-2" type="button" id="button-addon2">Search</button>
+              </div>
+              <div class="d-flex align-items-center gap-4 justify-content-center">
+                <span>Follow Us:</span>
+                <div class="d-flex gap-3 justify-content-center">
+                  <a href="#" aria-label="social icon facebook">
+                    <div class="s-icon-c d-flex justify-content-center align-items-center rounded-circle">
+                      <svg width="6" height="13" viewBox="0 0 6 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                          d="M4.09 2H5.33333V0H4.09C3.35792 0.000882132 2.65608 0.292091 2.13842 0.80975C1.62076 1.32741 1.32955 2.02925 1.32867 2.76133V4H0V6H1.33333V12.6253H3.33333V6H4.68067L5.07533 4H3.33333V2.394C3.33489 2.28987 3.37699 2.19046 3.45069 2.11688C3.52438 2.04331 3.62387 2.00138 3.728 2H4.09Z"
+                          fill="black" />
+                      </svg>
+                    </div>
+                  </a>
+                  <a href="#" aria-label="social icon pinterest">
+                    <div class="s-icon-c d-flex justify-content-center align-items-center rounded-circle">
+                      <svg width="10" height="12" viewBox="0 0 10 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                          d="M4.69 0C1.61 0 0 1.96 0 4.13C0 5.18 0.56 6.23 1.47 6.79C1.75 6.93 1.68 6.79 1.89 5.95C1.89 5.88 1.89 5.81 1.82 5.74C0.56 4.2 1.61 1.19 4.55 1.19C8.82 1.19 7.98 7.07 5.32 7.07C4.76 7.14 4.27 6.72 4.27 6.16V5.88C4.55 5.11 4.76 4.41 4.83 3.64C4.83 2.17 2.66 2.38 2.66 4.34C2.66 4.69 2.73 5.04 2.87 5.32C2.87 5.32 2.17 8.19 2.03 8.68C1.89 9.52 1.96 10.36 2.1 11.13C2.03 11.2 2.1 11.2 2.1 11.2H2.17C2.66 10.5 3.08 9.8 3.36 9.03C3.43 8.68 3.78 7.42 3.78 7.42C4.13 7.91 4.76 8.19 5.39 8.19C7.56 8.19 9.1 6.3 9.1 3.99C9.1 1.68 7.14 0 4.69 0Z"
+                          fill="black" />
+                      </svg>
+                    </div>
+                  </a>
+
+                  <a href="#" aria-label="social icon instagram">
+                    <div class="s-icon-c d-flex justify-content-center align-items-center rounded-circle">
+                      <svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                          d="M0.5 5.83333C0.5 3.31933 0.5 2.062 1.28133 1.28133C2.06267 0.500667 3.31933 0.5 5.83333 0.5H7.16667C9.68067 0.5 10.938 0.5 11.7187 1.28133C12.4993 2.06267 12.5 3.31933 12.5 5.83333V7.16667C12.5 9.68067 12.5 10.938 11.7187 11.7187C10.9373 12.4993 9.68067 12.5 7.16667 12.5H5.83333C3.31933 12.5 2.062 12.5 1.28133 11.7187C0.500667 10.9373 0.5 9.68067 0.5 7.16667V5.83333Z"
+                          stroke="black" />
+                        <path
+                          d="M9.5 4.5C10.0523 4.5 10.5 4.05228 10.5 3.5C10.5 2.94772 10.0523 2.5 9.5 2.5C8.94772 2.5 8.5 2.94772 8.5 3.5C8.5 4.05228 8.94772 4.5 9.5 4.5Z"
+                          fill="black" />
+                        <path
+                          d="M6.5 8.5C7.60457 8.5 8.5 7.60457 8.5 6.5C8.5 5.39543 7.60457 4.5 6.5 4.5C5.39543 4.5 4.5 5.39543 4.5 6.5C4.5 7.60457 5.39543 8.5 6.5 8.5Z"
+                          stroke="black" />
+                      </svg>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-main">
+      <div class="container">
+        <div class="row g-0 g-md-5 text-white contact-section py-80 border-bottom-1">
+
+          <!-- Contact Us -->
+          <div class="col-md-4 mb-4 mb-md-0">
+            <div class="border-right ">
+              <h2 class="title6 text-brand fw-bold mb-20 ">Contact us</h2>
+              <p>E: infor@yourdomain.com</p>
+              <p>P: 01851 670 403</p>
+            </div>
+          </div>
+
+          <!-- Address -->
+          <div class="col-md-4 mb-4 mb-md-0 ">
+            <div class="border-right ">
+              <h2 class="title6 text-brand fw-bold mb-20">Address</h2>
+              <p>121 King St, Melbourne VIC</p>
+              <p>3000, United Kingdom</p>
+            </div>
+          </div>
+
+          <!-- Opening -->
+          <div class="col-md-4">
+            <div class="border-right">
+              <h2 class="title6 text-brand fw-bold mb-20">Opening</h2>
+              <p>Monday-Friday</p>
+              <p>10am - 4pm</p>
+            </div>
+          </div>
+
+        </div>
+        <div class="py-60 footer-section">
+          <div class="container">
+            <div class="row text-white justify-content-center">
+              <!-- Column 1 -->
+              <div class="col-md-3 mb-4 ps-0">
+                <h2 class="title6 text-brand fw-bold mb-20">Customer Service</h2>
+                <nav class="nav flex-column"> <a class="nav-link" href="#">Returns</a> <a class="nav-link"
+                    href="#">Contact Us</a> <a class="nav-link" href="#">Site Map</a> </nav>
+              </div>
+              <!-- Column 2 -->
+              <div class="col-md-3 mb-4 ps-0">
+                <h2 class="title6 text-brand fw-bold mb-20">Customer Service</h2>
+                <nav class="nav flex-column"> <a class="nav-link" href="#">Our Core Values</a> <a class="nav-link"
+                    href="#">About Us</a> <a class="nav-link" href="#">Privacy Policy</a> <a class="nav-link"
+                    href="#">Returns And Refunds</a> <a class="nav-link" href="#">Terms & Conditions</a> </nav>
+              </div>
+              <!-- Column 3 -->
+              <div class="col-md-3 mb-4 ps-0">
+                <h2 class="title6 text-brand fw-bold mb-20">Customer Service</h2>
+                <nav class="nav flex-column"> <a class="nav-link" href="#">Brands</a> <a class="nav-link" href="#">My
+                    Account</a> <a class="nav-link" href="#">Order History</a> <a class="nav-link" href="#">Wish
+                    List</a> <a class="nav-link" href="#">Newsletter</a> </nav>
+              </div>
+
+              <!-- Column 4 -->
+              <div class="col-md-3 mb-4 ps-0">
+                <h2 class="title6 text-brand fw-bold mb-20">Account Payment</h2>
+                <div class="payment-logos d-flex flex-wrap align-items-center justify-content-start gap-2">
+                  <div class="">
+                    <a href="#" class="p-card hover-lift-btn">
+                      <img class="img-fluid" src="assets/img/footer/payments/visa.png" alt="Visa">
+                    </a>
+                  </div>
+                  <div class="">
+                    <a href="#" class="p-card hover-lift-btn">
+                      <img class="img-fluid" src="assets/img/footer/payments/master-card.png" alt="MasterCard">
+                    </a>
+                  </div>
+                  <div class="">
+                    <a href="#" class="p-card hover-lift-btn">
+                      <img class="img-fluid" src="assets/img/footer/payments/american-express.png"
+                        alt="American Express">
+                    </a>
+                  </div>
+                  <div class="">
+                    <a href="#" class="p-card hover-lift-btn">
+                      <img class="img-fluid" src="assets/img/footer/payments/paypal.png" alt="PayPal">
+                    </a>
+                  </div>
+                  <div class="">
+                    <a href="#" class="p-card hover-lift-btn">
+                      <img class="img-fluid" src="assets/img/footer/payments/payoneer.png" alt="Payoneer">
+                    </a>
+                  </div>
+                  <div class="">
+                    <a href="#" class="p-card hover-lift-btn">
+                      <img class="img-fluid" src="assets/img/footer/payments/skrill.png" alt="Skrill">
+                    </a>
+                  </div>
+                </div>
+
+
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- <script src="assets/bootstrap/bootstrap.bundle.min.js" defer></script> -->
+  <script src="assets/bootstrap/bootstrap.bundle.min.js" defer></script>
+  <script src="assets/swiper-js/swiper-bundle.min.js" defer></script>
+  <script src="assets/jquery-3.6.1.min.js" defer></script>
+
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/nav.js" defer></script>
+  <script src="assets/js/details.js" defer></script>
+
+</body>
+
+</html>

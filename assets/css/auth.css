@@ -1,0 +1,235 @@
+.details-navbar {
+    margin-bottom: 68px;
+}
+
+.signup-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* .signup-card {
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+      border-radius: 12px;
+      overflow: hidden;
+    } */
+
+.login-section {
+    position: relative;
+    min-height: 714px;
+    background-color: #e60023;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: bottom;
+    overflow: hidden;
+    /* ensures overlay stays inside */
+}
+
+.login-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.2;
+    /* 20% opacity */
+    z-index: 0;
+}
+
+.login-section>*:not(.login-bg) {
+    position: relative;
+    z-index: 1;
+    /* keep content above image */
+}
+
+.login-box {
+    max-width: 400px;
+    padding: 40px 20px;
+}
+
+.login-box p {
+    font-size: 16px;
+    line-height: 160%;
+}
+
+main .form-control:focus {
+    border-color: #fe8686 !important;
+}
+
+.form-check-input {
+    margin-top: 0.1em !important;
+    width: 1.2em !important;
+    height: 1.2em !important;
+    border-color: var(--primary-color) !important;
+    border-radius: 2px !important;
+}
+
+.form-check-input:checked {
+    background-color: var(--primary-color) !important;
+}
+
+.login-box .btn {
+    font-size: 20px;
+    font-weight: 500;
+    border-radius: 8px;
+}
+
+
+.auth-title {
+    color: #2B2B2B;
+    font-family: 'Poppins', sans-serif;
+    font-size: 26px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 160%;
+    /* 41.6px */
+    text-align: center;
+    margin-bottom: 40px !important;
+}
+
+.auth-form .form-control::placeholder {
+    color: #aaa;
+    font-size: 16px !important;
+}
+
+.auth-form .form-control {
+    padding: 10px 22px;
+    margin-bottom: 16px;
+}
+
+.google-btn {
+    font-family: 'Poppins', sans-serif;
+    color: #353535;
+    text-align: center;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 120%;
+    display: flex;
+    height: 58px;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    align-self: stretch;
+    border-radius: 10px;
+    border: 1px solid #000;
+    background-color: #fff;
+    transition: all 0.3s ease;
+}
+
+.google-btn:hover {
+    background-color: #000;
+    /* Background changes to black */
+    color: #fff;
+    /* Text color changes to white for contrast */
+    border-color: #fff;
+    /* Border color changes to white */
+    transform: translateY(-1px);
+    /* Slight lift effect */
+}
+
+.google-btn:hover svg {
+    filter: invert(1);
+    /* Invert SVG colors to white */
+}
+
+.separator {
+    text-align: center;
+    margin: 28px 0;
+    position: relative;
+}
+
+.separator span {
+    color: #555;
+}
+
+.separator::before,
+.separator::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 40%;
+    height: 1px;
+    background: #C2C2C2;
+}
+
+.separator::before {
+    left: 0;
+}
+
+.auth-action-btn {
+    background-color: var(--primary-color);
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 17px 0;
+    color: #FFF;
+
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 120%;
+}
+
+.auth-action-btn:hover {
+    color: #FFF;
+    transform: translateY(-1px);
+    transition: all 0.3s ease;
+}
+
+.separator::after {
+    right: 0;
+}
+
+.separator span {
+    background: #fff;
+    padding: 0 10px;
+    color: #666;
+}
+
+.back-link {
+    position: absolute;
+    top: 20px;
+    left: 14px;
+    z-index: 999;
+}
+
+.back-link:hover {
+    transform: translateY(-2px);
+    color: #007bff;
+    transition: all 0.3s ease;
+}
+
+header .brand-content h4 {
+    color: #081A70;
+}
+
+footer .brand-content h4 {
+    color: #fff;
+}
+
+.auth-link {
+    color: #081A70;
+}
+
+.remember {
+    color: #565656;
+}
+
+.auth-other {
+    margin-top: 37px !important;
+    margin-bottom: 0px;
+}
+
+.auth-form .form-check {
+    margin-bottom: 26px;
+}
+
+@media screen and (max-width:768px) {
+    .login-section {
+        min-height: 375px !important;
+    }
+}

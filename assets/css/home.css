@@ -1,0 +1,618 @@
+.p-category.card {
+    padding: 20px 16px;
+    border-radius: 4px;
+}
+
+.view-more {
+    background-color: #000;
+    padding: 10px 26px;
+    border-radius: 4px !important;
+}
+
+.tranding {
+    /* row-gap: 20px; */
+}
+
+.tranding-half {
+    background-repeat: no-repeat;
+    max-height: 286px;
+    height: 286px;
+    overflow: hidden;
+    background-size: 142%;
+    background-position: center;
+    transition: all 0.5s ease;
+}
+
+
+.tranding-half:hover {
+    background-size: 160%;
+    /* background-position: center; */
+    transition: all 0.5s ease;
+}
+
+.tranding-half:hover .border-fade {
+    border: 1px solid #fff;
+    transition: all 0.5s ease;
+}
+
+.border-fade {
+    height: -webkit-fill-available;
+    margin: 16px;
+    transition: all 0.5s ease;
+    border: none;
+}
+
+.promo-slider {
+    height: 510px !important;
+    width: 629px !important;
+}
+
+.promo-bottom-card {
+    left: -115px;
+}
+
+/* add */
+.slick-track {
+    padding-top: 20px;
+}
+
+.deal-slider .slick-track {
+    padding: 0px;
+}
+
+.slick-dots {
+    position: absolute;
+    top: -30px !important;
+    bottom: unset !important;
+    /* adjust distance below slider */
+    display: flex !important;
+    justify-content: start;
+    align-items: center;
+    width: 100%;
+    padding: 0;
+    margin: 0 !important;
+    list-style: none;
+    text-align: center;
+}
+
+/* Each dot wrapper (li) */
+.slick-dots li {
+    margin: 0 2px !important;
+    /* spacing between dots */
+    width: 9px;
+    height: 9px;
+    transition: all 0.3s ease;
+}
+
+/* The button inside each li */
+.slick-dots li button {
+    font-size: 0;
+    line-height: 0;
+    display: block;
+    width: 8px;
+    height: 8px;
+    padding: 0 !important;
+    border: 1px solid var(--primary-color) !important;
+    border-radius: 50%;
+    /* circle by default */
+    background: #d1d1d100;
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+.slick-dots li.slick-active {
+    width: 28px !important;
+}
+
+.slick-dots li.slick-active button {
+    width: 28px;
+    /* longer width for the bar effect */
+    height: 9px;
+    border-radius: 999px;
+    /* fully rounded ends → pill shape */
+    background: var(--primary-color);
+    border: none !important;
+}
+
+/* Hover effect (optional - nice touch) */
+.slick-dots li button:hover {
+    background: var(--primary-color);
+}
+
+.slick-dots li.slick-active button:hover {
+    background: var(--primary-color);
+    /* slightly darker on hover */
+}
+
+/* Hide default ::before content if any remains */
+.slick-dots li button:before {
+    display: none !important;
+}
+
+/* slik dots end  */
+
+/* vxcnvncx */
+/* Position arrows nicely (centered vertically, outside the slider) */
+.slick-prev,
+.slick-next {
+    width: 35px !important;
+    height: 35px !important;
+    background: transparent !important;
+    border: 1px solid #656565 !important;
+    color: #333;
+    z-index: 10;
+    top: -26px !important;
+    transition: all 0.3s ease;
+}
+
+.slick-prev {
+    left: unset !important;
+    right: 40px !important;
+}
+
+.slick-prev:hover,
+.slick-prev:focus,
+.slick-next:hover,
+.slick-next:focus {
+    color: #000 !important;
+}
+
+/* Right arrow */
+.slick-next {
+    right: 0px !important;
+}
+
+/* Silk-like button style */
+.silk-arrow {
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 50% !important;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.silk-arrow:hover {
+    background: linear-gradient(145deg, #f8f8f8, #e8e8e8);
+    color: #656565 !important;
+}
+
+.slick-prev:before,
+.slick-next:before {
+    display: none !important;
+}
+
+
+
+
+/* Base arrow style */
+
+/* deal slider  */
+/* .deal-slider .slick-slide {
+      width: 100% !important;
+    }
+
+    .deal-slider .slick-track {
+      width: 100% !important;
+    } */
+
+.deal-slider .slick-prev,
+.deal-slider .slick-next {
+    top: -45px !important;
+}
+
+/* deal slider end */
+
+/* promo slider start  */
+.customer-review {
+    padding: 10px 12px;
+    bottom: 20px !important;
+    border-radius: 10px;
+    width: 62%;
+}
+
+.customers img {
+    width: 40px;
+    height: 40px;
+    margin-left: -20px;
+}
+
+.customers img:first-child {
+    margin-left: 0;
+}
+
+.promo-slider .slick-prev,
+.promo-slider .slick-next {
+    top: unset !important;
+    bottom: 30px;
+}
+
+.promo-slider .slick-prev {
+    left: unset !important;
+    right: 19% !important;
+}
+
+/* Right arrow */
+.promo-slider .slick-next {
+    right: 11% !important;
+}
+
+.promo-slider .slider-image {
+    margin-top: -40px;
+}
+
+.promo-slider .slider-image img {
+    width: 346px;
+}
+
+.promo-slider .slick-prev,
+.promo-slider .slick-next {
+    border: 1px solid #ffffff !important;
+    color: #ffffff;
+}
+
+.slider-bg {
+    overflow: hidden;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+    background-position: center !important;
+    border-radius: 8px !important;
+}
+
+.offer-star {
+    position: relative;
+    /* keeps it tight around the image */
+}
+
+.bxs_offer {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    /* perfect centering */
+    color: #fff;
+    /* adjust text color */
+    font-weight: bold;
+    /* optional background */
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+/* promo slider end */
+
+.product-card {
+    max-width: unset;
+    /* margin: 20px auto; */
+    border: 1px solid #D7D7D7 !important;
+    border-radius: 4px !important;
+    overflow: hidden;
+    background: white;
+    padding: 0px;
+}
+
+.carousel-inner-container {
+    width: 100%;
+    max-width: 100%;
+}
+
+.carousel-item {
+    border: 1px solid #ddd;
+    border-radius: 4px !important;
+    overflow: hidden;
+    background: white;
+    height: 240px !important;
+    height: 232px !important;
+}
+
+/* .carousel-inner img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+} */
+
+.carousel-indicators {
+    position: relative;
+    margin: 0;
+    bottom: 0;
+    padding: 0;
+}
+
+.carousel-indicators [data-bs-target] {
+    width: 99px;
+    height: 90px;
+    border-radius: 6px;
+    /* margin: 0; */
+    background-size: cover;
+    background-position: center;
+    border: 2px solid transparent;
+    opacity: 0.7;
+    transition: all 0.3s;
+}
+
+.carousel-indicators .active {
+    border-width: 2px;
+    opacity: 1;
+}
+
+.product-info {
+    text-align: center;
+    padding: 20px 16px;
+}
+
+.price-original {
+    color: #999;
+    text-decoration: line-through;
+    font-size: 1.1rem;
+}
+
+.price-discount {
+    color: #e63946;
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.rating {
+    color: #ffc107;
+    font-size: 1.1rem;
+}
+
+.heart-icon {
+    font-size: 1.4rem;
+    cursor: pointer;
+    color: #dc3545;
+}
+
+
+
+.client-say-slider .slick-dots {
+    top: unset !important;
+    bottom: -45px !important;
+    position: absolute !important;
+    display: inline !important;
+}
+
+.quote-text {
+    color: #000;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.review-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+.cat-list li a {
+    color: #333;
+    text-decoration: none;
+}
+
+.cat-list li a:hover {
+    color: var(--primary-color);
+}
+
+.tabs-slider .slick-list {
+    margin: 0 -10px !important;
+    /* compensate for slide margins */
+}
+
+.btn.btn-common.btn-tranding {
+    display: block !important;
+}
+
+.tabs-slider .slick-slide {
+    margin: 0 8px !important;
+}
+
+.btn-tranding {
+    background: #E8E8E8 !important;
+    padding: 10px 22px;
+    color: #414141 !important;
+    border: none !important;
+    border-radius: 4px !important;
+}
+
+.btn-tranding.active {
+    background: var(--primary-color) !important;
+    color: #fff !important;
+}
+
+.btn-tranding:hover {
+    background: var(--primary-color) !important;
+    color: #fff !important;
+}
+
+.date-line {
+    color: var(--text-color);
+}
+
+@media screen and (min-width:576px) {
+    .product-slider .slick-slide {
+        margin: 0 10px;
+    }
+
+    .product-slider .slick-list {
+        margin: 0 -10px;
+    }
+
+    .product-slider .slick-slide {
+        margin: 0 10px;
+    }
+
+    /* .product-slider .slick-list {
+        margin: 0 -15px;
+    } */
+
+    .tabs-slider .slick-slide {
+        margin: 0 10px;
+    }
+
+    .tabs-slider .slick-list {
+        margin: 0 -15px;
+    }
+
+    .best-selling-product-slider .slick-slide {
+        margin: 0 10px;
+    }
+
+    .best-selling-product-slider .slick-list {
+        margin: 0 -10px;
+    }
+
+    .client-say-slider .slick-list {
+        margin: 0 -10px;
+    }
+
+    .client-say-slider .slick-slide {
+        margin: 0 10px;
+    }
+}
+
+@media screen and (min-width:1400px) {
+
+    .promo-bottom-card {
+        width: 432px !important;
+        left: -122px;
+    }
+
+    .promo-slider .slider-image img {
+        width: 292px !important;
+        margin-left: 20% !important;
+    }
+
+    .promo-slider .slick-prev {
+        right: 25% !important;
+    }
+
+    .promo-slider .slick-next {
+        right: 18% !important;
+    }
+
+}
+
+@media screen and (max-width:1399px) {
+    .promo-slider {
+        height: 444px !important;
+        width: 500px !important;
+    }
+
+    .promo-bottom-card {
+        width: 377px !important;
+        left: -115px;
+    }
+
+    .promo-slider .slider-image img {
+        width: 192px !important;
+        margin-left: 20% !important;
+    }
+
+}
+
+@media screen and (max-width:1199px) {
+    .promo-slider {
+        height: 375px !important;
+        width: 500px !important;
+    }
+
+    .promo-bottom-card {
+        width: 308px !important;
+        left: -86px;
+    }
+
+    .promo-slider .slick-prev {
+        right: 185px !important;
+    }
+
+    .promo-slider .slick-next {
+        right: 140px !important;
+    }
+
+    .promo-slider .slider-image img {
+        width: 192px !important;
+        margin-left: 20% !important;
+    }
+
+    .customer-review {
+        display: none;
+        width: 80% !important;
+    }
+
+}
+
+@media screen and (max-width:992px) {
+    .slider-bg {
+        background-size: 180% !important;
+    }
+
+    .customer-review {
+        display: block;
+        width: 93% !important;
+    }
+
+    .promo-slider .slick-prev {
+        right: 50px !important;
+    }
+
+    .promo-slider .slick-next {
+        right: 12px !important;
+    }
+}
+
+@media screen and (max-width:768px) {
+    .promo-slider {
+        height: 400px !important;
+        width: unset !important;
+    }
+
+    .promo-slider .slider-image img {
+        width: 246px;
+    }
+
+    .carousel-item {
+        min-height: 180px;
+    }
+
+    .customers img {
+        width: 30px;
+        height: 30px;
+        margin-left: -15px;
+    }
+
+    .tranding-half {
+        height: 200px !important;
+        background-size: cover;
+    }
+
+}
+
+@media screen and (max-width:460px) {
+    .silk-arrow {
+        display: none !important;
+    }
+
+    .btn-tranding {
+        padding: 10px;
+    }
+
+    .promo-slider {
+        /* height: 500px !important; */
+        width: unset !important;
+    }
+}
+
+@media screen and (max-width:600px) {
+    .promo-slider {
+        height: 400px !important;
+        width: unset !important;
+    }
+}
+
+@media screen and (max-width:375px) {
+    .promo-slider {
+        height: 386px !important;
+        width: unset !important;
+    }
+}
