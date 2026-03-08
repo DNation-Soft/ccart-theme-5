@@ -196,6 +196,10 @@
     .deal-slider .slick-track {
       width: 100% !important;
     } */
+.deal-slider .slick-list {
+    /* max-height: 160px; */
+    overflow: hidden;
+}
 
 .deal-slider .slick-prev,
 .deal-slider .slick-next {
@@ -210,6 +214,7 @@
     bottom: 20px !important;
     border-radius: 10px;
     width: 62%;
+    z-index: 100;
 }
 
 .customers img {
@@ -282,7 +287,8 @@
 /* promo slider end */
 
 .product-card {
-    max-width: unset;
+    max-width: 400px;
+    min-width: 200px;
     /* margin: 20px auto; */
     border: 1px solid #D7D7D7 !important;
     border-radius: 4px !important;
@@ -301,8 +307,7 @@
     border-radius: 4px !important;
     overflow: hidden;
     background: white;
-    height: 240px !important;
-    height: 232px !important;
+    height: auto;
 }
 
 /* .carousel-inner img {
@@ -481,6 +486,7 @@
     .promo-slider .slider-image img {
         width: 292px !important;
         margin-left: 20% !important;
+        margin-top: -48px !important;
     }
 
     .promo-slider .slick-prev {
@@ -507,6 +513,7 @@
     .promo-slider .slider-image img {
         width: 192px !important;
         margin-left: 20% !important;
+        margin-top: -48px !important;
     }
 
 }
@@ -569,10 +576,11 @@
 
     .promo-slider .slider-image img {
         width: 246px;
+        margin-top: -48px !important;
     }
 
     .carousel-item {
-        min-height: 180px;
+        min-height: auto;
     }
 
     .customers img {
@@ -614,5 +622,157 @@
     .promo-slider {
         height: 386px !important;
         width: unset !important;
+    }
+}
+
+.animation {
+    visibility: hidden;
+}
+
+.swiper-slide-active .animation {
+    animation-name: fadeInUp;
+    animation-duration: 1.3s;
+    animation-fill-mode: both;
+    opacity: 1;
+    visibility: visible;
+}
+
+.swiper-slide-active .animation h1 {
+    animation-delay: 0.8s;
+}
+
+.swiper-slide-active .animation p {
+    animation-delay: 0.5s;
+}
+
+.swiper-slide-active .animation .btn {
+    animation-delay: 1s;
+}
+
+.animationRightFade {
+    visibility: hidden;
+}
+
+.swiper-slide-active .animationRightFade {
+    animation-name: fadeInRight;
+    animation-duration: 1s;
+    animation-fill-mode: backwards;
+    opacity: 1;
+    visibility: visible;
+}
+
+.swiper-button-next::before,
+.swiper-button-prev::before {
+    display: none;
+}
+
+.custom-next,
+.custom-prev,
+.rp-custom-next,
+.rp-custom-prev,
+.bs-custom-next,
+.bs-custom-prev,
+.ps-custom-next,
+.ps-custom-prev,
+.p-custom-next,
+.p-custom-prev {
+    display: block;
+    position: static;
+    /* height: 20px;
+      width: 20px; */
+    height: unset !important;
+    width: unset !important;
+    margin: unset !important;
+}
+
+.custom-next:after,
+.custom-prev:after,
+.rp-custom-next:after,
+.rp-custom-prev:after,
+.bs-custom-next:after,
+.bs-custom-prev:after,
+.ps-custom-next:after,
+.ps-custom-prev:after,
+.p-custom-next:after,
+.p-custom-prev:after {
+    color: #656565;
+    font-size: 12px;
+    background: #00000000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #656565;
+    width: 33px;
+    height: 33px;
+    border-radius: 50%;
+}
+
+.deal-slider .swiper-wrapper {
+    height: unset !important;
+}
+
+.swiper-pagination-bullet {
+    height: 8px !important;
+    width: 8px !important;
+    background-color: #fff;
+    border-color: var(--primary-color) !important;
+    opacity: unset !important;
+}
+
+.swiper-pagination-bullet-active {
+    height: 8px !important;
+    width: 28px !important;
+    background: var(--primary-color) !important;
+}
+
+.rp-swiper-pagination {
+    width: unset !important;
+}
+
+.bs-swiper-pagination {
+    width: unset !important;
+}
+
+.p-swiper-pagination {
+    width: unset !important;
+}
+
+.ps-arrows {
+    position: absolute;
+    z-index: 999;
+    bottom: 50px;
+    left: 65%;
+}
+
+@media screen and (min-width:1380px) {
+    .ps-arrows {
+        bottom: 40px;
+    }
+}
+
+@media screen and (min-width:1379px) {
+    .ps-arrows {
+        bottom: 50px;
+    }
+}
+
+@media screen and (max-width:1199px) {
+    .ps-arrows {
+        bottom: 30px;
+        left: 60%;
+    }
+}
+
+@media screen and (max-width:991px) {
+    .ps-arrows {
+        bottom: 30px;
+        left: 80%;
+    }
+}
+
+@media screen and (max-width:500px) {
+    .ps-arrows {
+        bottom: 25px;
+        left: 65%;
     }
 }

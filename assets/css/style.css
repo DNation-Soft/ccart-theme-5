@@ -20,6 +20,30 @@
   --input-color: #333;
 }
 
+
+/* For Chrome, Edge, Safari */
+::-webkit-scrollbar {
+  width: 12px;
+  /* scrollbar width */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #d31717;
+  border-radius: 6px;
+  border: 1px solid #000;
+}
+
+/* For Firefox */
+* {
+  scrollbar-color: var(--primary-color) #acaaaa00;
+}
+
+::selection {
+  color: white;
+  background: var(--primary-color);
+}
+
+
 /* Global Styles */
 body {
   font-family: var(--font-poppins);
